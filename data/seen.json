@@ -2010,5 +2010,64 @@
     "company": "Tyton LLC",
     "title": "Cyber Incident Response Analyst (JPL)",
     "reason": "5+ yrs, Secret clearance required"
+  },
+  "chess-com-security-engineer-remote": {
+    "first_seen": "2026-11-29",
+    "score": 6,
+    "url": "https://ats.rippling.com/chess/jobs/04a99ade-59df-436d-af80-21b60cdb3711",
+    "status": "unverified",
+    "company": "Chess.com",
+    "title": "Security Engineer"
+  },
+  "people-culture-talent-security-engineer-la": {
+    "first_seen": "2026-11-29",
+    "score": 5,
+    "url": "https://www.builtinla.com/job/security-engineer/11059681",
+    "status": "unverified",
+    "company": "People Culture Talent (recruiter)",
+    "title": "Security Engineer (Entry level)"
+  },
+  "vast-ai-software-engineer-security-la": {
+    "first_seen": "2026-11-29",
+    "score": 5,
+    "url": "https://www.builtinla.com/job/security-engineer/11234134",
+    "status": "unverified",
+    "company": "Vast.ai",
+    "title": "Software Engineer - Security"
+  },
+  "together-ai-hardware-security-engineer-intern-su27": {
+    "first_seen": "2026-11-29",
+    "score": 4,
+    "url": "https://jobsbyculture.com/jobs/together/hardware-security-engineer-intern-summer-2027",
+    "status": "new",
+    "company": "Together AI",
+    "title": "Hardware Security Engineer Intern (Summer 2027)"
+  },
+  "match-made-tech-cloud-security-engineer-irvine": {
+    "first_seen": "2026-11-29",
+    "score": null,
+    "url": "https://to.indeed.com/aa9gvvsct6yf",
+    "status": "excluded",
+    "company": "Match Made Tech",
+    "title": "Cloud Security Engineer (Onsite)",
+    "reason": "5+ yrs cloud security required; multicloud CSPM/CNAPP"
+  },
+  "moboware-mac-system-administrator-irvine": {
+    "first_seen": "2026-11-29",
+    "score": null,
+    "url": "https://to.indeed.com/aamdnldz7qdy",
+    "status": "excluded",
+    "company": "Moboware Inc.",
+    "title": "Mac System Administrator",
+    "reason": "not a security role"
+  },
+  "chainguard-staff-product-security-engineer": {
+    "first_seen": "2026-11-29",
+    "score": null,
+    "url": "https://builtin.com/job/staff-product-security-engineer/12595979",
+    "status": "excluded",
+    "company": "Chainguard",
+    "title": "Staff/Senior/Principal Product Security Engineer (4 listings)",
+    "reason": "senior/staff/principal"
   }
 }
