@@ -5,6 +5,7 @@ The next run that can reach the Mac does this, then deletes this file in the sam
 - 5cd201a (2026-11-27 daily search) and the commit that added this file (RUNBOOK mirror rule).
 - 2026-11-28 daily search commit (Daily Reports/2026-11-28/report.md; data/ mirror). No new tailored roles.
 - 2026-11-29 daily search commit (Daily Reports/2026-11-29/report.md; data/ mirror). No new tailored roles.
+- 2026-11-30 daily search commit (Daily Reports/2026-11-30/report.md; data/ mirror). No new tailored roles.
 - Last confirmed Mac sync: 2026-11-26 Part B. Anything pushed after that is unsynced.
 
 ## Folder work
@@ -12,6 +13,8 @@ The next run that can reach the Mac does this, then deletes this file in the sam
 - Applications/Not Yet Applied/Strava - Product Security Intern/: "Strava - Product Security Intern - Resume.docx", "... - Cover Letter.docx", Job Info.md (from daily/2026-11-27/strava-swe-intern-server-security-su27/). If Brandon applied, put it in Applied/. The deadline was Nov 27 5pm PST, so if he didn't apply, move the folder to _to_delete/.
 - Intuit - SWE Intern Cybersecurity: rejected 11/27. Keep it in Applied/ and update tracker.json / "Applications Submitted.md" status to Rejected (Brandon reported it via the email we read; mirror data/applications-submitted.md row 29).
 - CareerNavigator/recommendations.json + artifacts-index.json: add Strava (indent=2, keep existing entries).
+
+- SpaceX - New Grad Security Software Starshield: rejected 11/30 (email). Keep it in Applied/ and set tracker.json / "Applications Submitted.md" status to Rejected (mirror data/applications-submitted.md row 7).
 
 ## Still to do from 2026-11-27 Part B (skipped: no Chrome or Mac tools in that session)
 - LinkedIn capture (search + "Jobs based on your preferences").

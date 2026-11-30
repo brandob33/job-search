@@ -176,7 +176,7 @@
     "first_seen": "2026-11-21",
     "score": 6,
     "url": "https://jobs.thrivecap.com/companies/spacex/jobs/93033472-new-graduate-engineer-security-software-starshield",
-    "status": "applied",
+    "status": "rejected",
     "company": "SpaceX",
     "title": "New Graduate Engineer, Security Software (Starshield)",
     "date_applied": "2026-11-21"
@@ -2069,5 +2069,69 @@
     "company": "Chainguard",
     "title": "Staff/Senior/Principal Product Security Engineer (4 listings)",
     "reason": "senior/staff/principal"
+  },
+  "gensler-cyber-security-analyst-junior-la": {
+    "first_seen": "2026-11-30",
+    "score": 6,
+    "url": "https://isecjobs.com/job/862896-cyber-security-analyst-junior",
+    "status": "unverified",
+    "company": "Gensler",
+    "title": "Cyber Security Analyst – Junior"
+  },
+  "activision-2027-summer-intern-information-security": {
+    "first_seen": "2026-11-30",
+    "score": 5,
+    "url": "https://hitmarker.net/jobs/activision-blizzard-activision-2027-summer-internships-information-security-4745653",
+    "status": "unverified",
+    "company": "Activision",
+    "title": "2027 Summer Internships - Information Security (R028044)"
+  },
+  "modular-security-engineering-intern": {
+    "first_seen": "2026-11-30",
+    "score": 5,
+    "url": "https://www.jobtarget.com/jobs/jt-5d2u6y0qmj/security-engineering-intern-los-altos-california",
+    "status": "unverified",
+    "company": "Modular",
+    "title": "Security Engineering Intern"
+  },
+  "maximus-junior-security-engineer-la-remote": {
+    "first_seen": "2026-11-30",
+    "score": 5,
+    "url": "https://www.monster.com/job-openings/junior-security-engineer-los-angeles-ca--1a7a50f0-d5d4-40a6-b21d-bd49689ec78f",
+    "status": "unverified",
+    "company": "Maximus",
+    "title": "Junior Security Engineer"
+  },
+  "plutosec-cyber-security-junior": {
+    "first_seen": "2026-11-30",
+    "score": 4,
+    "url": "https://www.builtinla.com/job/cyber-security/10843314",
+    "status": "unverified",
+    "company": "PlutoSec",
+    "title": "Cyber Security (Junior)"
+  },
+  "cryptic-vector-offensive-cyber-intern-su27": {
+    "first_seen": "2026-11-30",
+    "score": 3,
+    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3937329",
+    "status": "excluded",
+    "company": "Cryptic Vector",
+    "title": "Summer 2027 Offensive Cyber Engineering Internship"
+  },
+  "booz-allen-cybersecurity-engineer-junior-el-segundo": {
+    "first_seen": "2026-11-30",
+    "score": null,
+    "url": "https://www.tealhq.com/job/cybersecurity-engineer-junior_7ea1adb369b444b1d109bd60466bbe27373a5",
+    "status": "excluded",
+    "company": "Booz Allen Hamilton",
+    "title": "Cybersecurity Engineer, Junior"
+  },
+  "mozilla-staff-security-grc-engineer": {
+    "first_seen": "2026-11-30",
+    "score": null,
+    "url": "https://to.indeed.com/aaddwdv4vjrz",
+    "status": "excluded",
+    "company": "Mozilla",
+    "title": "Staff Security GRC Engineer"
   }
 }
