@@ -2133,5 +2133,69 @@
     "status": "excluded",
     "company": "Mozilla",
     "title": "Staff Security GRC Engineer"
+  },
+  "robinhood-offensive-security-intern-su27": {
+    "first_seen": "2026-12-01",
+    "score": 5,
+    "url": "https://job-boards.greenhouse.io/robinhood/jobs/7161053",
+    "status": "new",
+    "company": "Robinhood",
+    "title": "Offensive Security Intern (Summer 2027)"
+  },
+  "robinhood-security-risk-mgmt-intern-su27": {
+    "first_seen": "2026-12-01",
+    "score": 4,
+    "url": "https://www.indexventures.com/startup-jobs/robinhood/security-risk-management-intern-summer-2027/",
+    "status": "new",
+    "company": "Robinhood",
+    "title": "Security Risk Management Intern (Summer 2027)"
+  },
+  "ocde-short-term-cybersecurity-technician": {
+    "first_seen": "2026-12-01",
+    "score": 5,
+    "url": "https://www.edjoin.org/Home/JobPosting/2163940",
+    "status": "new",
+    "company": "Orange County Department of Education",
+    "title": "Short-Term Cybersecurity Technician (IT Division)"
+  },
+  "calance-security-engineer-appdev-irvine": {
+    "first_seen": "2026-12-01",
+    "score": 3,
+    "url": "https://to.indeed.com/aa9dlkwhfcyl",
+    "status": "new",
+    "company": "Calance",
+    "title": "Security Engineer (App Dev) - onsite (contract)"
+  },
+  "nvidia-security-engineer-gpu-kernel-driver": {
+    "first_seen": "2026-12-01",
+    "score": 3,
+    "url": "https://builtin.com/job/security-engineer-gpu-kernel-driver/12637489",
+    "status": "new",
+    "company": "NVIDIA",
+    "title": "Security Engineer, GPU Kernel Driver"
+  },
+  "umb-fraud-data-strategy-analyst": {
+    "first_seen": "2026-12-01",
+    "score": 2,
+    "url": "https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Fraud-Data-Strategy-Analyst_R-9760",
+    "status": "new",
+    "company": "UMB",
+    "title": "Fraud Data Strategy Analyst"
+  },
+  "crowdstrike-sr-ai-security-engineer-remote": {
+    "first_seen": "2026-12-01",
+    "score": null,
+    "url": "https://builtin.com/job/sr-ai-security-engineer-remote/12600518",
+    "status": "excluded",
+    "company": "CrowdStrike",
+    "title": "Sr. AI Security Engineer (Remote)"
+  },
+  "building-people-electronic-security-engineer-dod": {
+    "first_seen": "2026-12-01",
+    "score": null,
+    "url": "https://builtin.com/job/electronic-security-engineer-department-defense/12641199",
+    "status": "excluded",
+    "company": "The Building People",
+    "title": "Electronic Security Engineer-Department of Defense (and Senior)"
   }
 }

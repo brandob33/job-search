@@ -3551,5 +3551,101 @@
     "why": "staff level",
     "source": "Indeed",
     "first_seen": "2026-11-30"
+  },
+  {
+    "id": "robinhood-offensive-security-intern-su27",
+    "company": "Robinhood",
+    "title": "Offensive Security Intern (Summer 2027)",
+    "url": "https://job-boards.greenhouse.io/robinhood/jobs/7161053",
+    "location": "Menlo Park, CA (3 days in office; Dublin summer rule)",
+    "score": 5,
+    "status": "new",
+    "why": "Pentest/AppSec intern fits his skills, $60/hr; requires expected graduation Winter 2027/Spring 2028 (he can't meet). Unverified: greenhouse blocked; greenhouse ID from search, may be a different Robinhood req",
+    "source": "WebSearch",
+    "first_seen": "2026-12-01"
+  },
+  {
+    "id": "robinhood-security-risk-mgmt-intern-su27",
+    "company": "Robinhood",
+    "title": "Security Risk Management Intern (Summer 2027)",
+    "url": "https://www.indexventures.com/startup-jobs/robinhood/security-risk-management-intern-summer-2027/",
+    "location": "Menlo Park, CA (3 days in office)",
+    "score": 4,
+    "status": "new",
+    "why": "GRC/risk intern ($40-42/hr); GRC gap and Winter 2027/Spring 2028 grad window. Unverified",
+    "source": "WebSearch",
+    "first_seen": "2026-12-01"
+  },
+  {
+    "id": "ocde-short-term-cybersecurity-technician",
+    "company": "Orange County Department of Education",
+    "title": "Short-Term Cybersecurity Technician (IT Division)",
+    "url": "https://www.edjoin.org/Home/JobPosting/2163940",
+    "location": "Costa Mesa, CA",
+    "score": 5,
+    "status": "new",
+    "why": "Local (OCDE is in Costa Mesa), short-term security tech; requires 2 yrs IT support/networking (he has none professionally); posting dated 12/3/2025 'until filled', likely stale. Unverified",
+    "source": "WebSearch (gov boards)",
+    "first_seen": "2026-12-01"
+  },
+  {
+    "id": "calance-security-engineer-appdev-irvine",
+    "company": "Calance",
+    "title": "Security Engineer (App Dev) - onsite (contract)",
+    "url": "https://to.indeed.com/aa9dlkwhfcyl",
+    "location": "Irvine, CA",
+    "score": 3,
+    "status": "new",
+    "why": "Experienced cloud-security contractor role ($75-90/hr): deep AWS IAM/GuardDuty, IaC scanning, cloud IR",
+    "source": "Indeed",
+    "first_seen": "2026-12-01"
+  },
+  {
+    "id": "nvidia-security-engineer-gpu-kernel-driver",
+    "company": "NVIDIA",
+    "title": "Security Engineer, GPU Kernel Driver",
+    "url": "https://builtin.com/job/security-engineer-gpu-kernel-driver/12637489",
+    "location": "Remote/multiple",
+    "score": 3,
+    "status": "new",
+    "why": "Kernel-driver security at $157-364K, experienced level; outside his background",
+    "source": "Gmail (Built In alert)",
+    "first_seen": "2026-12-01"
+  },
+  {
+    "id": "umb-fraud-data-strategy-analyst",
+    "company": "UMB",
+    "title": "Fraud Data Strategy Analyst",
+    "url": "https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Fraud-Data-Strategy-Analyst_R-9760",
+    "location": "Remote US / Kansas City",
+    "score": 2,
+    "status": "new",
+    "why": "Fraud data analytics, not a security role",
+    "source": "SimplifyJobs",
+    "first_seen": "2026-12-01"
+  },
+  {
+    "id": "crowdstrike-sr-ai-security-engineer-remote",
+    "company": "CrowdStrike",
+    "title": "Sr. AI Security Engineer (Remote)",
+    "url": "https://builtin.com/job/sr-ai-security-engineer-remote/12600518",
+    "location": "Remote CA",
+    "score": null,
+    "status": "excluded",
+    "why": "senior",
+    "source": "Gmail (Built In alert)",
+    "first_seen": "2026-12-01"
+  },
+  {
+    "id": "building-people-electronic-security-engineer-dod",
+    "company": "The Building People",
+    "title": "Electronic Security Engineer-Department of Defense (and Senior)",
+    "url": "https://builtin.com/job/electronic-security-engineer-department-defense/12641199",
+    "location": "Remote US",
+    "score": null,
+    "status": "excluded",
+    "why": "physical/electronic security systems, not cyber",
+    "source": "Gmail (Built In alert)",
+    "first_seen": "2026-12-01"
   }
 ]

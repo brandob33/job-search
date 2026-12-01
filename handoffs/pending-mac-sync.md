@@ -20,3 +20,4 @@ The next run that can reach the Mac does this, then deletes this file in the sam
 - LinkedIn capture (search + "Jobs based on your preferences").
 - Open and verify HP IQ Product Security Intern, CAI Cybersecurity Analyst Intern (Irvine) and CAI Junior Cybersecurity Engineer (Long Beach), then tailor the ones that are open (scores 7/6/6; status "unverified" in data/roles.json).
 - Re-check Socium Security Risk & Compliance Consultant (San Clemente) and Tyton Cyber IR Analyst on Indeed (rate-limited 11/27).
+- 2026-12-01 daily search commit (Daily Reports/2026-12-01/report.md; data/ mirror). No new tailored roles.
