@@ -2197,5 +2197,53 @@
     "status": "excluded",
     "company": "The Building People",
     "title": "Electronic Security Engineer-Department of Defense (and Senior)"
+  },
+  "shein-security-engineering-intern-automation": {
+    "first_seen": "2026-12-02",
+    "score": 5,
+    "url": "https://job-boards.greenhouse.io/shein/jobs/4585104008",
+    "status": "new",
+    "company": "SHEIN",
+    "title": "Security Engineering Intern (Automation)"
+  },
+  "everforth-apex-security-analyst-i-santa-ana": {
+    "first_seen": "2026-12-02",
+    "score": 4,
+    "url": "https://www.wearedevelopers.com/jobs/ext/6918241/security-analyst-i",
+    "status": "new",
+    "company": "Everforth Apex",
+    "title": "Security Analyst I (forensics/SOC)"
+  },
+  "robinhood-corporate-systems-intern-su27": {
+    "first_seen": "2026-12-02",
+    "score": 3,
+    "url": "https://to.indeed.com/aamvxvjccrvb",
+    "status": "excluded",
+    "company": "Robinhood",
+    "title": "Corporate Systems Intern (Summer 2027)"
+  },
+  "marqeta-product-security-engineering-intern-2026": {
+    "first_seen": "2026-12-02",
+    "score": null,
+    "url": "https://job-boards.greenhouse.io/mqreferrals/jobs/7644983",
+    "status": "excluded",
+    "company": "Marqeta",
+    "title": "Intern - Product Security Engineering (2026 cycle)"
+  },
+  "specterops-software-engineer-intern-2026": {
+    "first_seen": "2026-12-02",
+    "score": null,
+    "url": "https://job-boards.greenhouse.io/specterops/jobs/8490047002",
+    "status": "excluded",
+    "company": "SpecterOps",
+    "title": "Software Engineer Intern (2026)"
+  },
+  "handshake-security-engineering-intern-bsms-su27": {
+    "first_seen": "2026-12-02",
+    "score": null,
+    "url": "https://app.joinhandshake.com/jobs/11430711/share_preview",
+    "status": "closed",
+    "company": "(Handshake, employer hidden)",
+    "title": "Security Engineering Intern, BS/MS, Summer 2027"
   }
 }

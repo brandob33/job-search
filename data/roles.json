@@ -3647,5 +3647,83 @@
     "why": "physical/electronic security systems, not cyber",
     "source": "Gmail (Built In alert)",
     "first_seen": "2026-12-01"
+  },
+  {
+    "id": "shein-security-engineering-intern-automation",
+    "company": "SHEIN",
+    "title": "Security Engineering Intern (Automation)",
+    "url": "https://job-boards.greenhouse.io/shein/jobs/4585104008",
+    "location": "Los Angeles, CA (on-site)",
+    "pay": "$30/hr",
+    "score": 5,
+    "status": "new",
+    "why": "Python security automation for posture and incident response fits his scripting. Gaps: IR/SIEM and IaC experience; the req ID is older, so it may be stale or not a Summer 2027 role (unverified)",
+    "source": "WebSearch (Greenhouse snippet)",
+    "first_seen": "2026-12-02"
+  },
+  {
+    "id": "everforth-apex-security-analyst-i-santa-ana",
+    "company": "Everforth Apex",
+    "title": "Security Analyst I (forensics/SOC)",
+    "url": "https://www.wearedevelopers.com/jobs/ext/6918241/security-analyst-i",
+    "location": "Santa Ana, CA",
+    "pay": "n/a",
+    "score": 4,
+    "status": "new",
+    "why": "Junior and local, but forensics-led (GCFA/EnCE-type certs, SOC duties, threat intel), which he has none of (unverified, ~24 days old)",
+    "source": "WebSearch",
+    "first_seen": "2026-12-02"
+  },
+  {
+    "id": "robinhood-corporate-systems-intern-su27",
+    "company": "Robinhood",
+    "title": "Corporate Systems Intern (Summer 2027)",
+    "url": "https://to.indeed.com/aamvxvjccrvb",
+    "location": "Menlo Park, CA (3 days/wk)",
+    "pay": "$40/hr",
+    "score": 3,
+    "status": "excluded",
+    "why": "Okta/endpoint/GCP identity work fits well, but it requires a graduate degree in progress (grad Spring 2028+), so it fails the degree-in-progress rule",
+    "source": "Indeed",
+    "first_seen": "2026-12-02"
+  },
+  {
+    "id": "marqeta-product-security-engineering-intern-2026",
+    "company": "Marqeta",
+    "title": "Intern - Product Security Engineering (2026 cycle)",
+    "url": "https://job-boards.greenhouse.io/mqreferrals/jobs/7644983",
+    "location": "Remote US",
+    "pay": "$45-53/hr",
+    "score": null,
+    "status": "excluded",
+    "why": "Summer 2026 cycle and a referral-only board; watch for a 2027 posting",
+    "source": "WebSearch",
+    "first_seen": "2026-12-02"
+  },
+  {
+    "id": "specterops-software-engineer-intern-2026",
+    "company": "SpecterOps",
+    "title": "Software Engineer Intern (2026)",
+    "url": "https://job-boards.greenhouse.io/specterops/jobs/8490047002",
+    "location": "Remote US",
+    "pay": "$35/hr",
+    "score": null,
+    "status": "excluded",
+    "why": "Summer 2026 cycle; no 2027 posting",
+    "source": "WebSearch",
+    "first_seen": "2026-12-02"
+  },
+  {
+    "id": "handshake-security-engineering-intern-bsms-su27",
+    "company": "(Handshake, employer hidden)",
+    "title": "Security Engineering Intern, BS/MS, Summer 2027",
+    "url": "https://app.joinhandshake.com/jobs/11430711/share_preview",
+    "location": "Irvine/LA + others",
+    "pay": "n/a",
+    "score": null,
+    "status": "closed",
+    "why": "Deadline was Oct 9, 2026",
+    "source": "WebSearch",
+    "first_seen": "2026-12-02"
   }
 ]
