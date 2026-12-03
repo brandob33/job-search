@@ -22,3 +22,4 @@ The next run that can reach the Mac does this, then deletes this file in the sam
 - Re-check Socium Security Risk & Compliance Consultant (San Clemente) and Tyton Cyber IR Analyst on Indeed (rate-limited 11/27).
 - 2026-12-01 daily search commit (Daily Reports/2026-12-01/report.md; data/ mirror). No new tailored roles.
 - 2026-12-02 daily search commit (Daily Reports/2026-12-02/report.md; data/ mirror). No new tailored roles.
+- 2026-12-03 daily search commit (Daily Reports/2026-12-03/report.md; data/ mirror). New tailored role: Vast - Information Security Analyst -> Applications/Not Yet Applied/.

@@ -2245,5 +2245,61 @@
     "status": "closed",
     "company": "(Handshake, employer hidden)",
     "title": "Security Engineering Intern, BS/MS, Summer 2027"
+  },
+  "vast-information-security-analyst": {
+    "first_seen": "2026-12-03",
+    "score": 6,
+    "url": "https://to.indeed.com/aahswchhydrc",
+    "status": "tailored",
+    "company": "Vast",
+    "title": "Information Security Analyst"
+  },
+  "northrop-2027-iam-intern-redondo": {
+    "first_seen": "2026-12-03",
+    "score": 3,
+    "url": "https://to.indeed.com/aa72cl4gp2s9",
+    "status": "excluded",
+    "company": "Northrop Grumman",
+    "title": "2027 Identity and Access Management Intern"
+  },
+  "epirus-internship-cybersecurity-torrance": {
+    "first_seen": "2026-12-03",
+    "score": 4,
+    "url": "https://builtin.com/job/internship-cybersecurity/3279196",
+    "status": "unverified",
+    "company": "Epirus",
+    "title": "Internship - Cybersecurity"
+  },
+  "skechers-application-security-engineer": {
+    "first_seen": "2026-12-03",
+    "score": 3,
+    "url": "https://www.builtinla.com/job/application-security-engineer/7962143",
+    "status": "excluded",
+    "company": "Skechers",
+    "title": "Application Security Engineer"
+  },
+  "hyundai-autoever-appsec-engineer-ii-10873": {
+    "first_seen": "2026-12-03",
+    "score": 2,
+    "url": "https://www.dice.com/job-detail/d7da65cb-5d55-4262-82c0-176763eb4be2",
+    "status": "excluded",
+    "company": "Hyundai AutoEver America",
+    "title": "Application Security Engineer II - Cyber Defense (10873)"
+  },
+  "divergent-internship-cyber-security-summer": {
+    "first_seen": "2026-12-03",
+    "score": null,
+    "url": "https://jobs.av.vc/companies/divergent-3d/jobs/36333394-internship-cyber-security-summer",
+    "status": "closed",
+    "company": "Divergent",
+    "title": "Internship - Cyber Security (Summer)"
+  },
+  "builtin-remote-security-engineers-2026-12-03": {
+    "first_seen": "2026-12-03",
+    "score": 3,
+    "url": "https://builtin.com/jobs",
+    "status": "excluded",
+    "company": "(Built In alert: CRIO, ConsumerAffairs, Skillable, Inca Digital, Ruiz Foods)",
+    "title": "Security Engineer / InfoSec Engineer / Network & Security Engineer (remote)"
   }
 }

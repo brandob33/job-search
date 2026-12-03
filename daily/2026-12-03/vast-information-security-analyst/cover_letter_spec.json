@@ -1,0 +1,12 @@
+{
+ "date": "December 3, 2026",
+ "company": "Vast",
+ "role": "Information Security Analyst",
+ "greeting": "Dear Vast Information Security Team,",
+ "paragraphs": [
+  "Vast is building Haven-1 to be the first commercial space station, and protecting both the corporate network and the mission environment behind it is security work I want to grow into. I'm applying for the Information Security Analyst role in Long Beach. I finished my B.S. in Computer Science at UC Irvine, specializing in Networked Systems, and I'm local to Irvine/Orange County.",
+  "Most of my hands-on security work is on CommunicAI, an AI-powered iOS app I built and still operate on the App Store, running on Google Cloud. I own its security end to end. My server-side Cloud Functions enforce authentication, input validation and rate limiting, and they verify Apple receipts to detect and block subscription fraud. I wrote role-based access-control rules that stop IDOR, privilege escalation and message spoofing, and 36 adversarial unit tests try to break them. I write Python and Node.js regularly, which is the automation side of your triage and playbook work.",
+  "In coursework and labs I've used Wireshark and Burp Suite to study network protocols and attacker techniques: MITM, ARP poisoning, DNS spoofing, SQL injection and XSS. I haven't worked a production SOC queue or used an EDR or SIEM yet, and your note about learning incident handling from senior teammates is exactly the kind of start I'm looking for. I'm studying for the CompTIA Security+ exam in January. As captain of UC Irvine's NCAA Division I track and field team, I'm used to staying calm under pressure and communicating clearly.",
+  "I'd welcome the chance to help Vast's security team triage, investigate and tune detections, and I'm available to start in Summer 2027 or sooner. I'm a U.S. citizen."
+ ]
+}
