@@ -2245,5 +2245,85 @@
     "status": "closed",
     "company": "(Handshake, employer hidden)",
     "title": "Security Engineering Intern, BS/MS, Summer 2027"
+  },
+  "vast-information-security-analyst-long-beach": {
+    "first_seen": "2026-12-04",
+    "score": 6,
+    "url": "https://to.indeed.com/aa479mmq6pxv",
+    "status": "tailored",
+    "company": "Vast",
+    "title": "Information Security Analyst"
+  },
+  "everforth-ecs-cyber-threat-analyst-1-remote": {
+    "first_seen": "2026-12-04",
+    "score": 5,
+    "url": "https://to.indeed.com/aaydxmydhw7c",
+    "status": "new",
+    "company": "Everforth ECS",
+    "title": "Cyber Threat Analyst 1 (Tier 1 SOC)"
+  },
+  "boeing-summer-2027-idts-intern": {
+    "first_seen": "2026-12-04",
+    "score": 5,
+    "url": "https://jobs.boeing.com/en/job/everett/boeing-summer-2027-internship-program-paid-information-digital-technology-and-security-idt-and-s/185/98720781984",
+    "status": "unverified",
+    "company": "Boeing",
+    "title": "Summer 2027 Internship Program (Paid) – Information Digital Technology & Security (IDT&S)"
+  },
+  "northrop-2027-iam-intern-redondo": {
+    "first_seen": "2026-12-04",
+    "score": 3,
+    "url": "https://to.indeed.com/aaptcjgjs4w2",
+    "status": "excluded",
+    "company": "Northrop Grumman",
+    "title": "2027 Identity and Access Management Intern"
+  },
+  "sailboat-games-appsec-analyst-remote": {
+    "first_seen": "2026-12-04",
+    "score": 4,
+    "url": "https://to.indeed.com/aa7my6lrnsft",
+    "status": "new",
+    "company": "Sailboat Games",
+    "title": "Application Security Analyst (contract)"
+  },
+  "re-build-it-security-analyst-remote": {
+    "first_seen": "2026-12-04",
+    "score": 3,
+    "url": "https://to.indeed.com/aa7gwmy49r2c",
+    "status": "excluded",
+    "company": "Re:Build Manufacturing",
+    "title": "IT Security Analyst"
+  },
+  "northwood-product-security-engineer-la": {
+    "first_seen": "2026-12-04",
+    "score": 3,
+    "url": "https://to.indeed.com/aaxrn2wqfyd2",
+    "status": "excluded",
+    "company": "Northwood Space",
+    "title": "Product Security Engineer"
+  },
+  "northwood-devsecops-engineer-la": {
+    "first_seen": "2026-12-04",
+    "score": 3,
+    "url": "https://to.indeed.com/aaqjk7bbq6dl",
+    "status": "excluded",
+    "company": "Northwood Space",
+    "title": "DevSecOps Engineer"
+  },
+  "sce-cyber-advisor-pen-assessment-otics": {
+    "first_seen": "2026-12-04",
+    "score": 1,
+    "url": "https://to.indeed.com/aav8flvlp8fc",
+    "status": "excluded",
+    "company": "Southern California Edison",
+    "title": "Cybersecurity Advisor - Penetration Assessment OT/ICS"
+  },
+  "spacex-investigations-analyst-hawthorne": {
+    "first_seen": "2026-12-04",
+    "score": 2,
+    "url": "https://to.indeed.com/aaw76dhd8zs7",
+    "status": "excluded",
+    "company": "SpaceX",
+    "title": "Investigations Analyst"
   }
 }
