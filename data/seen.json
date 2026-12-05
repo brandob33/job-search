@@ -2325,5 +2325,125 @@
     "status": "excluded",
     "company": "SpaceX",
     "title": "Investigations Analyst"
+  },
+  "booz-allen-software-security-engineer-junior-el-segundo": {
+    "first_seen": "2026-12-05",
+    "score": 4,
+    "url": "https://to.indeed.com/aaqdb4fdbmwq",
+    "status": "need_call",
+    "company": "Booz Allen Hamilton",
+    "title": "Software Security Engineer (junior req)"
+  },
+  "booz-allen-software-security-engineer-mid-el-segundo": {
+    "first_seen": "2026-12-05",
+    "score": 3,
+    "url": "https://to.indeed.com/aadw2lrbyqcy",
+    "status": "excluded",
+    "company": "Booz Allen Hamilton",
+    "title": "Software Security Engineer (3+ yrs req)"
+  },
+  "northrop-2027-network-automation-intern-redondo": {
+    "first_seen": "2026-12-05",
+    "score": 3,
+    "url": "https://to.indeed.com/aamk24hnb9rd",
+    "status": "excluded",
+    "company": "Northrop Grumman",
+    "title": "2027 Network Automation Intern"
+  },
+  "coinbase-security-engineer-corporate-security-remote": {
+    "first_seen": "2026-12-05",
+    "score": 3,
+    "url": "https://builtin.com/job/security-engineer-corporate-security/12804959",
+    "status": "excluded",
+    "company": "Coinbase",
+    "title": "Security Engineer, Corporate Security"
+  },
+  "central-lense-cybersecurity-bdr-irvine": {
+    "first_seen": "2026-12-05",
+    "score": 2,
+    "url": "https://to.indeed.com/aadvw24mw4fy",
+    "status": "excluded",
+    "company": "Central Lense",
+    "title": "Cybersecurity Business Development Representative"
+  },
+  "raytheon-senior-system-security-engineer-p3-fullerton": {
+    "first_seen": "2026-12-05",
+    "score": null,
+    "url": "https://to.indeed.com/aashmtlcmbzs",
+    "status": "excluded",
+    "company": "Raytheon",
+    "title": "Senior System Security Engineer (P3)"
+  },
+  "ontrac-lead-soc-engineer-ontario": {
+    "first_seen": "2026-12-05",
+    "score": null,
+    "url": "https://to.indeed.com/aamnz8pvfmzs",
+    "status": "excluded",
+    "company": "OnTrac",
+    "title": "Lead SOC Engineer"
+  },
+  "county-of-orange-senior-it-ops-auditor": {
+    "first_seen": "2026-12-05",
+    "score": null,
+    "url": "https://to.indeed.com/aash2mgwk72r",
+    "status": "excluded",
+    "company": "County of Orange",
+    "title": "Senior IT/Operations Internal Auditor"
+  },
+  "abhyanth-sr-aws-network-security-engineer-irvine": {
+    "first_seen": "2026-12-05",
+    "score": null,
+    "url": "https://to.indeed.com/aac2fbws9qhv",
+    "status": "excluded",
+    "company": "Abhyanthsolutions",
+    "title": "Sr. AWS Network Security Engineer"
+  },
+  "cbn-secure-cloud-security-analyst-va": {
+    "first_seen": "2026-12-05",
+    "score": null,
+    "url": "https://to.indeed.com/aawpqxbjhkd8",
+    "status": "excluded",
+    "company": "CBN Secure Technologies",
+    "title": "Cloud Security Analyst"
+  },
+  "thrive-global-grc-privacy-analyst-remote": {
+    "first_seen": "2026-12-05",
+    "score": null,
+    "url": "https://to.indeed.com/aat76fkxqclp",
+    "status": "excluded",
+    "company": "Thrive Global",
+    "title": "GRC & Privacy Analyst"
+  },
+  "apollo-staff-engineer-security-operations": {
+    "first_seen": "2026-12-05",
+    "score": null,
+    "url": "https://builtin.com/job/staff-engineer-security-operations/12872260",
+    "status": "excluded",
+    "company": "Apollo.io",
+    "title": "Staff Engineer, Security Operations"
+  },
+  "apollo-staff-appsec-engineer": {
+    "first_seen": "2026-12-05",
+    "score": null,
+    "url": "https://builtin.com/job/staff-application-security-engineer/12872241",
+    "status": "excluded",
+    "company": "Apollo.io",
+    "title": "Staff Application Security Engineer"
+  },
+  "apollo-senior-appsec-engineer": {
+    "first_seen": "2026-12-05",
+    "score": null,
+    "url": "https://builtin.com/job/senior-application-security-engineer/12872233",
+    "status": "excluded",
+    "company": "Apollo.io",
+    "title": "Senior Application Security Engineer"
+  },
+  "cooley-senior-cyber-security-engineer": {
+    "first_seen": "2026-12-05",
+    "score": null,
+    "url": "https://builtin.com/job/senior-cyber-security-engineer/12852619",
+    "status": "excluded",
+    "company": "Cooley",
+    "title": "Senior Cyber Security Engineer"
   }
 }
