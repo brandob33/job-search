@@ -2445,5 +2445,85 @@
     "status": "excluded",
     "company": "Cooley",
     "title": "Senior Cyber Security Engineer"
+  },
+  "molina-cybersecurity-intern-iam-su27": {
+    "first_seen": "2026-12-06",
+    "score": 6,
+    "url": "https://careers.molinahealthcare.com/search-jobs/cyber%20security%20intern",
+    "status": "unverified",
+    "company": "Molina Healthcare",
+    "title": "Cybersecurity Intern (IAM focus, Summer 2027)"
+  },
+  "alpaca-ai-security-engineer-remote": {
+    "first_seen": "2026-12-06",
+    "score": 5,
+    "url": "https://wellfound.com/jobs/4970028-ai-security-engineer",
+    "status": "new",
+    "company": "Alpaca",
+    "title": "AI Security Engineer"
+  },
+  "jci-analyst-exposure-management-remote": {
+    "first_seen": "2026-12-06",
+    "score": 4,
+    "url": "https://to.indeed.com/aabt7nwb6mk8",
+    "status": "new",
+    "company": "Johnson Controls",
+    "title": "Analyst, Exposure Management (Remote)"
+  },
+  "deloitte-cyber-full-stack-swe-el-segundo": {
+    "first_seen": "2026-12-06",
+    "score": 4,
+    "url": "https://to.indeed.com/aaxzj8ftp2c4",
+    "status": "new",
+    "company": "Deloitte",
+    "title": "Cyber Full-Stack Software Engineer"
+  },
+  "cinter-cybersecurity-engineer-japanese-torrance": {
+    "first_seen": "2026-12-06",
+    "score": 2,
+    "url": "https://to.indeed.com/aat8qrt9rdyc",
+    "status": "excluded",
+    "company": "Cinter Career",
+    "title": "Cybersecurity Engineer - Japanese"
+  },
+  "aflac-security-incident-response-consultant": {
+    "first_seen": "2026-12-06",
+    "score": null,
+    "url": "https://to.indeed.com/aadrtzly9nm9",
+    "status": "excluded",
+    "company": "Aflac",
+    "title": "Security Incident Response Consultant"
+  },
+  "jci-sr-analyst-exposure-management": {
+    "first_seen": "2026-12-06",
+    "score": null,
+    "url": "https://to.indeed.com/aaf9t9ssztwr",
+    "status": "excluded",
+    "company": "Johnson Controls",
+    "title": "Sr. Analyst, Exposure Management"
+  },
+  "krafton-senior-game-security-swe": {
+    "first_seen": "2026-12-06",
+    "score": null,
+    "url": "https://to.indeed.com/aa9lzngg7w8x",
+    "status": "excluded",
+    "company": "Krafton",
+    "title": "Senior Game Security Software Engineer"
+  },
+  "snapon-senior-security-infrastructure-engineer": {
+    "first_seen": "2026-12-06",
+    "score": null,
+    "url": "https://to.indeed.com/aa97mbq6kd9r",
+    "status": "excluded",
+    "company": "Snap-on",
+    "title": "Senior Security & Infrastructure Engineer"
+  },
+  "csudh-cyber-security-intern-isa-ne": {
+    "first_seen": "2026-12-06",
+    "score": null,
+    "url": "https://careers.csudh.edu/en-us/job/553999/cyber-security-intern-information-security-analystne",
+    "status": "closed",
+    "company": "CSU Dominguez Hills",
+    "title": "Cyber Security Intern (Information Security Analyst-NE)"
   }
 }
