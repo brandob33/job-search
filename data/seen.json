@@ -2525,5 +2525,85 @@
     "status": "closed",
     "company": "CSU Dominguez Hills",
     "title": "Cyber Security Intern (Information Security Analyst-NE)"
+  },
+  "illumio-security-research-intern-su27": {
+    "first_seen": "2026-12-07",
+    "score": 6,
+    "url": "https://app.joinhandshake.com/jobs/11702577/share_preview",
+    "status": "unverified",
+    "company": "Illumio",
+    "title": "Security Research Intern (Summer 2027)"
+  },
+  "impulse-space-security-operations-engineer-i": {
+    "first_seen": "2026-12-07",
+    "score": 4,
+    "url": "https://www.wearedevelopers.com/jobs/ext/6756938/security-operations-engineer-i",
+    "status": "new",
+    "company": "Impulse Space",
+    "title": "Security Operations Engineer I"
+  },
+  "vast-gsoc-operator-ii-long-beach": {
+    "first_seen": "2026-12-07",
+    "score": 2,
+    "url": "https://to.indeed.com/aa2xdgrbflgj",
+    "status": "new",
+    "company": "Vast",
+    "title": "Global Security Operations Center Operator II"
+  },
+  "northrop-principal-cyber-systems-engineer-la": {
+    "first_seen": "2026-12-07",
+    "score": null,
+    "url": "https://to.indeed.com/aapv48p47kj2",
+    "status": "excluded",
+    "company": "Northrop Grumman",
+    "title": "Principal / Senior Principal Cyber Systems Engineer"
+  },
+  "atrium-senior-cloud-infra-security-engineer": {
+    "first_seen": "2026-12-07",
+    "score": null,
+    "url": "https://to.indeed.com/aadnvq69lwk6",
+    "status": "excluded",
+    "company": "Atrium",
+    "title": "Senior Cloud Infrastructure & Security Engineer"
+  },
+  "browser-company-offensive-ai-security-engineer": {
+    "first_seen": "2026-12-07",
+    "score": null,
+    "url": "https://builtin.com/job/offensive-ai-security-engineer/12927617",
+    "status": "excluded",
+    "company": "The Browser Company",
+    "title": "Offensive AI Security Engineer"
+  },
+  "skylight-principal-staff-product-security-engineer": {
+    "first_seen": "2026-12-07",
+    "score": null,
+    "url": "https://builtin.com/job/principal-or-staff-product-security-engineer/12926316",
+    "status": "excluded",
+    "company": "Skylight",
+    "title": "Principal or Staff Product Security Engineer"
+  },
+  "resend-security-engineer-platform": {
+    "first_seen": "2026-12-07",
+    "score": null,
+    "url": "https://resend.com/careers/8c290ac4-22b4-4072-86e0-b6f5a97213d6",
+    "status": "excluded",
+    "company": "Resend",
+    "title": "Security Engineer, Platform"
+  },
+  "livekit-security-engineer-vuln-mgmt": {
+    "first_seen": "2026-12-07",
+    "score": null,
+    "url": "https://builtin.com/job/security-engineer-vulnerability-management/12925547",
+    "status": "excluded",
+    "company": "LiveKit",
+    "title": "Security Engineer, Vulnerability Management"
+  },
+  "penn-mutual-infosec-engineer-iii": {
+    "first_seen": "2026-12-07",
+    "score": null,
+    "url": "https://builtin.com/job/information-security-engineer-iii/12924079",
+    "status": "excluded",
+    "company": "Penn Mutual",
+    "title": "Information Security Engineer III"
   }
 }
