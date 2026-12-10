@@ -2725,5 +2725,93 @@
     "status": "unverified",
     "company": "Fedcap Apex Acquisition",
     "title": "Security Engineer"
+  },
+  "heartflow-infosec-analyst-intern-su27": {
+    "first_seen": "2026-12-10",
+    "score": 7,
+    "url": "https://to.indeed.com/aafz2cylmchd",
+    "status": "tailored",
+    "company": "Heartflow",
+    "title": "Information Security Analyst Intern (Summer 2027)"
+  },
+  "illumio-security-compliance-analyst-intern-su27": {
+    "first_seen": "2026-12-10",
+    "score": 5,
+    "url": "https://jobs.generalcatalyst.com/companies/illumio-2/jobs/100171737-security-and-compliance-analyst-intern",
+    "status": "unverified",
+    "company": "Illumio",
+    "title": "Security and Compliance Analyst Intern (Summer 2027)"
+  },
+  "general-matter-security-engineer-la": {
+    "first_seen": "2026-12-10",
+    "score": null,
+    "url": "https://to.indeed.com/aaktvyxdcx4t",
+    "status": "excluded",
+    "company": "General Matter",
+    "title": "Security Engineer"
+  },
+  "castelion-isse-torrance": {
+    "first_seen": "2026-12-10",
+    "score": 2,
+    "url": "https://to.indeed.com/aantnvg269ps",
+    "status": "excluded",
+    "company": "Castelion",
+    "title": "Information System Security Engineer (ISSE)"
+  },
+  "varda-cloud-security-engineer": {
+    "first_seen": "2026-12-10",
+    "score": null,
+    "url": "https://to.indeed.com/aa6kd88wkytj",
+    "status": "excluded",
+    "company": "Varda Space Industries",
+    "title": "Cloud Security Engineer"
+  },
+  "deloitte-cyber-forward-deployed-engineer-costa-mesa": {
+    "first_seen": "2026-12-10",
+    "score": 3,
+    "url": "https://to.indeed.com/aakrchjrjycc",
+    "status": "new",
+    "company": "Deloitte",
+    "title": "Cyber Forward Deployed Engineer/Architect (Senior Consultant)"
+  },
+  "riot-senior-security-engineer-player-security": {
+    "first_seen": "2026-12-10",
+    "score": null,
+    "url": "https://to.indeed.com/aamxxvjfgrfr",
+    "status": "excluded",
+    "company": "Riot Games",
+    "title": "Senior Security Engineer, Player Security"
+  },
+  "true-anomaly-staff-kubernetes-security-engineer": {
+    "first_seen": "2026-12-10",
+    "score": null,
+    "url": "https://to.indeed.com/aasthtgznt7p",
+    "status": "excluded",
+    "company": "True Anomaly",
+    "title": "Staff Kubernetes Security Engineer"
+  },
+  "tricon-senior-network-security-engineer": {
+    "first_seen": "2026-12-10",
+    "score": null,
+    "url": "https://to.indeed.com/aarqx9bfmcnf",
+    "status": "excluded",
+    "company": "Tricon",
+    "title": "Senior Network Security Engineer"
+  },
+  "boeing-associate-industrial-security-analyst-seal-beach": {
+    "first_seen": "2026-12-10",
+    "score": null,
+    "url": "https://to.indeed.com/aagbmc8c9j4t",
+    "status": "excluded",
+    "company": "Boeing",
+    "title": "Associate Industrial Security Analyst"
+  },
+  "citadel-cpm-cybersecurity-service-manager": {
+    "first_seen": "2026-12-10",
+    "score": null,
+    "url": "https://to.indeed.com/aaww8vn9pscs",
+    "status": "excluded",
+    "company": "Citadel CPM",
+    "title": "Cybersecurity Service Manager – Construction"
   }
 }

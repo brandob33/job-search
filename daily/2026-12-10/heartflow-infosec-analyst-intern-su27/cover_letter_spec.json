@@ -1,0 +1,12 @@
+{
+ "date": "December 10, 2026",
+ "company": "Heartflow",
+ "role": "Information Security Analyst Intern (Summer 2027)",
+ "greeting": "Dear Heartflow Information Security Team,",
+ "paragraphs": [
+  "I'm applying for the Summer 2027 Information Security Analyst Intern role in San Francisco. What drew me in is that the program is operational from day one: triaging real alerts, working phishing reports, running vulnerability scans and supporting access reviews, all in an environment where the data is clinical and the stakes are real. I finished my B.S. in Computer Science at UC Irvine (Networked Systems) and I'm continuing in a UCI certificate program. I'm local to Irvine/Orange County during the year and spend summers in Dublin, CA, so the San Francisco office works for me.",
+  "Most of my hands-on security work comes from CommunicAI, an AI-powered iOS app I built and run on the App Store. I own its identity and access controls. I wrote role-based access-control rules that keep users to their own data and block insecure direct object references, privilege escalation and message spoofing, and I test them with 36 adversarial unit tests. Every backend request is checked with server-side authentication, input validation, rate limiting and Firebase App Check. That work maps closely to the least-privilege and access-review side of your role. I've also worked through SQL injection, XSS, CSRF and MITM attacks with Burp Suite and Wireshark.",
+  "I haven't run a SIEM or a phishing queue on the job yet, and that's exactly what I want to learn from your senior staff. The alert-tuning capstone appeals to me most: finding the false positives that waste an analyst's time and writing rules to cut them is the kind of problem I like. I'm taking the CompTIA Security+ exam in January. As captain of UC Irvine's NCAA Division I track and field team, I've learned to communicate clearly with coaching staff and teammates and to follow through on what I commit to.",
+  "I'd welcome the chance to spend Summer 2027 on Heartflow's security team, and I'm happy to talk whenever works for you."
+ ]
+}

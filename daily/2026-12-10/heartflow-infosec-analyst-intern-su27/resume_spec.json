@@ -1,0 +1,40 @@
+{
+ "headline": "Information Security Analyst Intern Candidate | Cyber Security Analyst",
+ "summary": "Computer Science graduate (B.S., UC Irvine, Networked Systems) seeking Heartflow's Summer 2027 Information Security Analyst Intern role in San Francisco, ready to support alert triage, vulnerability management and identity and access control. Secures a production iOS app's access controls; knows networking, packet analysis and web vulnerabilities. Security+ exam January 2027.",
+ "skills": [
+  [
+   "Identity & Access Control",
+   "IAM, Access Control (RBAC), Least Privilege, OAuth 2.0 / OIDC, Secrets Management"
+  ],
+  [
+   "Network Security",
+   "TCP/IP, DNS, TLS, Packet Analysis, MITM, ARP Poisoning, DNS Spoofing"
+  ],
+  [
+   "Web Vulnerability & AppSec",
+   "SQL Injection, XSS, CSRF, IDOR Prevention, Input Validation, Rate Limiting"
+  ],
+  [
+   "Security Tools & Cloud",
+   "Wireshark, Burp Suite, Docker, Git, Google Cloud (Firebase), AWS"
+  ],
+  [
+   "Scripting & Languages",
+   "Python, JavaScript / Node.js, SQL, Swift, C/C++, Java"
+  ],
+  [
+   "Cryptography",
+   "RSA, ECC, SHA-256 Hashing, TLS"
+  ]
+ ],
+ "communicai_bullets": [
+  "Designed role-based access-control rules enforcing least privilege on sensitive user data and blocking insecure direct object references (IDOR), privilege escalation, and message spoofing; validated with 36 adversarial unit tests.",
+  "Implemented multi-provider authentication (Sign in with Apple with nonce + SHA-256 hashing, Google OAuth, and email/password with server-enforced verification) and Firebase App Check (App Attest) on every backend request.",
+  "Built server-authoritative Cloud Functions enforcing authentication, input validation, and per-user and global rate limiting (5 rewrites per user/day); added server-side Apple receipt verification to prevent subscription fraud.",
+  "Implemented data-protection controls including full account and data deletion and scheduled data-retention cleanup, and kept all credentials and secrets out of version control."
+ ],
+ "coursework": "Relevant Coursework: Computer Networks, Security and Privacy, Operating Systems, Software Engineering",
+ "replace": {
+  "Run front-of-house service (expediting, to-go orders, bussing, and direct customer interaction).": "Handle front-of-house service, including expediting, to-go orders, bussing, and direct customer interaction."
+ }
+}
