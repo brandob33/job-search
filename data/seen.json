@@ -2813,5 +2813,125 @@
     "status": "excluded",
     "company": "Citadel CPM",
     "title": "Cybersecurity Service Manager – Construction"
+  },
+  "easy-street-capital-it-security-infrastructure-engineer": {
+    "first_seen": "2026-12-11",
+    "score": 4,
+    "url": "https://to.indeed.com/aabmhjr4bhjy",
+    "status": "new",
+    "company": "Easy Street Capital",
+    "title": "IT Security & Infrastructure Engineer"
+  },
+  "viasat-cybersecurity-software-engineer-intern-su27": {
+    "first_seen": "2026-12-11",
+    "score": 4,
+    "url": "https://to.indeed.com/aa2bmh9snmhr",
+    "status": "new",
+    "company": "Viasat",
+    "title": "Cybersecurity Software Engineer Intern (Summer 2027)"
+  },
+  "granulartek-security-analyst-i-soc": {
+    "first_seen": "2026-12-11",
+    "score": 3,
+    "url": "https://to.indeed.com/aa98fpbkgvh2",
+    "status": "new",
+    "company": "GranularTek LLC",
+    "title": "Security Analyst I (SOC)"
+  },
+  "unitedhealth-associate-cybersecurity-analyst-eden-prairie": {
+    "first_seen": "2026-12-11",
+    "score": 2,
+    "url": "https://to.indeed.com/aardtjsmk4n6",
+    "status": "new",
+    "company": "UnitedHealth Group (Optum)",
+    "title": "Associate Cybersecurity Analyst (CIRT Tier 1)"
+  },
+  "castelion-isso-torrance": {
+    "first_seen": "2026-12-11",
+    "score": 2,
+    "url": "https://to.indeed.com/aanfpnsscx4j",
+    "status": "excluded",
+    "company": "Castelion",
+    "title": "Information System Security Officer (ISSO)"
+  },
+  "riot-manager-anti-cheat-engineering": {
+    "first_seen": "2026-12-11",
+    "score": null,
+    "url": "https://to.indeed.com/aan9wd7ykx6c",
+    "status": "excluded",
+    "company": "Riot Games",
+    "title": "Manager, Anti-Cheat Engineering (Embedded Vanguard)"
+  },
+  "coinbase-staff-blockchain-security-engineer": {
+    "first_seen": "2026-12-11",
+    "score": null,
+    "url": "builtin.com/job/13164578",
+    "status": "excluded",
+    "company": "Coinbase",
+    "title": "Staff Blockchain Security Engineer"
+  },
+  "mongodb-senior-product-security-engineer-assessments": {
+    "first_seen": "2026-12-11",
+    "score": null,
+    "url": "builtin.com/job/13061765",
+    "status": "excluded",
+    "company": "MongoDB",
+    "title": "Senior Product Security Engineer, Assessments"
+  },
+  "mondelez-security-infrastructure-engineer": {
+    "first_seen": "2026-12-11",
+    "score": null,
+    "url": "builtin.com/job/13100990",
+    "status": "excluded",
+    "company": "Mondelez International",
+    "title": "Security Infrastructure Engineer"
+  },
+  "latitude-security-engineer": {
+    "first_seen": "2026-12-11",
+    "score": null,
+    "url": "builtin.com/job/13180115",
+    "status": "excluded",
+    "company": "Latitude",
+    "title": "Security Engineer"
+  },
+  "arc-ai-security-engineer-iii": {
+    "first_seen": "2026-12-11",
+    "score": null,
+    "url": "builtin.com/job/13172936",
+    "status": "excluded",
+    "company": "Airlines Reporting Corporation",
+    "title": "AI Security Engineer III"
+  },
+  "sbt-global-it-support-automation-specialist-hb": {
+    "first_seen": "2026-12-11",
+    "score": null,
+    "url": "Indeed alert email",
+    "status": "excluded",
+    "company": "SBT Global",
+    "title": "IT Support & Automation Specialist"
+  },
+  "knightscope-mission-intelligence-intern": {
+    "first_seen": "2026-12-11",
+    "score": null,
+    "url": "https://to.indeed.com/aaj9d26kkmwj",
+    "status": "excluded",
+    "company": "Knightscope",
+    "title": "Mission Intelligence Intern"
+  },
+  "varda-site-reliability-intern-su27": {
+    "first_seen": "2026-12-11",
+    "score": null,
+    "url": "https://to.indeed.com/aahm7ytxx7st",
+    "status": "excluded",
+    "company": "Varda Space Industries",
+    "title": "Site Reliability Internship - Summer 2027"
+  },
+  "llnl-seaborg-nuclear-science-security-intern-su27": {
+    "first_seen": "2026-12-11",
+    "score": null,
+    "url": "https://to.indeed.com/aarc2gb69gn7",
+    "status": "excluded",
+    "company": "Lawrence Livermore National Laboratory",
+    "title": "Seaborg Institute Nuclear Science and Security Undergraduate Intern"
   }
 }
