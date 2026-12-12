@@ -2933,5 +2933,101 @@
     "status": "excluded",
     "company": "Lawrence Livermore National Laboratory",
     "title": "Seaborg Institute Nuclear Science and Security Undergraduate Intern"
+  },
+  "motorola-swe-cybersecurity-services-intern-su27": {
+    "first_seen": "2026-12-12",
+    "score": 5,
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Missouri-US-Offsite/Software-Engineer-Cybersecurity-Services---2027-Summer-Internship_R70364-1",
+    "status": "unverified",
+    "company": "Motorola Solutions",
+    "title": "Software Engineer Cybersecurity Services - 2027 Summer Internship (R70364)"
+  },
+  "bastion-system-security-assurance-engineer-pasadena": {
+    "first_seen": "2026-12-12",
+    "score": 3,
+    "url": "https://to.indeed.com/aahvy8c7869s",
+    "status": "new",
+    "company": "Bastion Technologies",
+    "title": "System Security Assurance Engineer (NASA/JPL)"
+  },
+  "credence-cyber-damage-assessment-analyst-ii": {
+    "first_seen": "2026-12-12",
+    "score": 2,
+    "url": "https://to.indeed.com/aa8lxchytvt7",
+    "status": "new",
+    "company": "Credence",
+    "title": "Cyber Damage Assessment Intelligence Analyst II"
+  },
+  "varda-security-operations-engineer": {
+    "first_seen": "2026-12-12",
+    "score": null,
+    "url": "https://to.indeed.com/aavzfbswxmxv",
+    "status": "excluded",
+    "company": "Varda Space Industries",
+    "title": "Security Operations Engineer"
+  },
+  "srf-security-network-engineer-la": {
+    "first_seen": "2026-12-12",
+    "score": null,
+    "url": "https://to.indeed.com/aag6dspykjk8",
+    "status": "excluded",
+    "company": "Self-Realization Fellowship Church",
+    "title": "Security & Network Engineer - Onsite"
+  },
+  "deloitte-cti-analyst-senior-consultant-el-segundo": {
+    "first_seen": "2026-12-12",
+    "score": null,
+    "url": "https://to.indeed.com/aatlkb4fdfzv",
+    "status": "excluded",
+    "company": "Deloitte",
+    "title": "Cyber Threat Intel Analyst - Senior Consultant"
+  },
+  "deloitte-soc-l3-shift-lead-el-segundo": {
+    "first_seen": "2026-12-12",
+    "score": null,
+    "url": "https://to.indeed.com/aa47jspv7xvg",
+    "status": "excluded",
+    "company": "Deloitte",
+    "title": "Cyber Operate SOC L3 Analyst / Shift Lead - Senior Consultant"
+  },
+  "castelion-senior-cybersecurity-analyst": {
+    "first_seen": "2026-12-12",
+    "score": null,
+    "url": "https://to.indeed.com/aampsdvmszhn",
+    "status": "excluded",
+    "company": "Castelion",
+    "title": "Senior Cybersecurity Analyst"
+  },
+  "navy-federal-product-security-summer-associate": {
+    "first_seen": "2026-12-12",
+    "score": null,
+    "url": "https://to.indeed.com/aaq6fzjvy2lp",
+    "status": "excluded",
+    "company": "Navy Federal Credit Union",
+    "title": "Summer Associate Internship (Product Security Engineer)"
+  },
+  "mach-industries-help-desk-entry": {
+    "first_seen": "2026-12-12",
+    "score": null,
+    "url": "",
+    "status": "excluded",
+    "company": "Mach Industries",
+    "title": "Help Desk Technician, Entry Level"
+  },
+  "cardea-health-it-intern-oakland": {
+    "first_seen": "2026-12-12",
+    "score": null,
+    "url": "https://to.indeed.com/aavdzwzlpm89",
+    "status": "excluded",
+    "company": "Cardea Health",
+    "title": "IT Intern"
+  },
+  "intellisense-it-systems-engineer": {
+    "first_seen": "2026-12-12",
+    "score": null,
+    "url": "https://to.indeed.com/aathtlg8prdh",
+    "status": "excluded",
+    "company": "Intellisense Systems",
+    "title": "IT Systems Engineer"
   }
 }
