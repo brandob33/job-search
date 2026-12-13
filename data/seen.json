@@ -3029,5 +3029,133 @@
     "status": "excluded",
     "company": "Intellisense Systems",
     "title": "IT Systems Engineer"
+  },
+  "illumio-engineering-intern-product-security-su27": {
+    "first_seen": "2026-12-13",
+    "score": 6,
+    "url": "https://jobs.ashbyhq.com/illumio/8708e622-900e-458a-96b3-ae339329a56d",
+    "status": "unverified",
+    "company": "Illumio",
+    "title": "Engineering Intern, Product Security (Summer 2027)"
+  },
+  "motive-companies-cyber-security-specialist-carson": {
+    "first_seen": "2026-12-13",
+    "score": null,
+    "url": "https://to.indeed.com/aacnsw27mks7",
+    "status": "excluded",
+    "company": "Motive Companies",
+    "title": "Cyber Security Specialist"
+  },
+  "teksystems-iam-security-engineer-la": {
+    "first_seen": "2026-12-13",
+    "score": null,
+    "url": "https://to.indeed.com/aajfg22z7qqd",
+    "status": "excluded",
+    "company": "TEKsystems",
+    "title": "IAM Security Engineer (airport, contract)"
+  },
+  "teksystems-dlp-engineer-la": {
+    "first_seen": "2026-12-13",
+    "score": null,
+    "url": "https://to.indeed.com/aawg6kjprrgt",
+    "status": "excluded",
+    "company": "TEKsystems",
+    "title": "Data Loss Prevention (DLP) Engineer (contract)"
+  },
+  "california-motors-direct-it-specialist": {
+    "first_seen": "2026-12-13",
+    "score": null,
+    "url": "",
+    "status": "excluded",
+    "company": "California Motors Direct",
+    "title": "IT Specialist"
+  },
+  "coinbase-security-engineer-infrastructure-remote": {
+    "first_seen": "2026-12-13",
+    "score": null,
+    "url": "https://builtin.com/job/security-engineer-infrastructure/13202168",
+    "status": "excluded",
+    "company": "Coinbase",
+    "title": "Security Engineer, Infrastructure"
+  },
+  "virtuous-senior-product-security-engineer": {
+    "first_seen": "2026-12-13",
+    "score": null,
+    "url": "https://builtin.com/job/senior-product-security-engineer/13219867",
+    "status": "excluded",
+    "company": "Virtuous",
+    "title": "Senior Product Security Engineer"
+  },
+  "citizens-senior-api-security-engineer": {
+    "first_seen": "2026-12-13",
+    "score": null,
+    "url": "https://builtin.com/job/senior-api-security-engineer/13216721",
+    "status": "excluded",
+    "company": "Citizens",
+    "title": "Senior API Security Engineer"
+  },
+  "delrin-senior-information-security-engineer": {
+    "first_seen": "2026-12-13",
+    "score": null,
+    "url": "https://builtin.com/job/senior-information-security-engineer/13203708",
+    "status": "excluded",
+    "company": "Delrin",
+    "title": "Senior Information Security Engineer"
+  },
+  "sigma-security-engineer-graduate-intern-su26": {
+    "first_seen": "2026-12-13",
+    "score": null,
+    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7639808003",
+    "status": "excluded",
+    "company": "Sigma Computing",
+    "title": "Security Engineer Graduate Intern (Summer 2026)"
+  },
+  "sigma-product-security-graduate-intern-su26": {
+    "first_seen": "2026-12-13",
+    "score": null,
+    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7639806003",
+    "status": "excluded",
+    "company": "Sigma Computing",
+    "title": "Product Security Graduate Intern (Summer 2026)"
+  },
+  "quanta-security-analyst-houston": {
+    "first_seen": "2026-12-13",
+    "score": null,
+    "url": "https://to.indeed.com/aalxthmhgrfc",
+    "status": "excluded",
+    "company": "Quanta Services",
+    "title": "Security Analyst"
+  },
+  "idexx-infosec-risk-compliance-soc2": {
+    "first_seen": "2026-12-13",
+    "score": null,
+    "url": "https://to.indeed.com/aak8h64jdwd6",
+    "status": "excluded",
+    "company": "IDEXX Laboratories",
+    "title": "InfoSec Risk & Compliance Specialist, SOC 2"
+  },
+  "grsee-vciso-remote": {
+    "first_seen": "2026-12-13",
+    "score": null,
+    "url": "https://to.indeed.com/aan26rkbzgbt",
+    "status": "excluded",
+    "company": "GRSee Consulting",
+    "title": "vCISO"
+  },
+  "arctic-wolf-distinguished-engineer-endpoint": {
+    "first_seen": "2026-12-13",
+    "score": null,
+    "url": "https://to.indeed.com/aamhxtxvmjcd",
+    "status": "excluded",
+    "company": "Arctic Wolf",
+    "title": "Distinguished Engineer - Endpoint"
+  },
+  "visa-phd-quantum-security-intern": {
+    "first_seen": "2026-12-13",
+    "score": null,
+    "url": "https://to.indeed.com/aagsnqp2q7y4",
+    "status": "excluded",
+    "company": "Visa",
+    "title": "Staff Research Scientist Intern - PhD Quantum Security"
   }
 }
