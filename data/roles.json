@@ -1823,7 +1823,7 @@
     "work_mode": "onsite",
     "pay": "$23.26-$31.62/hr",
     "score": 6,
-    "status": "applied",
+    "status": "rejected",
     "why": "Wireshark network analysis, crypto, and C/C++/Java/Python cover several of the 'some of' required topics and tools; U.S. person, no clearance needed.",
     "first_seen": "2026-11-23",
     "source": "inbox/linkedin-2026-11-23.json (processed same day on request)",
@@ -1833,7 +1833,8 @@
     "folder": "LLNL - Cybersecurity Undergrad Intern CCISI",
     "files": "daily/2026-11-26/llnl-cybersecurity-undergrad-intern-su27/",
     "deadline": null,
-    "date_applied": "2026-11-26"
+    "date_applied": "2026-11-26",
+    "rejected_on": "2026-12-14"
   },
   {
     "id": "athens-services-security-operations-jr-specialist",
@@ -5317,5 +5318,138 @@
     "why": "PhD students only",
     "main_gap": "Degree level",
     "first_seen": "2026-12-13"
+  },
+  {
+    "id": "meta-product-security-engineer-intern-su27",
+    "company": "Meta",
+    "title": "Product Security Engineer, Intern (Summer 2027)",
+    "location": "Menlo Park, CA",
+    "work_mode": "onsite",
+    "type": "internship",
+    "season": "Summer 2027",
+    "pay": "not shown",
+    "url": "https://www.interndock.com/internships/meta/product-security-engineer-intern-summer-2027-c88913be-fb1a-42fe-8541-320e088d9ffd",
+    "source": "WebSearch",
+    "verified": false,
+    "score": 5,
+    "status": "unverified",
+    "why": "AppSec work (web vuln exploitation, code review in Python/Swift/Java) fits CommunicAI + Burp; Menlo Park ~45 min from Dublin (summer rule). Prior-cycle posting required current full-time Bachelors/Masters enrollment, which would be a drop under the degree-in-progress rule. Posting pages blocked here; unverified.",
+    "first_seen": "2026-12-14"
+  },
+  {
+    "id": "network-coverage-incident-response-analyst",
+    "company": "Network Coverage",
+    "title": "Incident Response Analyst",
+    "location": "Remote",
+    "work_mode": "remote",
+    "type": "fulltime",
+    "pay": "$90K-$100K",
+    "url": "https://to.indeed.com/aabgqrmgwjrz",
+    "source": "Indeed",
+    "verified": true,
+    "score": 4,
+    "status": "new",
+    "why": "Hands-on IR lead role (ransomware/forensics, SIEM/EDR, mentoring Tier 1-2); typically 3+ yrs, equivalent considered. IR/SIEM are his main gaps.",
+    "first_seen": "2026-12-14"
+  },
+  {
+    "id": "deloitte-cyber-threat-hunter-senior-consultant",
+    "company": "Deloitte",
+    "title": "Cyber Threat Hunter - Senior Consultant",
+    "url": "https://to.indeed.com/aackfp9hbm8v",
+    "first_seen": "2026-12-14",
+    "status": "excluded",
+    "score": null,
+    "why": "senior"
+  },
+  {
+    "id": "shein-senior-soc-analyst",
+    "company": "SHEIN",
+    "title": "Senior SOC Analyst",
+    "url": "https://to.indeed.com/aat2rp6n8cmh",
+    "first_seen": "2026-12-14",
+    "status": "excluded",
+    "score": null,
+    "why": "senior"
+  },
+  {
+    "id": "panda-principal-detection-secops-engineer",
+    "company": "Panda Restaurant Group",
+    "title": "Principal Detection and SecOps Engineer",
+    "url": "https://to.indeed.com/aabgfj8lccz8",
+    "first_seen": "2026-12-14",
+    "status": "excluded",
+    "score": null,
+    "why": "senior"
+  },
+  {
+    "id": "frost-sullivan-cyber-market-research-contractor",
+    "company": "Frost & Sullivan",
+    "title": "Independent Contractor - Cybersecurity Market Research Analysts",
+    "url": "https://to.indeed.com/aasxw4kvsxsd",
+    "first_seen": "2026-12-14",
+    "status": "excluded",
+    "score": null,
+    "why": "market research, not security work"
+  },
+  {
+    "id": "disney-global-security-design-engineering-intern-sp27",
+    "company": "Disney",
+    "title": "Global Security Design & Engineering Intern, Spring 2027",
+    "url": "https://www.disneycareers.com/en/job/glendale/global-security-design-and-engineering-intern-spring-2027/391/100816261104",
+    "first_seen": "2026-12-14",
+    "status": "excluded",
+    "score": null,
+    "why": "physical security; Spring full-time"
+  },
+  {
+    "id": "disney-global-security-investigations-intern-sp27",
+    "company": "Disney",
+    "title": "Global Security Investigations Intern, Spring 2027",
+    "url": "https://www.disneycareers.com/en/job/glendale/global-security-investigations-intern-spring-2027/391/100996486400",
+    "first_seen": "2026-12-14",
+    "status": "excluded",
+    "score": null,
+    "why": "not cyber; Spring"
+  },
+  {
+    "id": "neovera-security-analyst-i-reston",
+    "company": "Neovera",
+    "title": "Security Analyst I",
+    "url": "https://to.indeed.com/aafsk2gtzbcw",
+    "first_seen": "2026-12-14",
+    "status": "excluded",
+    "score": null,
+    "why": "location (Reston, VA)"
+  },
+  {
+    "id": "lockheed-college-student-non-technical-sunnyvale",
+    "company": "Lockheed Martin",
+    "title": "College Student - Non-Technical - N3",
+    "url": "https://to.indeed.com/aazlqhj9f2qs",
+    "first_seen": "2026-12-14",
+    "status": "excluded",
+    "score": null,
+    "why": "not security"
+  },
+  {
+    "id": "iss-it-service-desk-analyst-la",
+    "company": "Integrated Security Solutions",
+    "title": "IT Service Desk Analyst (ServiceNow)",
+    "url": "https://to.indeed.com/aa64h7vdhxgg",
+    "first_seen": "2026-12-14",
+    "status": "excluded",
+    "score": null,
+    "why": "helpdesk"
+  },
+  {
+    "id": "la-apparel-junior-backend-developer",
+    "company": "Los Angeles Apparel",
+    "title": "Junior Backend Developer",
+    "url": "gmail:indeed-alert-2026-12-14",
+    "first_seen": "2026-12-14",
+    "status": "excluded",
+    "score": null,
+    "why": "not security"
   }
 ]

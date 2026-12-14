@@ -838,10 +838,11 @@
     "first_seen": "2026-11-23",
     "score": 6,
     "url": "https://jobs.smartrecruiters.com/llnl/3743990016984696",
-    "status": "applied",
+    "status": "rejected",
     "company": "Lawrence Livermore National Laboratory",
     "title": "Cybersecurity Undergraduate Intern - CCISI, Summer 2027",
-    "reason": "Livermore onsite; undergraduate program."
+    "reason": "Livermore onsite; undergraduate program.",
+    "rejected_on": "2026-12-14"
   },
   "athens-services-security-operations-jr-specialist": {
     "first_seen": "2026-11-23",
@@ -3157,5 +3158,111 @@
     "status": "excluded",
     "company": "Visa",
     "title": "Staff Research Scientist Intern - PhD Quantum Security"
+  },
+  "meta-product-security-engineer-intern-su27": {
+    "first_seen": "2026-12-14",
+    "score": 5,
+    "url": "https://www.interndock.com/internships/meta/product-security-engineer-intern-summer-2027-c88913be-fb1a-42fe-8541-320e088d9ffd",
+    "status": "unverified",
+    "company": "Meta",
+    "title": "Product Security Engineer, Intern (Summer 2027)"
+  },
+  "network-coverage-incident-response-analyst": {
+    "first_seen": "2026-12-14",
+    "score": 4,
+    "url": "https://to.indeed.com/aabgqrmgwjrz",
+    "status": "new",
+    "company": "Network Coverage",
+    "title": "Incident Response Analyst"
+  },
+  "deloitte-cyber-threat-hunter-senior-consultant": {
+    "first_seen": "2026-12-14",
+    "score": null,
+    "url": "https://to.indeed.com/aackfp9hbm8v",
+    "status": "excluded",
+    "company": "Deloitte",
+    "title": "Cyber Threat Hunter - Senior Consultant",
+    "reason": "senior"
+  },
+  "shein-senior-soc-analyst": {
+    "first_seen": "2026-12-14",
+    "score": null,
+    "url": "https://to.indeed.com/aat2rp6n8cmh",
+    "status": "excluded",
+    "company": "SHEIN",
+    "title": "Senior SOC Analyst",
+    "reason": "senior"
+  },
+  "panda-principal-detection-secops-engineer": {
+    "first_seen": "2026-12-14",
+    "score": null,
+    "url": "https://to.indeed.com/aabgfj8lccz8",
+    "status": "excluded",
+    "company": "Panda Restaurant Group",
+    "title": "Principal Detection and SecOps Engineer",
+    "reason": "senior"
+  },
+  "frost-sullivan-cyber-market-research-contractor": {
+    "first_seen": "2026-12-14",
+    "score": null,
+    "url": "https://to.indeed.com/aasxw4kvsxsd",
+    "status": "excluded",
+    "company": "Frost & Sullivan",
+    "title": "Independent Contractor - Cybersecurity Market Research Analysts",
+    "reason": "market research, not security work"
+  },
+  "disney-global-security-design-engineering-intern-sp27": {
+    "first_seen": "2026-12-14",
+    "score": null,
+    "url": "https://www.disneycareers.com/en/job/glendale/global-security-design-and-engineering-intern-spring-2027/391/100816261104",
+    "status": "excluded",
+    "company": "Disney",
+    "title": "Global Security Design & Engineering Intern, Spring 2027",
+    "reason": "physical security; Spring full-time"
+  },
+  "disney-global-security-investigations-intern-sp27": {
+    "first_seen": "2026-12-14",
+    "score": null,
+    "url": "https://www.disneycareers.com/en/job/glendale/global-security-investigations-intern-spring-2027/391/100996486400",
+    "status": "excluded",
+    "company": "Disney",
+    "title": "Global Security Investigations Intern, Spring 2027",
+    "reason": "not cyber; Spring"
+  },
+  "neovera-security-analyst-i-reston": {
+    "first_seen": "2026-12-14",
+    "score": null,
+    "url": "https://to.indeed.com/aafsk2gtzbcw",
+    "status": "excluded",
+    "company": "Neovera",
+    "title": "Security Analyst I",
+    "reason": "location (Reston, VA)"
+  },
+  "lockheed-college-student-non-technical-sunnyvale": {
+    "first_seen": "2026-12-14",
+    "score": null,
+    "url": "https://to.indeed.com/aazlqhj9f2qs",
+    "status": "excluded",
+    "company": "Lockheed Martin",
+    "title": "College Student - Non-Technical - N3",
+    "reason": "not security"
+  },
+  "iss-it-service-desk-analyst-la": {
+    "first_seen": "2026-12-14",
+    "score": null,
+    "url": "https://to.indeed.com/aa64h7vdhxgg",
+    "status": "excluded",
+    "company": "Integrated Security Solutions",
+    "title": "IT Service Desk Analyst (ServiceNow)",
+    "reason": "helpdesk"
+  },
+  "la-apparel-junior-backend-developer": {
+    "first_seen": "2026-12-14",
+    "score": null,
+    "url": "gmail:indeed-alert-2026-12-14",
+    "status": "excluded",
+    "company": "Los Angeles Apparel",
+    "title": "Junior Backend Developer",
+    "reason": "not security"
   }
 }
