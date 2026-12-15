@@ -1,0 +1,12 @@
+{
+ "date": "December 15, 2026",
+ "company": "Crowe",
+ "role": "Risk Technology Intern",
+ "greeting": "Dear Crowe Recruiting Team,",
+ "paragraphs": [
+  "I'm applying for the Risk Technology Intern role in Los Angeles. The mix of work in the posting is what drew me in: cybersecurity assessments, logical access and change-management reviews, control testing, and the scripting and test automation that make those reviews repeatable. I finished my B.S. in Computer Science at UC Irvine (Networked Systems) and I'm continuing in a UCI certificate program. I'm local to Irvine/Orange County, so the Los Angeles office works for me.",
+  "Most of my hands-on security work comes from CommunicAI, an AI-powered iOS app I built and run on the App Store. I own its authentication and access controls. I wrote role-based access rules that keep users to their own data and block insecure direct object references, privilege escalation and message spoofing, and I test those controls with 36 adversarial unit tests. Every backend request is checked with server-side authentication, input validation, rate limiting and Firebase App Check, and the app has account deletion and scheduled data-retention cleanup. Designing a control and then writing tests to prove it holds is close to the control-testing side of your role, seen from the builder's side.",
+  "I haven't worked inside a GRC platform or run a formal IT audit yet, and that's what I'd want to learn at Crowe. I pick up new tools quickly, and I'm comfortable writing Python and SQL to check data. I'm taking the CompTIA Security+ exam in January. As captain of UC Irvine's NCAA Division I track and field team, I coordinate with coaching staff and teammates and I'm used to communicating clearly with people who don't share my background.",
+  "I'm available for Summer 2027 and would welcome the chance to talk about the internship."
+ ]
+}

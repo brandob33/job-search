@@ -32,3 +32,4 @@ The next run that can reach the Mac does this, then deletes this file in the sam
 - 2026-12-12 daily search commit (Daily Reports/2026-12-12/report.md; data/ mirror). No new tailored roles.
 - 2026-12-13 daily search commit (Daily Reports/2026-12-13/report.md; data/ mirror). No new tailored roles; Illumio Product Security intern added as an unverified 6.
 - 2026-12-14 daily search commit (Daily Reports/2026-12-14/report.md; data/ mirror). No new tailored roles; LLNL CCISI intern marked rejected.
+- 2026-12-15 daily search commit (Daily Reports/2026-12-15/report.md; data/ mirror). New tailored role: Crowe - Risk Technology Intern (daily/2026-12-15/crowe-risk-technology-intern-la/). Verify + tailor on go: Anduril 2027 New Grad Information Security Engineer (7), Deloitte Cyber Cloud DevSecOps Analyst / Security Engineer I (6), Workday Cybersecurity Engineer Intern (6).

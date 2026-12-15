@@ -3264,5 +3264,205 @@
     "company": "Los Angeles Apparel",
     "title": "Junior Backend Developer",
     "reason": "not security"
+  },
+  "crowe-risk-technology-intern-la": {
+    "first_seen": "2026-12-15",
+    "score": 6,
+    "url": "https://to.indeed.com/aafxb7wzpvjj",
+    "status": "tailored",
+    "company": "Crowe",
+    "title": "Risk Technology Intern"
+  },
+  "anduril-2027-new-grad-information-security-engineer": {
+    "first_seen": "2026-12-15",
+    "score": 7,
+    "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5270839007",
+    "status": "unverified",
+    "company": "Anduril Industries",
+    "title": "2027 New Grad Information Security Engineer"
+  },
+  "deloitte-cyber-cloud-devsecops-analyst-se1-374288": {
+    "first_seen": "2026-12-15",
+    "score": 6,
+    "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Cyber-Cloud-DevSecOps-Analyst-Security-Engineer-I/374288",
+    "status": "unverified",
+    "company": "Deloitte",
+    "title": "Cyber Cloud DevSecOps Analyst / Security Engineer I (374288)"
+  },
+  "workday-cybersecurity-engineer-intern-su27": {
+    "first_seen": "2026-12-15",
+    "score": 6,
+    "url": "https://www.interndock.com/internships/workday/cybersecurity-engineer-intern-b5ae1b37-d0ea-4824-af22-a1308c396619",
+    "status": "unverified",
+    "company": "Workday",
+    "title": "Cybersecurity Engineer Intern (Summer 2027)"
+  },
+  "uci-oit-it-security-analyst": {
+    "first_seen": "2026-12-15",
+    "score": 5,
+    "url": "https://www.edtech.com/jobs/it-security-analyst-87612",
+    "status": "new",
+    "company": "UC Irvine (OIT Information Security)",
+    "title": "IT Security Analyst"
+  },
+  "anduril-2026-junior-analyst-threat-intelligence": {
+    "first_seen": "2026-12-15",
+    "score": 4,
+    "url": "https://jobs.generalcatalyst.com/companies/anduril/jobs/92617813-2026-junior-analyst-threat-intelligence",
+    "status": "new",
+    "company": "Anduril Industries",
+    "title": "2026 Junior Analyst, Threat Intelligence"
+  },
+  "tevora-infosec-associate-soc-compliance": {
+    "first_seen": "2026-12-15",
+    "score": 3,
+    "url": "https://jobs.lever.co/tevora/9d3c1b75-941c-4194-a2da-d24d7ef21980",
+    "status": "new",
+    "company": "Tevora",
+    "title": "Information Security Associate - Senior Associate, SOC 1/SOC 2 Compliance"
+  },
+  "amazon-twitch-security-incident-response-engineer-irvine": {
+    "first_seen": "2026-12-15",
+    "score": null,
+    "url": "https://to.indeed.com/aa9n6xlh4zzh",
+    "status": "duplicate",
+    "company": "Amazon.com (Twitch)",
+    "title": "Security Incident Response Engineer (Indeed repost)",
+    "reason": "same Twitch SIRE role already tailored (twitch-security-incident-response-engineer)"
+  },
+  "confidential-security-engineer-remote-hipaa": {
+    "first_seen": "2026-12-15",
+    "score": null,
+    "url": "https://to.indeed.com/aadmt9g6q4xp",
+    "status": "excluded",
+    "company": "Confidential",
+    "title": "Security Engineer (healthcare, remote)",
+    "reason": "requires 5+ years"
+  },
+  "google-senior-security-engineer-cloud-business-platform-irvine": {
+    "first_seen": "2026-12-15",
+    "score": null,
+    "url": "https://to.indeed.com/aam8cr9hpbbb",
+    "status": "excluded",
+    "company": "Google",
+    "title": "Senior Security Engineer, Google Cloud Business Platform",
+    "reason": "senior"
+  },
+  "immunitybio-senior-cyber-security-engineer-dublin": {
+    "first_seen": "2026-12-15",
+    "score": null,
+    "url": "https://to.indeed.com/aa2dsqldsqnr",
+    "status": "excluded",
+    "company": "ImmunityBio",
+    "title": "Senior Cyber Security Engineer",
+    "reason": "senior; full-time Bay Area"
+  },
+  "entelligence-network-security-engineer-sf": {
+    "first_seen": "2026-12-15",
+    "score": null,
+    "url": "https://to.indeed.com/aaxbtf6dvqk4",
+    "status": "excluded",
+    "company": "Entelligence",
+    "title": "Network Security Engineer",
+    "reason": "full-time Bay Area (location rule)"
+  },
+  "general-medicine-security-engineer-sf": {
+    "first_seen": "2026-12-15",
+    "score": null,
+    "url": "https://to.indeed.com/aazglx944dp7",
+    "status": "excluded",
+    "company": "General Medicine",
+    "title": "Security Engineer (SF)",
+    "reason": "full-time Bay Area (location rule)"
+  },
+  "everforth-senior-soc-analyst-lead-remote": {
+    "first_seen": "2026-12-15",
+    "score": null,
+    "url": "https://to.indeed.com/aaxsp9qwhzvj",
+    "status": "excluded",
+    "company": "Everforth ECS",
+    "title": "Senior SOC Analyst/Lead",
+    "reason": "senior"
+  },
+  "shein-senior-security-engineer-la": {
+    "first_seen": "2026-12-15",
+    "score": null,
+    "url": "https://to.indeed.com/aadbjqjsj9c7",
+    "status": "excluded",
+    "company": "SHEIN",
+    "title": "Senior Security Engineer",
+    "reason": "senior"
+  },
+  "northrop-principal-cyber-security-systems-engineer-el-segundo": {
+    "first_seen": "2026-12-15",
+    "score": null,
+    "url": "https://to.indeed.com/aaztxv6sh87r",
+    "status": "excluded",
+    "company": "Northrop Grumman",
+    "title": "Principal/Sr Principal Cyber Security Systems Engineer",
+    "reason": "principal"
+  },
+  "karman-it-helpdesk-technician": {
+    "first_seen": "2026-12-15",
+    "score": null,
+    "url": "gmail:indeed-alert-2026-12-15",
+    "status": "excluded",
+    "company": "Karman Industries",
+    "title": "IT Helpdesk Technician",
+    "reason": "helpdesk"
+  },
+  "security-industry-specialists-senior-infosec-analyst-culver-city": {
+    "first_seen": "2026-12-15",
+    "score": null,
+    "url": "https://to.indeed.com/aac6jp9psv7s",
+    "status": "excluded",
+    "company": "Security Industry Specialists",
+    "title": "Senior Information Security Analyst",
+    "reason": "senior"
+  },
+  "onebrief-senior-network-security-engineer": {
+    "first_seen": "2026-12-15",
+    "score": null,
+    "url": "builtin:13346034",
+    "status": "excluded",
+    "company": "Onebrief",
+    "title": "Senior Network Security Engineer",
+    "reason": "senior (Built In alert)"
+  },
+  "ais-senior-azure-security-engineer": {
+    "first_seen": "2026-12-15",
+    "score": null,
+    "url": "builtin:13380876",
+    "status": "excluded",
+    "company": "AIS (Applied Information Sciences)",
+    "title": "Senior Azure Security Engineer / Network & Security Engineer",
+    "reason": "senior (Built In alert)"
+  },
+  "microsoft-digital-security-engineer-remote": {
+    "first_seen": "2026-12-15",
+    "score": null,
+    "url": "builtin:13360647",
+    "status": "excluded",
+    "company": "Microsoft",
+    "title": "Digital Security Engineer",
+    "reason": "mid/senior pay band, not entry (Built In alert)"
+  },
+  "anvilogic-staff-security-engineer": {
+    "first_seen": "2026-12-15",
+    "score": null,
+    "url": "builtin:13360280",
+    "status": "excluded",
+    "company": "Anvilogic",
+    "title": "Staff Security Engineer - Cloud & Security Operations",
+    "reason": "staff"
+  },
+  "briviant-backend-developer-intern": {
+    "first_seen": "2026-12-15",
+    "score": null,
+    "url": "gmail:handshake-2026-12-15",
+    "status": "excluded",
+    "company": "Briviant Inc.",
+    "title": "Backend Developer Intern",
+    "reason": "not security"
   }
 }
