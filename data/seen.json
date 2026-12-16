@@ -3464,5 +3464,129 @@
     "company": "Briviant Inc.",
     "title": "Backend Developer Intern",
     "reason": "not security"
+  },
+  "sfo-student-design-trainee-su27": {
+    "first_seen": "2026-12-16",
+    "score": 5,
+    "url": "https://to.indeed.com/aa4kkv7pyrms",
+    "status": "new",
+    "company": "City and County of San Francisco (SFO)",
+    "title": "Student Design Trainee Program, Summer 2027 (5380-5382)"
+  },
+  "millennium-corporate-cybersecurity-analyst-l2-3": {
+    "first_seen": "2026-12-16",
+    "score": 4,
+    "url": "https://to.indeed.com/aatjbjlpdsd6",
+    "status": "new",
+    "company": "Boeing / Millennium Space Systems",
+    "title": "Corporate Cybersecurity Analyst (Level 2-3)"
+  },
+  "ampcus-security-engineer-siem-tustin": {
+    "first_seen": "2026-12-16",
+    "score": null,
+    "url": "https://to.indeed.com/aajpplvsqd98",
+    "status": "excluded",
+    "company": "Ampcus Inc",
+    "title": "Security Engineer (SIEM / Cortex XSIAM)",
+    "reason": "6+ yrs SIEM required"
+  },
+  "crowdstrike-platform-ps-consultant-ng-siem-remote": {
+    "first_seen": "2026-12-16",
+    "score": null,
+    "url": "https://to.indeed.com/aafgshbwhfxw",
+    "status": "excluded",
+    "company": "CrowdStrike",
+    "title": "Platform Professional Services Consultant - NG SIEM (Remote)",
+    "reason": "5 yrs required"
+  },
+  "deloitte-soc-l2-analyst-senior-consultant-el-segundo": {
+    "first_seen": "2026-12-16",
+    "score": null,
+    "url": "https://to.indeed.com/aa8ycdmfsqy7",
+    "status": "excluded",
+    "company": "Deloitte",
+    "title": "Cyber Operate SOC L2 Analyst - Senior Consultant",
+    "reason": "senior consultant"
+  },
+  "deloitte-pqc-senior-consultant-el-segundo": {
+    "first_seen": "2026-12-16",
+    "score": null,
+    "url": "https://to.indeed.com/aapgzp7hyvkj",
+    "status": "excluded",
+    "company": "Deloitte",
+    "title": "Cyber Post-Quantum Cryptography Senior Consultant",
+    "reason": "senior consultant"
+  },
+  "tp-link-senior-enterprise-security-engineer-irvine": {
+    "first_seen": "2026-12-16",
+    "score": null,
+    "url": "https://to.indeed.com/aag77xfzgzkg",
+    "status": "excluded",
+    "company": "TP-LINK",
+    "title": "Senior Enterprise Security Engineer",
+    "reason": "senior"
+  },
+  "mlk-lead-healthcare-infosec-analyst": {
+    "first_seen": "2026-12-16",
+    "score": null,
+    "url": "https://to.indeed.com/aavdqqdvlsg8",
+    "status": "excluded",
+    "company": "MLK Community Healthcare",
+    "title": "Lead Healthcare Information Security Analyst HIT",
+    "reason": "lead"
+  },
+  "boeing-csel-product-security-engineer-mid-lead": {
+    "first_seen": "2026-12-16",
+    "score": null,
+    "url": "https://to.indeed.com/aarpmh9cf4y8",
+    "status": "excluded",
+    "company": "Boeing",
+    "title": "CSEL Product Security Engineer (Mid-Career or Lead)",
+    "reason": "mid/lead"
+  },
+  "boeing-csel-senior-product-security-engineer": {
+    "first_seen": "2026-12-16",
+    "score": null,
+    "url": "https://to.indeed.com/aalr6nw6jym8",
+    "status": "excluded",
+    "company": "Boeing",
+    "title": "CSEL Senior Product Security Engineer",
+    "reason": "senior"
+  },
+  "llnl-nsed-graduate-intern-su27": {
+    "first_seen": "2026-12-16",
+    "score": null,
+    "url": "https://to.indeed.com/aa6yd6yqzks9",
+    "status": "excluded",
+    "company": "Lawrence Livermore National Laboratory",
+    "title": "NSED Graduate Intern - Summer 2027",
+    "reason": "graduate-student program"
+  },
+  "rocket-ems-lead-soc-engineer-l3": {
+    "first_seen": "2026-12-16",
+    "score": null,
+    "url": "https://to.indeed.com/aahwb8jrdn94",
+    "status": "excluded",
+    "company": "Rocket EMS",
+    "title": "Lead SOC Engineer (L3)",
+    "reason": "lead; full-time Bay Area"
+  },
+  "tech-solutions-it-helpdesk-l1": {
+    "first_seen": "2026-12-16",
+    "score": null,
+    "url": "gmail:indeed-alert-2026-12-16",
+    "status": "excluded",
+    "company": "Tech Solutions",
+    "title": "IT Helpdesk Support Technician (L1)",
+    "reason": "helpdesk, not security"
+  },
+  "directdefense-appsec-consultant-co": {
+    "first_seen": "2026-12-16",
+    "score": null,
+    "url": "https://to.indeed.com/aal4yzvn8cky",
+    "status": "excluded",
+    "company": "DirectDefense",
+    "title": "Application Security Consultant",
+    "reason": "Colorado, experienced"
   }
 }
