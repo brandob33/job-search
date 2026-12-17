@@ -5859,5 +5859,125 @@
     "status": "excluded",
     "score": null,
     "why": "Colorado, experienced"
+  },
+  {
+    "id": "chaos-industries-cybersecurity-engineer-product-security",
+    "company": "Chaos Industries",
+    "title": "Cybersecurity Engineer, Product Security",
+    "url": "https://job-boards.greenhouse.io/chaosindustries/jobs/5167345007",
+    "first_seen": "2026-12-17",
+    "status": "excluded",
+    "score": null,
+    "why": "5+ yrs required (El Segundo)"
+  },
+  {
+    "id": "sgnl-product-security-engineer-la",
+    "company": "SGNL",
+    "title": "Product Security Engineer",
+    "url": "https://career.io/job/product-security-engineer-los-angeles-sgnl-1479ed9c5896205e4286a117d402142e",
+    "first_seen": "2026-12-17",
+    "status": "excluded",
+    "score": null,
+    "why": "senior level (~$216K, reports to CISO)"
+  },
+  {
+    "id": "apple-infosec-internship-fy27-singapore",
+    "company": "Apple",
+    "title": "Information Security Internship Program (FY27 Summer Intake)",
+    "url": "https://jobs.anitab.org/companies/apple/jobs/96226162-information-security-internship-program-fy27-summer-intake",
+    "first_seen": "2026-12-17",
+    "status": "excluded",
+    "score": null,
+    "why": "Singapore"
+  },
+  {
+    "id": "in-n-out-cyber-security-intern-2025",
+    "company": "In-N-Out Burgers",
+    "title": "Cyber Security Intern (8-week temp)",
+    "url": "https://talent.innout.com/en_US/careers/JobDetail/Cyber-Security-Intern/7757",
+    "first_seen": "2026-12-17",
+    "status": "excluded",
+    "score": null,
+    "why": "2025 posting (May-Jul 2025), stale; watch for a 2027 version"
+  },
+  {
+    "id": "in-n-out-cyber-security-engineer-iii",
+    "company": "In-N-Out Burgers",
+    "title": "Cyber Security Engineer III",
+    "url": "https://jobs.recruiter.com/jobs/12814804758-cyber-security-engineer-iii",
+    "first_seen": "2026-12-17",
+    "status": "excluded",
+    "score": null,
+    "why": "5+ yrs required"
+  },
+  {
+    "id": "sailpoint-sr-staff-security-engineer-red-team",
+    "company": "SailPoint",
+    "title": "Sr. Staff Security Engineer, Red Team",
+    "url": "https://builtin.com/job/sr-staff-security-engineer-red-team/13691778",
+    "first_seen": "2026-12-17",
+    "status": "excluded",
+    "score": null,
+    "why": "senior"
+  },
+  {
+    "id": "sailpoint-sr-security-engineer-red-team",
+    "company": "SailPoint",
+    "title": "Sr. Security Engineer, Red Team",
+    "url": "https://builtin.com/job/sr-security-engineer-red-team/13691776",
+    "first_seen": "2026-12-17",
+    "status": "excluded",
+    "score": null,
+    "why": "senior"
+  },
+  {
+    "id": "imanage-principal-product-security-engineer",
+    "company": "iManage",
+    "title": "Principal Product Security Engineer",
+    "url": "https://builtin.com/job/principal-product-security-engineer/13661697",
+    "first_seen": "2026-12-17",
+    "status": "excluded",
+    "score": null,
+    "why": "principal"
+  },
+  {
+    "id": "gfiber-network-security-engineer",
+    "company": "gFiber",
+    "title": "Network Security Engineer",
+    "url": "https://builtin.com/job/network-security-engineer/13698048",
+    "first_seen": "2026-12-17",
+    "status": "excluded",
+    "score": null,
+    "why": "mid-level ($116K-$188K), not entry"
+  },
+  {
+    "id": "delinea-offensive-security-engineer",
+    "company": "Delinea",
+    "title": "Offensive Security Engineer",
+    "url": "https://builtin.com/job/offensive-security-engineer/13687521",
+    "first_seen": "2026-12-17",
+    "status": "excluded",
+    "score": null,
+    "why": "mid-level offensive role ($112K-$140K); posting not reachable to confirm years"
+  },
+  {
+    "id": "mantech-acquisition-security-analyst-la",
+    "company": "MANTECH",
+    "title": "Acquisition Security Analyst (Los Angeles)",
+    "url": "https://to.indeed.com/aa7hmx7jnfyj",
+    "first_seen": "2026-12-17",
+    "status": "excluded",
+    "score": null,
+    "why": "industrial/acquisition security, not cyber"
+  },
+  {
+    "id": "uci-food-service-worker",
+    "company": "UC Irvine",
+    "title": "Food Service Worker",
+    "url": "gmail:indeed-alert-2026-12-17",
+    "first_seen": "2026-12-17",
+    "status": "excluded",
+    "score": null,
+    "why": "not security (Indeed alert)"
   }
 ]
