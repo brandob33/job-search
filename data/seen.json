@@ -3720,5 +3720,66 @@
     "status": "excluded",
     "company": "LA Tech Rising",
     "title": "Rising Internship Program, Technical Track (Spring 2027)"
+  },
+  "robert-half-cyber-security-engineer-la-1217": {
+    "first_seen": "2026-12-19",
+    "score": null,
+    "url": "https://to.indeed.com/aacstqjxbwms",
+    "status": "excluded",
+    "company": "Robert Half (client)",
+    "title": "Cyber Security Engineer",
+    "reason": "Staffing-agency mid/senior engineer role ($150K-$165K); level far above entry, details not fetchable"
+  },
+  "toast-staff-engineer-offensive-security": {
+    "first_seen": "2026-12-19",
+    "score": null,
+    "url": "https://builtin.com/job/staff-engineer-offensive-security/13765827",
+    "status": "excluded",
+    "company": "Toast",
+    "title": "Staff Engineer, Offensive Security",
+    "reason": "Staff level"
+  },
+  "keybank-senior-application-edge-security-engineer": {
+    "first_seen": "2026-12-19",
+    "score": null,
+    "url": "https://builtin.com/job/senior-application-edge-security-engineer/13790892",
+    "status": "excluded",
+    "company": "KeyBank",
+    "title": "Senior Application Edge Security Engineer",
+    "reason": "Senior level"
+  },
+  "fieldwire-security-engineer-remote": {
+    "first_seen": "2026-12-19",
+    "score": 3,
+    "url": "https://builtin.com/job/security-engineer/13793552",
+    "status": "new",
+    "company": "Fieldwire by Hilti",
+    "title": "Security Engineer"
+  },
+  "hathiant-system-security-engineer-remote": {
+    "first_seen": "2026-12-19",
+    "score": 3,
+    "url": "https://builtin.com/job/system-security-engineer/13797729",
+    "status": "new",
+    "company": "Hathiant",
+    "title": "System Security Engineer"
+  },
+  "polb-admin-intern-security-uncl26-047": {
+    "first_seen": "2026-12-19",
+    "score": null,
+    "url": "https://www.governmentjobs.com/careers/longbeach/jobs/newprint/5533161",
+    "status": "excluded",
+    "company": "Port of Long Beach (City of Long Beach)",
+    "title": "Administrative Intern (Non-Career) - Security (Cybersecurity Team, UNCL26-047)",
+    "reason": "Closed Nov 13, 2026 (opened Oct 30). Supports the Port Cyber Defense Operations Center; strong local fit, watch for a repost."
+  },
+  "soccd-it-security-analyst-mission-viejo": {
+    "first_seen": "2026-12-19",
+    "score": null,
+    "url": "https://careersingovernment.com/job/729856/information-technology-security-analyst-extended",
+    "status": "excluded",
+    "company": "South Orange County Community College District",
+    "title": "Information Technology Security Analyst",
+    "reason": "2024 posting, no longer available"
   }
 }
