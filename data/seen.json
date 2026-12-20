@@ -3781,5 +3781,32 @@
     "company": "South Orange County Community College District",
     "title": "Information Technology Security Analyst",
     "reason": "2024 posting, no longer available"
+  },
+  "anduril-2027-early-career-software-engineer": {
+    "first_seen": "2026-12-20",
+    "score": null,
+    "url": "",
+    "status": "excluded",
+    "company": "Anduril Industries",
+    "title": "2027 Early Career Software Engineer",
+    "reason": "Generic SWE role, not security (RUNBOOK: ignore generic SWE alert matches)"
+  },
+  "labelbox-cyber-security-intern-contract": {
+    "first_seen": "2026-12-20",
+    "score": 5,
+    "url": "https://job-boards.greenhouse.io/labelbox/jobs/5177341007",
+    "status": "unverified",
+    "company": "Labelbox",
+    "title": "Cyber Security Intern (contract)",
+    "reason": "Likely a repost of the already-seen Labelbox Cyber Security Intern (5); six-month contract, term unclear; Greenhouse blocked so not verified"
+  },
+  "censys-security-research-intern-2027": {
+    "first_seen": "2026-12-20",
+    "score": 3,
+    "url": "https://job-boards.greenhouse.io/censysinternships",
+    "status": "excluded",
+    "company": "Censys",
+    "title": "2027 Security Research Intern",
+    "reason": "Appears to be Ann Arbor HQ, outside both location windows; not verified"
   }
 }
