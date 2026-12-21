@@ -3808,5 +3808,94 @@
     "company": "Censys",
     "title": "2027 Security Research Intern",
     "reason": "Appears to be Ann Arbor HQ, outside both location windows; not verified"
+  },
+  "sunset-studios-it-intern-su27": {
+    "first_seen": "2026-12-21",
+    "score": 6,
+    "url": "https://to.indeed.com/aaht96rxzj9z",
+    "status": "tailored",
+    "company": "Sunset Studios",
+    "title": "2027 NextGen Summer Internship - Information Technology (IT Studio Infrastructure & Helpdesk)"
+  },
+  "booz-allen-cyber-warfare-engineer-el-segundo": {
+    "first_seen": "2026-12-21",
+    "score": null,
+    "url": "https://to.indeed.com/aacw8vjnzpyq",
+    "status": "excluded",
+    "company": "Booz Allen Hamilton",
+    "title": "Cyber Warfare Engineer",
+    "reason": "5+ yrs cybersecurity and active Secret clearance required"
+  },
+  "deloitte-cyber-network-cloud-security-engineer-senior-consultant": {
+    "first_seen": "2026-12-21",
+    "score": null,
+    "url": "https://to.indeed.com/aadzhr99ld2j",
+    "status": "excluded",
+    "company": "Deloitte",
+    "title": "Cyber Network & Cloud Security Engineer / Senior Consultant",
+    "reason": "Senior Consultant level ($105K-$208K); not entry"
+  },
+  "deloitte-cyber-network-cloud-security-eng-managers-2026-12-20": {
+    "first_seen": "2026-12-21",
+    "score": null,
+    "url": "https://to.indeed.com/aax2klv4hw4f",
+    "status": "excluded",
+    "company": "Deloitte",
+    "title": "Cyber Network & Cloud Security Engineering Manager (Cloud Firewall / SASE & Zero Trust / Microsegmentation), Cyber Operate Manager - Detect and Respond, Cyber OT Security Manager",
+    "reason": "Manager level"
+  },
+  "tokio-marine-cyber-incident-management-specialist": {
+    "first_seen": "2026-12-21",
+    "score": null,
+    "url": "https://to.indeed.com/aak9qm2gyghh",
+    "status": "excluded",
+    "company": "Tokio Marine HCC",
+    "title": "Cyber Incident Management Specialist",
+    "reason": "Experienced-level pay band ($103K-$142K); not opened"
+  },
+  "duckduckgo-staff-security-engineer-agentic-appsec": {
+    "first_seen": "2026-12-21",
+    "score": null,
+    "url": "https://builtin.com/job/staff-security-engineer-appsec/13803491",
+    "status": "excluded",
+    "company": "DuckDuckGo",
+    "title": "Staff Security Engineer (Agentic / AppSec)",
+    "reason": "Staff level"
+  },
+  "hathiant-system-security-engineer": {
+    "first_seen": "2026-12-21",
+    "score": null,
+    "url": "https://builtin.com/job/system-security-engineer/13797729",
+    "status": "excluded",
+    "company": "Hathiant",
+    "title": "System Security Engineer",
+    "reason": "Experienced role (Built In alert); not entry"
+  },
+  "fieldwire-security-engineer": {
+    "first_seen": "2026-12-21",
+    "score": null,
+    "url": "https://builtin.com/job/security-engineer/13793552",
+    "status": "excluded",
+    "company": "Fieldwire by Hilti",
+    "title": "Security Engineer",
+    "reason": "Mid-level ($145K-$170K)"
+  },
+  "rubrik-pm-intern-identity-resilience": {
+    "first_seen": "2026-12-21",
+    "score": null,
+    "url": "https://to.indeed.com/aabfx7jdtyn4",
+    "status": "excluded",
+    "company": "Rubrik",
+    "title": "Product Management Intern (Identity Resilience)",
+    "reason": "Product management, not a security role"
+  },
+  "nexon-qa-tester": {
+    "first_seen": "2026-12-21",
+    "score": null,
+    "url": "",
+    "status": "excluded",
+    "company": "Nexon America",
+    "title": "QA Tester",
+    "reason": "Game QA, not security"
   }
 }
