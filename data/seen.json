@@ -289,7 +289,7 @@
     "status": "excluded",
     "company": "ID.me",
     "title": "Product Security Intern 2027",
-    "reason": "onsite Mountain View"
+    "reason": "Duplicate of id-me-summer-intern-2027-product-security-engineering-intern"
   },
   "illumio-product-security-intern": {
     "first_seen": "2026-11-21",
@@ -1458,12 +1458,12 @@
   },
   "id-me-summer-intern-2027-product-security-engineering-intern": {
     "first_seen": "2026-11-26",
-    "score": null,
-    "url": "",
-    "status": "excluded",
+    "score": 7,
+    "url": "https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/8076649003",
+    "status": "unverified",
     "company": "ID.me",
     "title": "Summer Intern 2027 - Product Security Engineering Intern",
-    "reason": "Mountain View, CA (out of area); already excluded in seen list"
+    "reason": "AppSec intern (threat models, design reviews, web vulnerabilities, cloud posture) that matches CommunicAI and Burp work. Excluded Nov 21 for location, before the summer Dublin rule."
   },
   "cloudflare-security-engineer-intern-fall-2026": {
     "first_seen": "2026-11-26",
@@ -2529,11 +2529,12 @@
   },
   "illumio-security-research-intern-su27": {
     "first_seen": "2026-12-07",
-    "score": 6,
-    "url": "https://app.joinhandshake.com/jobs/11702577/share_preview",
-    "status": "unverified",
+    "score": 5,
+    "url": "https://to.indeed.com/aacbtc6z987w",
+    "status": "new",
     "company": "Illumio",
-    "title": "Security Research Intern (Summer 2027)"
+    "title": "Security Research Intern (Summer 2027)",
+    "reason": "Threat-research intern that fits his networking and attack labs, but it requires expected graduation in Winter 2027/Spring 2028, which he cannot meet."
   },
   "impulse-space-security-operations-engineer-i": {
     "first_seen": "2026-12-07",
@@ -2650,10 +2651,11 @@
   "robinhood-enterprise-security-intern-su27": {
     "first_seen": "2026-12-09",
     "score": 3,
-    "url": "https://www.remotejobassistant.com/jobs/enterprise-security-intern-summer-2027-robinhood-fc7b",
-    "status": "unverified",
+    "url": "https://to.indeed.com/aaggsmdjz6qr",
+    "status": "excluded",
     "company": "Robinhood",
-    "title": "Enterprise Security Intern (Summer 2027)"
+    "title": "Enterprise Security Intern (Summer 2027)",
+    "reason": "Confirmed: requires a graduate degree in progress."
   },
   "northrop-principal-cybersecurity-analyst-redondo": {
     "first_seen": "2026-12-09",
@@ -2737,11 +2739,12 @@
   },
   "illumio-security-compliance-analyst-intern-su27": {
     "first_seen": "2026-12-10",
-    "score": 5,
-    "url": "https://jobs.generalcatalyst.com/companies/illumio-2/jobs/100171737-security-and-compliance-analyst-intern",
-    "status": "unverified",
+    "score": 6,
+    "url": "https://to.indeed.com/aajd7cylvkss",
+    "status": "tailored",
     "company": "Illumio",
-    "title": "Security and Compliance Analyst Intern (Summer 2027)"
+    "title": "Security and Compliance Analyst Intern (Summer 2027)",
+    "reason": "Compliance-engineering intern: writes Python/API automation for audit evidence and controls. Every required qualification is met and the posting has no graduation window."
   },
   "general-matter-security-engineer-la": {
     "first_seen": "2026-12-10",
@@ -3897,5 +3900,104 @@
     "company": "Nexon America",
     "title": "QA Tester",
     "reason": "Game QA, not security"
+  },
+  "samsung-sra-knox-security-swe-intern-su27": {
+    "first_seen": "2026-12-22",
+    "score": 3,
+    "url": "https://to.indeed.com/aaww9cjzntyl",
+    "status": "excluded",
+    "company": "Samsung Research America",
+    "title": "2027 Summer Intern, Software Engineer, Knox Security",
+    "reason": "Requires an M.S. or Ph.D. in progress, plus Android internals"
+  },
+  "llnl-computing-undergrad-intern-spring27": {
+    "first_seen": "2026-12-22",
+    "score": null,
+    "url": "https://to.indeed.com/aawcs6zlrq69",
+    "status": "excluded",
+    "company": "Lawrence Livermore National Laboratory",
+    "title": "Computing Undergraduate Student Intern - Spring 2027",
+    "reason": "Spring term (Jan 4-May 28) in Livermore; summer-only location rule, and requires an undergraduate degree in progress"
+  },
+  "mindfort-software-engineer-intern-la": {
+    "first_seen": "2026-12-22",
+    "score": 4,
+    "url": "https://www.ycombinator.com/companies/mindfort/jobs/dTeilnd-software-engineer-intern",
+    "status": "unverified",
+    "company": "MindFort",
+    "title": "Software Engineer Intern (security agents)",
+    "reason": "AI security-agent startup, but a backend/LLM engineering role asking for deep Python and AI-agent experience; no 2027 term shown and a copy dates to April 2026"
+  },
+  "birdi-junior-systems-engineer": {
+    "first_seen": "2026-12-22",
+    "score": 3,
+    "url": "https://to.indeed.com/aasbd6td6br9",
+    "status": "excluded",
+    "company": "Birdi Systems",
+    "title": "Junior Systems Engineer",
+    "reason": "Physical-security and low-voltage field work; wants an EE/ME/systems engineering degree"
+  },
+  "aptiv-interconnect-jr-it-sysadmin": {
+    "first_seen": "2026-12-22",
+    "score": 3,
+    "url": "https://to.indeed.com/aassyjpm6xwp",
+    "status": "excluded",
+    "company": "Aptiv Interconnect",
+    "title": "Junior IT Systems Administrator",
+    "reason": "IT support and sysadmin role, not security; wants 2+ years of helpdesk/sysadmin work"
+  },
+  "absc-cyber-damage-assessment-analyst-ii": {
+    "first_seen": "2026-12-22",
+    "score": null,
+    "url": "https://to.indeed.com/aaln7mqw2xq8",
+    "status": "excluded",
+    "company": "Absolute Business Solutions Corp.",
+    "title": "Cyber Damage Assessment Intelligence Analyst II",
+    "reason": "Active TS/SCI required; onsite in Maryland"
+  },
+  "spacex-sr-security-software-engineer-falcon": {
+    "first_seen": "2026-12-22",
+    "score": null,
+    "url": "https://to.indeed.com/aap2fblg6jdk",
+    "status": "excluded",
+    "company": "SpaceX",
+    "title": "Sr. Security Software Engineer (Falcon, Dragon, Starfall)",
+    "reason": "Senior title"
+  },
+  "az-cyber-dfir-specialist-remote": {
+    "first_seen": "2026-12-22",
+    "score": null,
+    "url": "https://to.indeed.com/aawmdwnpvf9f",
+    "status": "excluded",
+    "company": "AZ Cyber Security Solutions",
+    "title": "Digital Forensics and Incident Response (DFIR) Specialist",
+    "reason": "Experienced-level pay ($150K-$170K); posting not opened"
+  },
+  "legence-lead-cybersecurity-specialist": {
+    "first_seen": "2026-12-22",
+    "score": null,
+    "url": "https://to.indeed.com/aabptf8hwbk2",
+    "status": "excluded",
+    "company": "Legence",
+    "title": "Lead Cybersecurity Specialist",
+    "reason": "Lead role, out of area"
+  },
+  "public-partnerships-sr-network-security-engineer": {
+    "first_seen": "2026-12-22",
+    "score": null,
+    "url": "https://to.indeed.com/aa8vm9p8twtf",
+    "status": "excluded",
+    "company": "Public Partnerships LLC",
+    "title": "Sr. Network Security Engineer",
+    "reason": "Senior title"
+  },
+  "preferred-travel-group-qa-tester": {
+    "first_seen": "2026-12-22",
+    "score": null,
+    "url": "",
+    "status": "excluded",
+    "company": "Preferred Travel Group",
+    "title": "QA Tester",
+    "reason": "QA role, not security"
   }
 }
