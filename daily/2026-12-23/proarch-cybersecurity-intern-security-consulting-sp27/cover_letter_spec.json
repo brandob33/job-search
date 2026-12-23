@@ -1,0 +1,12 @@
+{
+ "date": "December 23, 2026",
+ "company": "ProArch",
+ "role": "Cybersecurity Intern - Security Consulting (Spring 2027)",
+ "greeting": "Dear ProArch Hiring Team,",
+ "paragraphs": [
+  "ProArch's consulting internship is structured around direct mentor supervision on authorized engagements, with progression from labs and onboarding to real client delivery work. That structure fits where I am: I have hands-on project experience and no professional security background. I completed my B.S. in Computer Science at UC Irvine in June 2026, specializing in Networked Systems, and I'm currently enrolled in UCI's continuing-education certificate program. Learning on supervised engagements, with an offensive focus and time on the defensive side too, is how I'd like to make that step.",
+  "The closest work I can point to is CommunicAI, an AI-powered iOS app I built and run on the App Store with a Google Cloud backend. I designed its role-based access-control rules to block IDOR, privilege escalation, and message spoofing, then validated them with 36 adversarial unit tests. I built server-side controls enforcing authentication, input validation, and rate limiting, and kept all credentials out of version control. Burp Suite and Wireshark are in my toolkit, and I'm taking the CompTIA Security+ exam in January 2027, at the start of this program.",
+  "Scheduling is worth being direct about. I captain UC Irvine's NCAA Division I track and field team, which competes in spring, so some weeks will have meet travel that shifts when I can get hours in. The program's flexible scheduling is what makes 15 to 20 hours a week realistic for me, and I'd want to agree on a schedule around the meet calendar before we start.",
+  "The January 18 to May 7 dates work with that arrangement. I'm also interested in the possible summer 2027 extension, when I'm available full time and could take on a heavier workload."
+ ]
+}

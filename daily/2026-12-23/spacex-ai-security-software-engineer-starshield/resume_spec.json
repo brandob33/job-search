@@ -1,0 +1,40 @@
+{
+ "headline": "AI Security Software Engineer Candidate | Google Gemini Flash & GCP | Python & Security",
+ "summary": "Computer Science graduate (B.S., UC Irvine, Networked Systems) applying for SpaceX's AI Security Software Engineer role on Starshield. Built and operates a production AI-powered iOS app (Google Gemini Flash, GCP) with adversarial access-control testing, OAuth/OIDC authentication, and secrets management. Programs in Python and C/C++.",
+ "skills": [
+  [
+   "Data & AI",
+   "Google Gemini (Gemini Flash), Retrieval-Augmented Generation (RAG), Prompt Engineering, ETL & Data Engineering"
+  ],
+  [
+   "Security",
+   "IAM, OAuth 2.0 / OIDC, RBAC, Input Validation, Secure SDLC, Secrets Management, Packet Analysis"
+  ],
+  [
+   "Cryptography",
+   "RSA, Elliptic-Curve Cryptography (ECC), SHA-256 Hashing, TLS"
+  ],
+  [
+   "Languages",
+   "Python, C/C++, JavaScript / Node.js, Java, Swift, SQL"
+  ],
+  [
+   "Cloud & Backend",
+   "Google Cloud Platform (Firebase, Cloud Functions), AWS, REST APIs, Serverless Architecture"
+  ],
+  [
+   "Tools",
+   "Wireshark, Burp Suite, Docker, Git, Firebase App Check (App Attest)"
+  ]
+ ],
+ "communicai_bullets": [
+  "Designed role-based access-control rules blocking insecure direct object references (IDOR), privilege escalation, and message spoofing; validated with 36 adversarial unit tests.",
+  "Built server-authoritative Cloud Functions enforcing authentication, input validation, and per-user and global rate limiting (5 rewrites per user/day); added server-side Apple receipt verification to detect and block subscription fraud.",
+  "Implemented multi-provider authentication (Sign in with Apple with nonce + SHA-256 hashing, Google OAuth, and email/password with server-enforced verification) and Firebase App Check (App Attest) on every backend request.",
+  "Implemented privacy controls including full account and data deletion and scheduled data-retention cleanup, and kept all credentials and secrets out of version control."
+ ],
+ "coursework": "Relevant Coursework: Security and Privacy, Computer Networks, Operating Systems, Software Engineering",
+ "replace": {
+  "Run front-of-house service (expediting, to-go orders, bussing, and direct customer interaction).": "Handle front-of-house service, including expediting, to-go orders, bussing, and direct customer interaction."
+ }
+}

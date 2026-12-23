@@ -330,8 +330,8 @@
   "spacex-security-engineer": {
     "first_seen": "2026-11-21",
     "score": 6,
-    "url": "https://www.linkedin.com/jobs/view/4421329580/",
-    "status": "unverified",
+    "url": "https://to.indeed.com/aadnqpnnnvvn",
+    "status": "tailored",
     "company": "SpaceX",
     "title": "Security Engineer"
   },
@@ -1116,9 +1116,11 @@
   },
   "spacex-ai-security-software-engineer-starshield": {
     "first_seen": "2026-11-25",
-    "score": null,
-    "url": "https://www.linkedin.com/jobs/view/4477622203/",
-    "status": "unverified"
+    "score": 7,
+    "url": "https://to.indeed.com/aad7gk86npkh",
+    "status": "tailored",
+    "company": "SpaceX",
+    "title": "AI Security Software Engineer (Starshield)"
   },
   "sheppard-systems-security-engineer-night-shift-multiple-offi": {
     "first_seen": "2026-11-25",
@@ -1798,7 +1800,7 @@
     "first_seen": "2026-11-27",
     "score": 7,
     "url": "https://job-boards.greenhouse.io/hpiq/jobs/6116398004",
-    "status": "unverified",
+    "status": "closed",
     "company": "HP IQ",
     "title": "Software Engineering Intern, Product Security / Security (Summer 2027)"
   },
@@ -2361,11 +2363,12 @@
   },
   "central-lense-cybersecurity-bdr-irvine": {
     "first_seen": "2026-12-05",
-    "score": 2,
-    "url": "https://to.indeed.com/aadvw24mw4fy",
+    "score": null,
+    "url": "https://to.indeed.com/aanc2ctz2ybb",
     "status": "excluded",
     "company": "Central Lense",
-    "title": "Cybersecurity Business Development Representative"
+    "title": "Cybersecurity Business Development Representative",
+    "reason": "Sales role"
   },
   "raytheon-senior-system-security-engineer-p3-fullerton": {
     "first_seen": "2026-12-05",
@@ -2942,7 +2945,7 @@
     "first_seen": "2026-12-12",
     "score": 5,
     "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Missouri-US-Offsite/Software-Engineer-Cybersecurity-Services---2027-Summer-Internship_R70364-1",
-    "status": "unverified",
+    "status": "closed",
     "company": "Motorola Solutions",
     "title": "Software Engineer Cybersecurity Services - 2027 Summer Internship (R70364)"
   },
@@ -3038,7 +3041,7 @@
     "first_seen": "2026-12-13",
     "score": 6,
     "url": "https://jobs.ashbyhq.com/illumio/8708e622-900e-458a-96b3-ae339329a56d",
-    "status": "unverified",
+    "status": "closed",
     "company": "Illumio",
     "title": "Engineering Intern, Product Security (Summer 2027)"
   },
@@ -3280,7 +3283,7 @@
     "first_seen": "2026-12-15",
     "score": 7,
     "url": "https://job-boards.greenhouse.io/andurilindustries/jobs/5270839007",
-    "status": "unverified",
+    "status": "closed",
     "company": "Anduril Industries",
     "title": "2027 New Grad Information Security Engineer"
   },
@@ -3294,9 +3297,9 @@
   },
   "workday-cybersecurity-engineer-intern-su27": {
     "first_seen": "2026-12-15",
-    "score": 6,
+    "score": 4,
     "url": "https://www.interndock.com/internships/workday/cybersecurity-engineer-intern-b5ae1b37-d0ea-4824-af22-a1308c396619",
-    "status": "unverified",
+    "status": "closed",
     "company": "Workday",
     "title": "Cybersecurity Engineer Intern (Summer 2027)"
   },
@@ -3999,5 +4002,233 @@
     "company": "Preferred Travel Group",
     "title": "QA Tester",
     "reason": "QA role, not security"
+  },
+  "spacex-software-security-engineer-access-control-secrets-starlink": {
+    "first_seen": "2026-12-23",
+    "score": 6,
+    "url": "https://to.indeed.com/aa2lm6vljhbp",
+    "status": "tailored",
+    "company": "SpaceX",
+    "title": "Software Security Engineer, Access Control and Secrets (Starlink)"
+  },
+  "proarch-cybersecurity-intern-security-consulting-sp27": {
+    "first_seen": "2026-12-23",
+    "score": 6,
+    "url": "https://to.indeed.com/aat7v2gr88xx",
+    "status": "tailored",
+    "company": "ProArch",
+    "title": "Cybersecurity Intern - Security Consulting (Spring 2027)"
+  },
+  "gofundme-infrastructure-security-intern-2027": {
+    "first_seen": "2026-12-23",
+    "score": 8,
+    "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380612",
+    "status": "unverified",
+    "company": "GoFundMe",
+    "title": "Infrastructure Security Intern (2027)"
+  },
+  "guidepoint-associate-iga-engineer-remote": {
+    "first_seen": "2026-12-23",
+    "score": 6,
+    "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/6296339004",
+    "status": "unverified",
+    "company": "GuidePoint Security",
+    "title": "Associate IGA Engineer (Remote in the US)"
+  },
+  "spacex-software-security-engineer-identity-access-starlink": {
+    "first_seen": "2026-12-23",
+    "score": 6,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8969418002",
+    "status": "unverified",
+    "company": "SpaceX",
+    "title": "Software Security Engineer, Identity and Access (Starlink)"
+  },
+  "spacex-software-security-engineer-infrastructure-starlink": {
+    "first_seen": "2026-12-23",
+    "score": 5,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8969453002",
+    "status": "unverified",
+    "company": "SpaceX",
+    "title": "Software Security Engineer, Infrastructure (Starlink)"
+  },
+  "spacex-security-software-engineer-starlink": {
+    "first_seen": "2026-12-23",
+    "score": 5,
+    "url": "https://boards.greenhouse.io/spacex/jobs/8719860002",
+    "status": "unverified",
+    "company": "SpaceX",
+    "title": "Security Software Engineer (Starlink)"
+  },
+  "anduril-associate-systems-security-engineer-program-protection": {
+    "first_seen": "2026-12-23",
+    "score": 5,
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5330155007",
+    "status": "unverified",
+    "company": "Anduril Industries",
+    "title": "Associate Systems Security Engineer, Program Protection"
+  },
+  "milltech-enterprise-security-engineer-remote": {
+    "first_seen": "2026-12-23",
+    "score": null,
+    "url": "https://builtin.com/job/enterprise-security-engineer/13884918",
+    "status": "unverified",
+    "company": "MillTech",
+    "title": "Enterprise Security Engineer"
+  },
+  "amazon-security-engineer-i-cls-appsec-irvine": {
+    "first_seen": "2026-12-23",
+    "score": 5,
+    "url": "https://to.indeed.com/aadm966vrr6b",
+    "status": "need_call",
+    "company": "Amazon",
+    "title": "Security Engineer I, CLS Application Security"
+  },
+  "spacex-security-software-engineer-starshield": {
+    "first_seen": "2026-12-23",
+    "score": 5,
+    "url": "https://to.indeed.com/aaf7jldhzbh2",
+    "status": "need_call",
+    "company": "SpaceX",
+    "title": "Security Software Engineer (Starshield)"
+  },
+  "avertium-cybersecurity-analyst-remote": {
+    "first_seen": "2026-12-23",
+    "score": 4,
+    "url": "https://jobs.lever.co/avertium/166fd7e3-98d4-4538-b47c-42deb19995e8",
+    "status": "new",
+    "company": "Avertium",
+    "title": "CyberSecurity Analyst"
+  },
+  "at-bay-security-analyst-mdr-remote": {
+    "first_seen": "2026-12-23",
+    "score": 4,
+    "url": "https://job-boards.greenhouse.io/atbayjobs/jobs/5788012003",
+    "status": "new",
+    "company": "At-Bay",
+    "title": "Security Analyst, Managed Detection & Response"
+  },
+  "leidos-ai-automation-intern-aa-remote": {
+    "first_seen": "2026-12-23",
+    "score": 4,
+    "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781",
+    "status": "new",
+    "company": "Leidos",
+    "title": "AI/Automation Development Intern - Assessment & Authorization"
+  },
+  "roblox-2027-security-software-engineer-early-career": {
+    "first_seen": "2026-12-23",
+    "score": 4,
+    "url": "https://careers.roblox.com/jobs/8431693",
+    "status": "new",
+    "company": "Roblox",
+    "title": "[2027] Security Software Engineer, Early Career"
+  },
+  "llnl-critical-infrastructure-analysis-undergrad-intern-su27": {
+    "first_seen": "2026-12-23",
+    "score": null,
+    "url": "https://jobs.smartrecruiters.com/LLNL/3743990016610426",
+    "status": "excluded",
+    "company": "Lawrence Livermore National Laboratory",
+    "title": "Critical Infrastructure Analysis Undergraduate Intern - Summer 2027",
+    "reason": "Undergraduates only, and he has graduated; infrastructure modeling, not security"
+  },
+  "gdit-it-ia-specialist-i-la": {
+    "first_seen": "2026-12-23",
+    "score": null,
+    "url": "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/USA-CA-Los-Angeles/Information-Technology-Assurance--IT-IA--Specialist-I_RQ231002-1",
+    "status": "excluded",
+    "company": "GDIT",
+    "title": "Information Technology/Assurance (IT/IA) Specialist I",
+    "reason": "TS/SCI required per aggregator copy"
+  },
+  "hydroform-cybersecurity-specialist-carson": {
+    "first_seen": "2026-12-23",
+    "score": null,
+    "url": "https://to.indeed.com/aahdpfvrd4gy",
+    "status": "excluded",
+    "company": "Hydroform USA",
+    "title": "Cybersecurity Specialist",
+    "reason": "5+ yrs required"
+  },
+  "android-ios-reverse-engineer-remote-2026-12": {
+    "first_seen": "2026-12-23",
+    "score": null,
+    "url": "https://to.indeed.com/aa9hqntw4drd",
+    "status": "excluded",
+    "company": "Unnamed employer (Indeed)",
+    "title": "Android/IOS Reverse Engineer",
+    "reason": "Requires prior social-platform reverse engineering; work is about getting around anti-bot controls"
+  },
+  "gamechanger-staff-security-engineer": {
+    "first_seen": "2026-12-23",
+    "score": null,
+    "url": "https://builtin.com/job/staff-security-engineer-security-architecture/13855936",
+    "status": "excluded",
+    "company": "GameChanger",
+    "title": "Staff Security Engineer, Security Architecture",
+    "reason": "Staff level"
+  },
+  "redox-staff-security-engineer": {
+    "first_seen": "2026-12-23",
+    "score": null,
+    "url": "https://builtin.com/job/staff-security-engineer/13858180",
+    "status": "excluded",
+    "company": "Redox",
+    "title": "Staff Security Engineer",
+    "reason": "Staff level"
+  },
+  "bellese-isse-2": {
+    "first_seen": "2026-12-23",
+    "score": null,
+    "url": "https://builtin.com/job/information-systems-security-engineer-isse-2/13870329",
+    "status": "excluded",
+    "company": "Bellese Technologies",
+    "title": "Information Systems Security Engineer (ISSE-2)",
+    "reason": "Mid-level pay and title; posting not opened"
+  },
+  "paubox-security-engineer-remote": {
+    "first_seen": "2026-12-23",
+    "score": null,
+    "url": "https://builtin.com/job/security-engineer/13845742",
+    "status": "excluded",
+    "company": "Paubox",
+    "title": "Security Engineer",
+    "reason": "Senior-level pay ($180K+); posting not opened"
+  },
+  "intel-infosec-engineer-undergrad-intern-folsom": {
+    "first_seen": "2026-12-23",
+    "score": null,
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Folsom/Information-Security-Engineer-Undergraduate-Intern_JR0287588",
+    "status": "excluded",
+    "company": "Intel",
+    "title": "Information Security Engineer Undergraduate Intern",
+    "reason": "Folsom is more than 1 hr from Dublin"
+  },
+  "qualcomm-security-engineering-intern-su27": {
+    "first_seen": "2026-12-23",
+    "score": null,
+    "url": "https://qualcomm.eightfold.ai/careers/job/446720740636",
+    "status": "excluded",
+    "company": "Qualcomm",
+    "title": "Security (Product, Systems, Cyber) Engineering Internship - Summer 2027",
+    "reason": "San Diego, outside the commute rule"
+  },
+  "bdo-technology-risk-assurance-intern-sj-su27": {
+    "first_seen": "2026-12-23",
+    "score": null,
+    "url": "https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/13972",
+    "status": "excluded",
+    "company": "BDO",
+    "title": "Assurance Intern, Technology Risk Assurance - Summer 2027 (San Jose)",
+    "reason": "Audit role, not security"
+  },
+  "spacex-sr-software-security-engineer-starlink-2026-12": {
+    "first_seen": "2026-12-23",
+    "score": null,
+    "url": "https://to.indeed.com/aadv6f6qzyc6",
+    "status": "excluded",
+    "company": "SpaceX",
+    "title": "Sr. Software Security Engineer (Identity and Access; Infrastructure) (Starlink)",
+    "reason": "Senior; 5+ yrs required"
   }
 }

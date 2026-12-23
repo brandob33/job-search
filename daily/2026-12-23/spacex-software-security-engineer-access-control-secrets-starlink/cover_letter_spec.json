@@ -1,0 +1,12 @@
+{
+ "date": "December 23, 2026",
+ "company": "SpaceX",
+ "role": "Software Security Engineer, Access Control and Secrets (Starlink)",
+ "greeting": "Dear Starlink Security Hiring Team,",
+ "paragraphs": [
+  "Starlink's access control spans satellites, dishes, gateways, and routers operating at once, and designing identity and secrets handling into systems at that scale is a different engineering problem than most security work. I finished my B.S. in Computer Science at UC Irvine in June 2026, specializing in Networked Systems, and I'm now enrolled in UCI's continuing-education certificate program. I am a U.S. citizen, local to Irvine/Orange County, and my target start is summer 2027.",
+  "My clearest relevant work is CommunicAI, an AI-powered iOS app I built and run on the App Store with a Google Cloud backend. I implemented multi-provider authentication using Sign in with Apple with nonce and SHA-256 hashing, Google OAuth 2.0 and OIDC, and email/password with server-enforced verification, plus Firebase App Check (App Attest) on every backend request. I designed role-based Firestore access-control rules to block IDOR, privilege escalation, and message spoofing, then validated them with 36 adversarial unit tests. All credentials and secrets stay out of version control.",
+  "I haven't worked with HSMs, PKI, or secrets infrastructure at distributed scale, and I'll say so plainly. What I bring is a production foundation in OAuth 2.0/OIDC, hands-on design of access-control rules and abuse-prevention checks, Python and C++ experience, and coursework in computer networks, operating systems, and security and privacy. I'm taking the CompTIA Security+ exam in January 2027. Starlink's scope is well beyond what I've shipped, and an engineering team building identity and secrets infrastructure from the ground up is where I'd develop fastest.",
+  "I'm available full time starting summer 2027 and would welcome a conversation about the role."
+ ]
+}

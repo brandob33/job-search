@@ -1,0 +1,12 @@
+{
+ "date": "December 23, 2026",
+ "company": "SpaceX",
+ "role": "Security Engineer (Information Security)",
+ "greeting": "Dear SpaceX Information Security Hiring Team,",
+ "paragraphs": [
+  "SpaceX's Information Security team writes the software that enforces security standards enterprise-wide: authentication services, identity lifecycle automation, cloud policy, and application-level controls. That's a different engineering problem than auth for a single product; the systems need to work reliably across every part of SpaceX's infrastructure. I finished my B.S. in Computer Science at UC Irvine in June 2026, specializing in Networked Systems, and I'm now enrolled in UCI's continuing-education certificate program. I am a U.S. citizen, local to Irvine/Orange County, and my target start is summer 2027.",
+  "My most relevant work is CommunicAI, an AI-powered iOS app I built and run on the App Store with a Google Cloud backend. I built the full authentication layer: Sign in with Apple with nonce and SHA-256 hashing, Google OAuth 2.0 and OIDC, email/password with server-enforced verification, and Firebase App Check (App Attest) on every backend request. I designed role-based Firestore access-control rules to block IDOR, privilege escalation, and message spoofing, then validated them with 36 adversarial unit tests. I also built server-side controls enforcing input validation, per-user and global rate limiting, and Apple receipt verification, with all credentials kept out of version control.",
+  "I haven't worked with PKI, TPMs, HSMs, or enterprise OS hardening, and I'll say so directly. What I bring is a production foundation in OAuth 2.0 and OIDC, Python and C/C++ programming, hands-on work with Google Cloud Platform and Cloud Functions, REST APIs, and coursework in computer networks and operating systems. I'm taking the CompTIA Security+ exam in January 2027. Enterprise identity and access control is where I've focused my project work, and the InfoSec team's scope across all of SpaceX's infrastructure is the kind of problem I want to grow into.",
+  "I'm available full time starting summer 2027 and would welcome the chance to talk."
+ ]
+}

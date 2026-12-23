@@ -1,0 +1,12 @@
+{
+ "date": "December 23, 2026",
+ "company": "SpaceX",
+ "role": "AI Security Software Engineer (Starshield)",
+ "greeting": "Dear Starshield Security Hiring Team,",
+ "paragraphs": [
+  "Starshield's AI security team is working on something specific: making AI security tools that are themselves trustworthy. That's the part that interests me most, because an AI system that finds and fixes vulnerabilities is also a target. I finished my B.S. in Computer Science at UC Irvine in June 2026, specializing in Networked Systems, and I'm now enrolled in UCI's continuing-education certificate program. I am a U.S. citizen; I do not hold a clearance, but I am willing to obtain one and understand the posting does not require one at hire. I am local to Irvine/Orange County and targeting a summer 2027 start.",
+  "My closest relevant work is CommunicAI, an iOS app I built and run on the App Store with a Google Cloud backend. CommunicAI uses Google Gemini Flash for its core functionality, behind server-side Cloud Functions that enforce authentication, input validation, and per-user and global rate limits. I designed the access-control rules, validated them with 36 adversarial unit tests, and kept all credentials out of version control. That work is not autonomous agent engineering, but it is hands-on experience building secure AI integrations and thinking about where they become attack surfaces.",
+  "I want to be direct about what I haven't done: I haven't built autonomous security agents, deployed to Kubernetes, or worked on classified systems. What I bring is a foundation in Python, working knowledge of IAM and OAuth 2.0/OIDC, production experience integrating Gemini into a live product, and a strong interest in securing AI systems. I'm taking the CompTIA Security+ exam in January 2027.",
+  "I'm available full time starting summer 2027 and would welcome a conversation about the team's work."
+ ]
+}
