@@ -1,0 +1,40 @@
+{
+ "headline": "Infrastructure Security Intern Candidate | Cloud & Application Security",
+ "summary": "Computer Science graduate (B.S., UC Irvine, Networked Systems) seeking GoFundMe's 2027 Infrastructure Security Intern role. Shipped a production iOS app on Google Cloud, owning its authentication, access control, and input validation. Writes Python; knows networking, encryption, and common web vulnerabilities. Security+ exam scheduled January 2027.",
+ "skills": [
+  [
+   "Application Security",
+   "SQL Injection, XSS, CSRF, IDOR Prevention, Input Validation, Rate Limiting, Secure SDLC"
+  ],
+  [
+   "Cloud Security & Access",
+   "Google Cloud Platform (Firebase, Firestore, Cloud Functions), AWS, IAM, RBAC, OAuth 2.0 / OIDC, Secrets Management"
+  ],
+  [
+   "Network Security",
+   "Packet Analysis, MITM, ARP Poisoning, DNS Spoofing"
+  ],
+  [
+   "Security Tools",
+   "Burp Suite, Wireshark, Docker, Git, Firebase App Check (App Attest)"
+  ],
+  [
+   "Languages & Scripting",
+   "Python, JavaScript / Node.js, SQL, C/C++, Java, Swift"
+  ],
+  [
+   "Encryption",
+   "RSA, Elliptic-Curve Cryptography (ECC), SHA-256 Hashing, TLS"
+  ]
+ ],
+ "communicai_bullets": [
+  "Designed role-based access-control rules that block insecure direct object references (IDOR), privilege escalation, and message spoofing; validated with 36 adversarial unit tests.",
+  "Implemented multi-provider authentication (Sign in with Apple with nonce + SHA-256 hashing, Google OAuth, and email/password with server-enforced verification) and Firebase App Check (App Attest) on every backend request.",
+  "Built server-authoritative Cloud Functions enforcing authentication, input validation, and per-user and global rate limiting (5 rewrites per user/day); added server-side Apple receipt verification to prevent subscription fraud.",
+  "Implemented privacy controls including full account and data deletion and scheduled data-retention cleanup, and kept all credentials and secrets out of version control."
+ ],
+ "coursework": "Relevant Coursework: Security and Privacy, Computer Networks, Operating Systems, Software Engineering",
+ "replace": {
+  "Run front-of-house service (expediting, to-go orders, bussing, and direct customer interaction).": "Handle front-of-house service, including expediting, to-go orders, bussing, and direct customer interaction."
+ }
+}

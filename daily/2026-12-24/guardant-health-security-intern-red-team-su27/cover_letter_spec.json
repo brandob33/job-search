@@ -1,0 +1,12 @@
+{
+ "date": "December 24, 2026",
+ "company": "Guardant Health",
+ "role": "Security Intern (Summer 2027 Red Team Internship)",
+ "greeting": "Dear Guardant Health Security Team,",
+ "paragraphs": [
+  "This internship has a concrete job in it: stand up Guardant's first threat intelligence service on an open-source platform like MISP, OpenCTI or Yeti, then keep it running. I like that the work doesn't end at deployment. I also appreciate that you weigh independent projects seriously, because that's where my security experience comes from. I finished my B.S. in Computer Science at UC Irvine in June 2026, specializing in Networked Systems, and I'm now in a UCI data science certificate program. I spend summers in Dublin, CA, so I can be on site in Palo Alto on your hybrid schedule.",
+  "My best preparation is CommunicAI, an AI-powered iOS app I built and run on the App Store with a Google Cloud backend. I designed role-based access rules that block IDOR, privilege escalation and message spoofing, then tried to break them with 36 adversarial unit tests. Every backend request goes through server-side authentication, input validation and rate limiting. I also handle the less visible upkeep, including scheduled data-retention cleanup and keeping credentials out of version control. Running a live app has taught me to think about what happens to a system after it ships.",
+  "I haven't used a threat intelligence platform yet, so I'd be learning that part on the job. I'd bring Python, a networking background, and working knowledge of attacks such as SQL injection, XSS, MITM and DNS spoofing, along with tools like Wireshark, Burp Suite and Docker. I'm taking the CompTIA Security+ exam in January 2027. As captain of UC Irvine's NCAA Division I track and field team, I'm used to taking feedback from coaches, passing on what I learn, and being accountable to a group.",
+  "I'm available full time for Summer 2027 and work Pacific hours. I'd welcome a conversation once interviews begin in January, and I'd like to hear which threats your team most wants this service to track first."
+ ]
+}

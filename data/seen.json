@@ -4022,10 +4022,11 @@
   "gofundme-infrastructure-security-intern-2027": {
     "first_seen": "2026-12-23",
     "score": 8,
-    "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380612",
-    "status": "unverified",
+    "url": "https://to.indeed.com/aa62y69kdtkv",
+    "status": "tailored",
     "company": "GoFundMe",
-    "title": "Infrastructure Security Intern (2027)"
+    "title": "Infrastructure Security Intern (2027)",
+    "reason": "Full posting read on Indeed 2026-12-24: no graduation window; accepts certifications or self-directed projects"
   },
   "guidepoint-associate-iga-engineer-remote": {
     "first_seen": "2026-12-23",
@@ -4230,5 +4231,149 @@
     "company": "SpaceX",
     "title": "Sr. Software Security Engineer (Identity and Access; Infrastructure) (Starlink)",
     "reason": "Senior; 5+ yrs required"
+  },
+  "guardant-health-security-intern-red-team-su27": {
+    "first_seen": "2026-12-24",
+    "score": 8,
+    "url": "https://to.indeed.com/aajrrjhp8yzk",
+    "status": "tailored",
+    "company": "Guardant Health",
+    "title": "Security Intern (Summer 2027 Red Team Internship)",
+    "reason": "Summer internship in Palo Alto (summer Dublin rule); asks for interest, Python and self-built experience; reviews start Jan 4"
+  },
+  "extrahop-security-analyst-i-remote": {
+    "first_seen": "2026-12-24",
+    "score": null,
+    "url": "https://job-boards.greenhouse.io/extrahopnetworks/jobs/6298663004",
+    "status": "unverified",
+    "company": "ExtraHop",
+    "title": "Security Analyst I, Security Operations",
+    "reason": "New Dec 24, remote (US); posting could not be read, so not scored"
+  },
+  "indeed-2013-security-compliance-consultant-remote": {
+    "first_seen": "2026-12-24",
+    "score": 4,
+    "url": "https://to.indeed.com/aawv9ng4hbn9",
+    "status": "need_call",
+    "company": "\"2013\" (employer name on Indeed)",
+    "title": "Security and Compliance Consultant",
+    "reason": "No years stated, but broad NIST/ISO/FedRAMP/SIEM scope, no pay, employer not identifiable"
+  },
+  "hwood-group-security-analyst-weho": {
+    "first_seen": "2026-12-24",
+    "score": 3,
+    "url": "https://to.indeed.com/aawzxw78zv88",
+    "status": "excluded",
+    "company": "The h.wood Group",
+    "title": "Security Analyst",
+    "reason": "Requires 3+ yrs security work plus EDR, SIEM and Vanta deployment"
+  },
+  "tesla-product-security-engineer-intern-su27": {
+    "first_seen": "2026-12-24",
+    "score": 3,
+    "url": "https://to.indeed.com/aambdrmckrxd",
+    "status": "excluded",
+    "company": "Tesla",
+    "title": "Internship, Product Security Engineer (Summer 2027)",
+    "reason": "Must graduate Fall 2027-Spring 2028; graduated June 2026"
+  },
+  "raytheon-systems-security-engineer-ii-el-segundo": {
+    "first_seen": "2026-12-24",
+    "score": 3,
+    "url": "https://to.indeed.com/aa6grcyln444",
+    "status": "excluded",
+    "company": "Raytheon",
+    "title": "Systems Security Engineer II - P2",
+    "reason": "2 yrs systems engineering plus SysML/Cameo; Secret clearance listed for day 1"
+  },
+  "raytheon-cyber-software-engineer-ii-anaheim": {
+    "first_seen": "2026-12-24",
+    "score": null,
+    "url": "https://to.indeed.com/aa7hq6z9t4yr",
+    "status": "excluded",
+    "company": "Raytheon",
+    "title": "Cyber Software Engineer II (Anaheim)",
+    "reason": "Active TS/SCI required"
+  },
+  "fns-infrastructure-security-engineer-la-palma": {
+    "first_seen": "2026-12-24",
+    "score": null,
+    "url": "https://to.indeed.com/aa6nh488qjhz",
+    "status": "excluded",
+    "company": "FNS, Inc.",
+    "title": "Infrastructure Security Engineer (La Palma)",
+    "reason": "Professional Korean required"
+  },
+  "monument-cloud-security-engineer-remote": {
+    "first_seen": "2026-12-24",
+    "score": null,
+    "url": "https://to.indeed.com/aayspzf7sgjq",
+    "status": "excluded",
+    "company": "Monument Software",
+    "title": "Cloud Security Engineer",
+    "reason": "4+ yrs required"
+  },
+  "everforth-ecs-cyber-threat-analyst-usps-remote": {
+    "first_seen": "2026-12-24",
+    "score": null,
+    "url": "https://to.indeed.com/aadv7cqytfgt",
+    "status": "excluded",
+    "company": "Everforth ECS",
+    "title": "Cyber-Threat Analyst (USPS detection engineering)",
+    "reason": "4-5 yrs plus Splunk SOAR experience required"
+  },
+  "proautomates-cyber-security-engineer-remote": {
+    "first_seen": "2026-12-24",
+    "score": null,
+    "url": "https://to.indeed.com/aa8d4glq8lwx",
+    "status": "excluded",
+    "company": "ProAutomates",
+    "title": "Cyber Security Engineer",
+    "reason": "CMMC experience and CCP certification required"
+  },
+  "hyundai-autoever-senior-appsec-engineer-irvine": {
+    "first_seen": "2026-12-24",
+    "score": null,
+    "url": "https://to.indeed.com/aadvsyg66glh",
+    "status": "excluded",
+    "company": "Hyundai AutoEver America",
+    "title": "Senior Applications Security Engineer",
+    "reason": "Senior title"
+  },
+  "cedars-sinai-senior-cybersecurity-engineer": {
+    "first_seen": "2026-12-24",
+    "score": null,
+    "url": "https://to.indeed.com/aag4wp6xj4y7",
+    "status": "excluded",
+    "company": "Cedars-Sinai",
+    "title": "Senior Cybersecurity Engineer (SecOps & AI Security)",
+    "reason": "Senior title"
+  },
+  "true-anomaly-staff-security-architect": {
+    "first_seen": "2026-12-24",
+    "score": null,
+    "url": "https://to.indeed.com/aadp9kgbj6hp",
+    "status": "excluded",
+    "company": "True Anomaly",
+    "title": "Staff Security Architect, Mission Software Products",
+    "reason": "Staff level"
+  },
+  "samsung-sra-security-research-engineer-knox-intern-su27": {
+    "first_seen": "2026-12-24",
+    "score": 3,
+    "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002",
+    "status": "excluded",
+    "company": "Samsung Research America",
+    "title": "2027 Summer Intern, Security Research Engineer (KNOX)",
+    "reason": "2027 posting not readable; the 2026 version wanted Android kernel, TrustZone or firmware specialization"
+  },
+  "nightwing-soc-cyber-defense-analyst-t1-remote-wa": {
+    "first_seen": "2026-12-24",
+    "score": null,
+    "url": "https://nwis.wd12.myworkdayjobs.com/NW/job/RWA99-Remote-Washington/SOC-Cyber-Defense-Analyst--Tier-1_JR102364",
+    "status": "excluded",
+    "company": "Nightwing",
+    "title": "SOC Cyber Defense Analyst, Tier 1",
+    "reason": "Remote in Washington state; clearance or citizenship flagged"
   }
 }

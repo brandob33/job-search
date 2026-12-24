@@ -1,0 +1,40 @@
+{
+ "headline": "Security Intern Candidate, Red Team | Cyber Security Analyst",
+ "summary": "Computer Science graduate (B.S., UC Irvine, Networked Systems) seeking Guardant Health's Summer 2027 Security Intern role. Shipped a production AI-powered iOS app on Google Cloud and validated its access controls with 36 adversarial unit tests. Programs in Python. Security+ exam scheduled January 2027.",
+ "skills": [
+  [
+   "Languages",
+   "Python, JavaScript / Node.js, SQL, C/C++, Java, Swift"
+  ],
+  [
+   "Attack Techniques",
+   "SQL Injection, XSS, CSRF, Buffer Overflow, MITM, ARP Poisoning, DNS Spoofing, Packet Analysis"
+  ],
+  [
+   "Security Tools",
+   "Burp Suite, Wireshark, Docker, Git, Firebase App Check (App Attest)"
+  ],
+  [
+   "Defensive Security",
+   "IAM, RBAC, OAuth 2.0 / OIDC, Input Validation, Rate Limiting, Secrets Management, Secure SDLC"
+  ],
+  [
+   "Cloud & Data",
+   "Google Cloud Platform (Firebase, Cloud Functions), AWS, REST APIs, SQL (MySQL), MongoDB, Redis"
+  ],
+  [
+   "Cryptography & AI",
+   "TLS, RSA, ECC, SHA-256 Hashing, Google Gemini, Retrieval-Augmented Generation (RAG)"
+  ]
+ ],
+ "communicai_bullets": [
+  "Designed role-based access-control rules that block insecure direct object references (IDOR), privilege escalation, and message spoofing; validated with 36 adversarial unit tests.",
+  "Built server-authoritative Cloud Functions enforcing authentication, input validation, and per-user and global rate limiting (5 rewrites per user/day); added server-side Apple receipt verification to prevent subscription fraud.",
+  "Implemented multi-provider authentication (Sign in with Apple with nonce + SHA-256 hashing, Google OAuth, and email/password with server-enforced verification) and Firebase App Check (App Attest) on every backend request.",
+  "Implemented privacy controls including full account and data deletion and scheduled data-retention cleanup, and kept all credentials and secrets out of version control."
+ ],
+ "coursework": "Relevant Coursework: Security and Privacy, Computer Networks, Operating Systems, Software Engineering",
+ "replace": {
+  "Run front-of-house service (expediting, to-go orders, bussing, and direct customer interaction).": "Handle front-of-house service, including expediting, to-go orders, bussing, and direct customer interaction."
+ }
+}

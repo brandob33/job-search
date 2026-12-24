@@ -1,0 +1,12 @@
+{
+ "date": "December 24, 2026",
+ "company": "GoFundMe",
+ "role": "Infrastructure Security Intern (2027)",
+ "greeting": "Dear GoFundMe Infrastructure Security Team,",
+ "paragraphs": [
+  "What interests me about this internship is its shape: one project to own, with time alongside Cloud Security, Security Operations and Application Security. I'd like to see how a finding moves between those teams and ends up fixed. GoFundMe also depends on people trusting it with their money and personal stories, which makes that work matter. I finished my B.S. in Computer Science at UC Irvine in June 2026, specializing in Networked Systems, and I'm now in a UCI data science certificate program. I spend summers in Dublin, CA, so I can work from your San Francisco office on the team's hybrid schedule.",
+  "My strongest overlap is in application security and cloud access control. I built CommunicAI, an AI-powered iOS app that's live on the App Store and runs on Google Cloud. I designed its role-based access rules to block IDOR, privilege escalation and message spoofing, and validated them with 36 adversarial unit tests. I set up sign-in through Apple, Google and verified email, and I enforce authentication, input validation and rate limiting on the server. Because I write the code as well as the controls, I can look at a finding from the developer's side and explain a fix clearly.",
+  "Security operations is where I have the most to learn. I haven't worked with a SIEM or handled incidents on a team, and shadowing alert triage and incident reviews is a big part of the appeal. I'd bring Python, a networking background, packet analysis with Wireshark, and familiarity with web attacks such as SQL injection, XSS and CSRF. I'm taking the CompTIA Security+ exam in January 2027. As captain of UC Irvine's NCAA Division I track and field team, I coordinate between teammates and coaches, so clear communication and follow-through are habits.",
+  "I'm available full time for the whole Summer 2027 program, from early June through early August. I'd be glad to talk about the project you have in mind."
+ ]
+}
