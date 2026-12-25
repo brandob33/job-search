@@ -1,0 +1,39 @@
+{
+ "headline": "Network & Security Operations Intern Candidate | Networked Systems | Wireshark",
+ "summary": "Computer Science graduate (B.S., UC Irvine, Networked Systems) applying for NPSS's Network and Security Operations Center (NSOC) Intern role. Coursework in computer networks and security; tools include Wireshark and Burp Suite. Current customer-facing service experience. Security+ exam scheduled January 2027.",
+ "skills": [
+  [
+   "Networking & Network Attacks",
+   "Packet Analysis, TLS, MITM, ARP Poisoning, DNS Spoofing"
+  ],
+  [
+   "Tools",
+   "Wireshark, Burp Suite, Docker, Git, Firebase App Check (App Attest)"
+  ],
+  [
+   "Security",
+   "IAM, OAuth 2.0 / OIDC, RBAC, Input Validation, Rate Limiting, Secrets Management, SQL Injection, XSS, CSRF"
+  ],
+  [
+   "Cloud & Backend",
+   "AWS, Google Cloud Platform (Firebase, Cloud Functions), REST APIs, Serverless Architecture"
+  ],
+  [
+   "Languages",
+   "Python, C/C++, JavaScript / Node.js, Java, SQL, Swift"
+  ],
+  [
+   "Cryptography",
+   "SHA-256 Hashing, RSA, Elliptic-Curve Cryptography (ECC)"
+  ]
+ ],
+ "communicai_bullets": [
+  "Built server-authoritative Cloud Functions enforcing authentication, input validation, and per-user and global rate limiting (5 rewrites per user/day); added server-side Apple receipt verification to detect and block subscription fraud.",
+  "Designed role-based Firestore access-control rules blocking insecure direct object references (IDOR), privilege escalation, and message spoofing; validated with 36 adversarial unit tests.",
+  "Implemented multi-provider authentication (Sign in with Apple with nonce + SHA-256 hashing, Google OAuth, and email/password with server-enforced verification) and Firebase App Check (App Attest) on every backend request."
+ ],
+ "coursework": "Relevant Coursework: Computer Networks, Security and Privacy, Operating Systems, Software Engineering",
+ "replace": {
+  "Run front-of-house service (expediting, to-go orders, bussing, and direct customer interaction).": "Handle front-of-house service, including expediting, to-go orders, bussing, and direct customer interaction."
+ }
+}

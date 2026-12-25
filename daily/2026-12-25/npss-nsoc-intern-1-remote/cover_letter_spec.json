@@ -1,0 +1,12 @@
+{
+ "date": "December 25, 2026",
+ "company": "NPSS",
+ "role": "Network and Security Operations Center Intern 1",
+ "greeting": "Dear NPSS Hiring Team,",
+ "paragraphs": [
+  "Your NSOC intern watches customer networks and firewalls, starts the incident response process, and keeps customers informed until the issue is closed. That combined NOC and SOC work is the experience I'm missing. I completed my B.S. in Computer Science at UC Irvine in June 2026, specializing in Networked Systems, and I'm taking the CompTIA Security+ exam in January 2027. I haven't worked in a SOC or administered a production firewall, so a posting that says it will train the right people got my attention.",
+  "My strongest security work is CommunicAI, an iOS app I built and run on the App Store with a Google Cloud backend. I designed its access-control rules to block IDOR, privilege escalation, and message spoofing, then validated them with 36 adversarial unit tests. I also built the server-side authentication, input validation, and rate limiting. On the network side, my degree covered computer networks and operating systems, and my toolkit includes Wireshark and packet analysis.",
+  "The other half of this job is talking to customers clearly. I work front of house at Sup Noodle Bar, where I deal directly with customers and coordinate with the kitchen to keep service fast and accurate. Before that I was a Certified Trainer at Raising Cane's, teaching crew members to follow service, speed, and food-safety standards. I'd bring the same habits to answering calls, following procedure, and keeping tickets updated.",
+  "On scheduling, I'm local to Orange County, California, so the Friday to Saturday shift would run 4 PM to 4 AM for me. I'm enrolled in a UC Irvine continuing-education certificate program and captain the university's NCAA Division I track and field team, which competes in spring. I'd like to compare the every-other-weekend rotation with the meet calendar before starting, so you know about any conflicts up front. My availability opens up in summer 2027, when I could also cover additional hours."
+ ]
+}
