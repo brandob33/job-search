@@ -1,0 +1,16 @@
+# Baker Tilly: DevSecOps Engineer
+Source: Indeed connector, read 2026-12-26 (https://to.indeed.com/aarryb6bbdjh). Listed Chicago, IL; tagged #LI-Remote. Posted Dec 24, 2026. Full-time, $59,200-$86,400 a year. Indeed shows the employer as "Baker Tilly Canada"; the posting text is Baker Tilly US / Advisory Group. "Please discuss the work location status with your Baker Tilly talent acquisition professional."
+
+Performs DevSecOps engineering, security operations and assigned security control activities. Partners with development, infrastructure, IT operations, security and risk teams to execute security scanning, support vulnerability remediation, maintain control evidence and reduce technology risk under the direction of the Director.
+1. DevSecOps and application security engineering (40%): Configure, run and monitor Mend software composition analysis (SCA) and Invicti dynamic application security testing (DAST) using established standards. Support scanning integration into CI/CD workflows; review findings, troubleshoot scan issues and work with developers to remediate vulnerabilities. Retest fixes, maintain scan records and escalate coverage gaps or unresolved findings.
+2. Security operations and risk remediation coordination (30%): Review vulnerability findings and support patching coordination with technology owners based on established risk priorities. Assist with security event triage, investigation, escalation, incident response and post-incident follow-up. Update remediation tickets, track deadlines, collect closure evidence and escalate overdue or material issues.
+3. Security control execution and assurance support (20%): Execute assigned controls according to established procedures and schedules; maintain accurate evidence and records. Support control monitoring, testing and audit requests; assist control owners with correcting deficiencies. Document exceptions and communicate control execution and remediation status to the Director.
+4. Technical development and continuous improvement (10%): Maintain operational runbooks and technical documentation; collaborate with senior engineers and application teams. Assist with automation of repeatable scanning, reporting and remediation workflows.
+Qualifications:
+- Bachelor's degree in cybersecurity, information technology, computer science or related field preferred, or 5 years' experience in lieu of.
+- Relevant security, cloud or DevSecOps certification (e.g., Security+) preferred.
+- 1-2+ years of relevant experience in cybersecurity, DevSecOps, application security or IT operations.
+- Experience supporting application security scanning, CI/CD workflows, vulnerability or patch management, security event triage, risk remediation or security control activities.
+- Working knowledge of secure SDLC, CI/CD, SCA, DAST, vulnerability management, incident response and security control frameworks (e.g., NIST, ISO 27001).
+- Familiarity with Mend, Invicti or comparable platforms; basic scripting or automation skills and ability to interpret security findings.
+- Strong troubleshooting, analytical, documentation and communication skills; ability to follow established procedures, prioritize assigned work and collaborate across technical teams.

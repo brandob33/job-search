@@ -1,0 +1,12 @@
+{
+ "date": "December 26, 2026",
+ "company": "Siemens Industry Software",
+ "role": "Software Engineer Intern, Infrastructure and Security (Summer 2027, EBS)",
+ "greeting": "Dear Siemens Infrastructure and Security Team,",
+ "paragraphs": [
+  "Finding a vulnerability in a third-party component is only useful if the right developer hears about it. That's the part of this internship I like: bringing vulnerability data in from several sources, connecting it to defect tracking, and giving product teams a clear view of what still needs fixing. It's software engineering with a security purpose, which is the work I want to do. I finished my B.S. in Computer Science at UC Irvine in June 2026, specializing in Networked Systems, and I'm now enrolled in a UCI data science certificate program that covers ETL and SQL.",
+  "I've built software where security was my responsibility. CommunicAI is an AI-powered iOS app I developed that's live on the App Store. I wrote its backend as Node.js Cloud Functions that enforce authentication, input validation and rate limiting on the server, and connected it to outside services including Apple receipt verification. I also designed role-based access rules that block IDOR, privilege escalation and message spoofing, and validated them with 36 adversarial unit tests. Working on both sides taught me to explain a security problem in terms a developer can act on.",
+  "I haven't used static analysis or software composition analysis tools yet, so I'd be learning those with your team. I'd bring C/C++, Java and Python, coursework in security, operating systems and software engineering, and familiarity with weaknesses such as buffer overflows and SQL injection. I'm taking the CompTIA Security+ exam in January 2027. I'm also captain of UC Irvine's NCAA Division I track and field team, where I mentor teammates and coordinate with our coaches, so I'm comfortable speaking up and listening in equal measure.",
+  "I'm a U.S. citizen, need no sponsorship, and am available full time and remotely for Summer 2027. I'd be glad to talk about what your team needs built first."
+ ]
+}

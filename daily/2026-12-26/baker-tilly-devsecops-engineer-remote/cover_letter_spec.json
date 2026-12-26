@@ -1,0 +1,12 @@
+{
+ "date": "December 26, 2026",
+ "company": "Baker Tilly",
+ "role": "DevSecOps Engineer",
+ "greeting": "Dear Baker Tilly Hiring Team,",
+ "paragraphs": [
+  "The largest part of this role is working with developers to get vulnerabilities fixed, then retesting to confirm the fix held. That's what drew me to it. I like security work that ends with better software, and I like that the job pairs it with the records and follow-up that prove a control is working. I finished my B.S. in Computer Science at UC Irvine in June 2026, specializing in Networked Systems, and I'm now in a UCI data science certificate program.",
+  "I come to application security as someone who has shipped an application. I built CommunicAI, an AI-powered iOS app that's live on the App Store and runs on Google Cloud. I designed its role-based access rules to block IDOR, privilege escalation and message spoofing, and validated them with 36 adversarial unit tests. Its server functions enforce authentication, input validation and rate limiting, and I kept all credentials and secrets out of version control. When a scan reports a finding, I can look at it from the developer's side and help work out a practical fix.",
+  "I should be clear about what's new to me. My security experience comes from projects and coursework, and I haven't used Mend or Invicti or handled security events on a team. I do have hands-on familiarity with Burp Suite and Wireshark, know web attacks such as SQL injection, XSS and CSRF, and write Python and Node.js. I'm taking the CompTIA Security+ exam in January 2027. As a certified trainer at Raising Cane's, I taught crew members to meet service and food-safety standards, so following a procedure carefully and helping others do the same is familiar ground.",
+  "I'm based in Irvine, CA, and would work remotely. I'm looking for a summer 2027 start, but I'm open to discussing timing. I'd welcome a conversation about how your team moves a finding from scan to closure."
+ ]
+}
