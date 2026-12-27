@@ -7350,10 +7350,10 @@
     "company": "Hermeus",
     "title": "Cybersecurity Analyst",
     "url": "https://to.indeed.com/aavg2dtn8f8c",
-    "score": 4,
-    "status": "new",
-    "why": "1-3 years in a dedicated cybersecurity role (search summary; not read in full)",
-    "updated": "2026-12-26"
+    "score": 3,
+    "status": "excluded",
+    "why": "Read in full 2026-12-27: requires 1-3 yrs in a dedicated cybersecurity role, hands-on Google SecOps and Microsoft Defender, and end-to-end incident handling",
+    "updated": "2026-12-27"
   },
   {
     "id": "relativity-cybersecurity-engineer-ii-long-beach",
@@ -7519,5 +7519,192 @@
     "status": "excluded",
     "why": "Lead title",
     "updated": "2026-12-26"
+  },
+  {
+    "id": "laserfiche-information-security-analyst-i-long-beach",
+    "first_seen": "2026-12-27",
+    "company": "Laserfiche",
+    "title": "Information Security Analyst I",
+    "url": "https://jobs.jobvite.com/laserfiche/job/o63Rzfwj",
+    "score": 6,
+    "status": "unverified",
+    "why": "Analyst I, hybrid Long Beach (3 days), $40.87-52.88/hr; Security+ preferred. Copies disagree on whether security operations experience is required or preferred; page looks ~267 days old; posting blocked, not verified open",
+    "updated": "2026-12-27"
+  },
+  {
+    "id": "crowdstrike-platform-associate-resident-consultant-r30195",
+    "first_seen": "2026-12-27",
+    "company": "CrowdStrike",
+    "title": "CrowdStrike Platform Associate Resident Consultant (Remote) (R30195)",
+    "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/CrowdStrike-Platform-Associate-Resident-Consultant--Remote-_R30195",
+    "score": 5,
+    "status": "unverified",
+    "why": "$70-95K, basic OS/network/security knowledge; copies ask ~2 yrs IT deployment or security tools; remote tag may be Texas; posting blocked",
+    "updated": "2026-12-27"
+  },
+  {
+    "id": "trail-of-bits-security-engineer-ii-appsec-remote",
+    "first_seen": "2026-12-27",
+    "company": "Trail of Bits",
+    "title": "Security Engineer II, Application Security",
+    "url": "https://apply.workable.com/trailofbits/j/C7FEA82CF5/",
+    "score": 4,
+    "status": "unverified",
+    "why": "Remote AppSec, $140-180K; ~2+ yrs directly relevant and repeated vulnerability discovery, memory corruption; search summary only",
+    "updated": "2026-12-27"
+  },
+  {
+    "id": "at-bay-cyber-analyst-dfir-remote",
+    "first_seen": "2026-12-27",
+    "company": "At-Bay",
+    "title": "Cyber Analyst, Digital Forensics Incident Response",
+    "url": "https://job-boards.greenhouse.io/atbayjobs/jobs/5657977003",
+    "score": 4,
+    "status": "unverified",
+    "why": "Remote; 2 yrs in security operations/IR or another security discipline; search summary only",
+    "updated": "2026-12-27"
+  },
+  {
+    "id": "salesforce-su27-intern-devops-security-government",
+    "first_seen": "2026-12-27",
+    "company": "Salesforce",
+    "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2",
+    "score": 4,
+    "status": "unverified",
+    "why": "SF summer, US citizen required (ok), $43-52/hr; wants prior DevOps/SRE/cloud internship or open-source contributions; sibling role requires Dec 2027+ graduation",
+    "updated": "2026-12-27"
+  },
+  {
+    "id": "coinbase-cyber-defense-response-engineer-remote",
+    "first_seen": "2026-12-27",
+    "company": "Coinbase",
+    "title": "Cyber Defense & Response Engineer",
+    "url": "https://www.coinbase.com/careers/positions/8439388?gh_jid=8439388",
+    "score": 3,
+    "status": "excluded",
+    "why": "2+ yrs in security operations/IR/threat hunting, SIEM and EDR",
+    "updated": "2026-12-27"
+  },
+  {
+    "id": "stripe-software-engineer-vulnerability-management-remote",
+    "first_seen": "2026-12-27",
+    "company": "Stripe",
+    "title": "Software Engineer, Vulnerability Management",
+    "url": "https://stripe.com/jobs/search?gh_jid=8089353",
+    "score": 3,
+    "status": "excluded",
+    "why": "2+ yrs industry experience excluding internships (older copies say 5+), security-domain software engineering",
+    "updated": "2026-12-27"
+  },
+  {
+    "id": "guidepoint-dfir-consultant-remote",
+    "first_seen": "2026-12-27",
+    "company": "GuidePoint Security",
+    "title": "DFIR Consultant",
+    "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/6240609004?gh_jid=6240609004",
+    "score": 2,
+    "status": "excluded",
+    "why": "2 yrs incident response investigations plus 4 yrs IT/infosec, or similar",
+    "updated": "2026-12-27"
+  },
+  {
+    "id": "cotality-graduate-intern-cybersecurity-irvine",
+    "first_seen": "2026-12-27",
+    "company": "Cotality",
+    "title": "Graduate Intern, Cybersecurity",
+    "url": "",
+    "score": null,
+    "status": "unverified",
+    "why": "Irvine; seen only on aggregator pages from ~March 2026; degree in progress; likely an earlier cycle",
+    "updated": "2026-12-27"
+  },
+  {
+    "id": "tcw-information-security-analyst-la",
+    "first_seen": "2026-12-27",
+    "company": "TCW",
+    "title": "Information Security Analyst",
+    "url": "",
+    "score": null,
+    "status": "excluded",
+    "why": "Early-career LA role, but the only listing found looks over a year old",
+    "updated": "2026-12-27"
+  },
+  {
+    "id": "calcareers-dds-security-operations-specialist-542816",
+    "first_seen": "2026-12-27",
+    "company": "CA Department of Developmental Services",
+    "title": "Security Operations Specialist (Central) (IT Specialist I, JC-542816)",
+    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542816",
+    "score": null,
+    "status": "unverified",
+    "why": "Closes 2027-01-13; location unknown; site blocked",
+    "updated": "2026-12-27"
+  },
+  {
+    "id": "calcareers-water-board-security-analyst-542785",
+    "first_seen": "2026-12-27",
+    "company": "CA State Water Resources Control Board",
+    "title": "Security Analyst (IT Specialist I, JC-542785)",
+    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=542785",
+    "score": null,
+    "status": "unverified",
+    "why": "Closes 2027-01-04; location unknown; needs IT Specialist I list eligibility; first reported 2026-12-26",
+    "updated": "2026-12-27"
+  },
+  {
+    "id": "nationwide-it-comsec-manager-el-segundo",
+    "first_seen": "2026-12-27",
+    "company": "Nationwide IT Services",
+    "title": "COMSEC Manager / Communications Security Specialist",
+    "url": "https://to.indeed.com/aaz8srpjvngn",
+    "score": null,
+    "status": "excluded",
+    "why": "Manager title, $134-141K",
+    "updated": "2026-12-27"
+  },
+  {
+    "id": "resultant-security-engineer-mssp",
+    "first_seen": "2026-12-27",
+    "company": "Resultant",
+    "title": "Security Engineer",
+    "url": "https://to.indeed.com/aafqgxqp9xkh",
+    "score": 3,
+    "status": "excluded",
+    "why": "Read in full: hands-on EDR, SIEM, vuln scanning and pentest tooling required; second shift; Indianapolis listing",
+    "updated": "2026-12-27"
+  },
+  {
+    "id": "fujitsu-research-intern-ai-security",
+    "first_seen": "2026-12-27",
+    "company": "Fujitsu",
+    "title": "Research Intern - AI Security",
+    "url": "https://www.jobs.global.fujitsu.com/job/Pittsburgh,-Pennsylvania-Research-Intern,-AI-Security-FRA-PA/4404850/?ats=successfactors",
+    "score": null,
+    "status": "excluded",
+    "why": "Pittsburgh research internship",
+    "updated": "2026-12-27"
+  },
+  {
+    "id": "tiktok-client-security-ml-engineer-intern-sj",
+    "first_seen": "2026-12-27",
+    "company": "TikTok",
+    "title": "Client Security & Data Foundation Machine Learning Engineer Intern",
+    "url": "https://lifeattiktok.com/search/7708750900450134325",
+    "score": null,
+    "status": "excluded",
+    "why": "Machine learning role (title only)",
+    "updated": "2026-12-27"
+  },
+  {
+    "id": "tiktok-privacy-security-ml-engineer-intern-sj",
+    "first_seen": "2026-12-27",
+    "company": "TikTok",
+    "title": "Machine Learning Engineer Intern - TikTok Privacy and Security",
+    "url": "https://lifeattiktok.com/search/7717552744619428101",
+    "score": null,
+    "status": "excluded",
+    "why": "Machine learning role (title only)",
+    "updated": "2026-12-27"
   }
 ]
