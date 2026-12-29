@@ -3305,11 +3305,12 @@
   },
   "uci-oit-it-security-analyst": {
     "first_seen": "2026-12-15",
-    "score": 5,
+    "score": 7,
     "url": "https://www.edtech.com/jobs/it-security-analyst-87612",
-    "status": "new",
+    "status": "unverified",
     "company": "UC Irvine (OIT Information Security)",
-    "title": "IT Security Analyst"
+    "title": "IT Security Analyst",
+    "reason": "Re-scored from 5 on 2026-12-29 from fuller search summaries: req 161539, Irvine hybrid, $36-52.68/hr, posted about Dec 4. Bachelor's or equivalent with 1-3 years of related experience; SIEM and vulnerability tools preferred, not required; Security+ among preferred certs. Not opened; closing date unknown"
   },
   "anduril-2026-junior-analyst-threat-intelligence": {
     "first_seen": "2026-12-15",
@@ -3799,12 +3800,12 @@
   },
   "labelbox-cyber-security-intern-contract": {
     "first_seen": "2026-12-20",
-    "score": 5,
+    "score": 6,
     "url": "https://job-boards.greenhouse.io/labelbox/jobs/5177341007",
     "status": "unverified",
     "company": "Labelbox",
     "title": "Cyber Security Intern (contract)",
-    "reason": "Likely a repost of the already-seen Labelbox Cyber Security Intern (5); six-month contract, term unclear; Greenhouse blocked so not verified"
+    "reason": "Re-scored from 5 on 2026-12-29: listed on Indeed today (posted Dec 9). Summaries describe a fully remote six-month hourly contract, mentorship, vulnerability triage, access-control audits, CI/CD checks, SIEM tuning; main stated requirement is interest in cloud and data security. Full text not read (Indeed rate limit). Hours and start date unknown"
   },
   "censys-security-research-intern-2027": {
     "first_seen": "2026-12-20",
@@ -5032,5 +5033,275 @@
     "company": "Saalex",
     "title": "Cybersecurity Engineer I",
     "reason": "San Diego/Virginia; over 1 hr from Costa Mesa (title/location only)"
+  },
+  "in-n-out-cyber-security-engineer-i-irvine": {
+    "first_seen": "2026-12-29",
+    "score": 6,
+    "url": "https://talent.innout.com/en_US/careers/JobDetail/Cyber-Security-Engineer-I/8739",
+    "status": "unverified",
+    "company": "In-N-Out Burger",
+    "title": "Cyber Security Engineer I",
+    "reason": "Search summaries only: Irvine onsite, about $90-99K. Bachelor's in CS or related plus 2 years in cyber, IT infrastructure or sysadmin; vulnerability scanning, endpoint and SIEM tools preferred only. Req created 2026-08-19, may be stale"
+  },
+  "centene-applications-security-engineer-intern-su27": {
+    "first_seen": "2026-12-29",
+    "score": 6,
+    "url": "https://www.dreamworkhq.com/job/38cfba14-75bf-4d57-8e28-78114cb5de1e",
+    "status": "unverified",
+    "company": "Centene",
+    "title": "Applications Security Engineer Intern (Undergraduate, Summer 2027)",
+    "reason": "Search summaries only: remote, $18-26/hr, vulnerability remediation across apps, libraries, containers and cloud. Must be enrolled in an undergraduate program; tagged Remote-MO, California eligibility and open status unknown"
+  },
+  "centene-iam-analyst-intern-su27": {
+    "first_seen": "2026-12-29",
+    "score": 6,
+    "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/IAM-Analyst-Intern--Undergraduate---Summer-2027-_1667747",
+    "status": "unverified",
+    "company": "Centene",
+    "title": "IAM Analyst Intern (Undergraduate, Summer 2027)",
+    "reason": "Search summaries only: remote, about $18-26/hr, IAM. Must be enrolled in an undergraduate program; tagged Remote-MO, California eligibility and open status unknown"
+  },
+  "centene-security-engineering-ai-automation-intern-su27": {
+    "first_seen": "2026-12-29",
+    "score": 5,
+    "url": "https://go.vansh.nyc/1O4?s=y",
+    "status": "unverified",
+    "company": "Centene",
+    "title": "Undergraduate Security Engineering Intern, AI & Automation",
+    "reason": "Title and list entry only (vanshb03, open, Dec 1); remote; undergraduate enrollment"
+  },
+  "centene-ai-security-architecture-intern-su27": {
+    "first_seen": "2026-12-29",
+    "score": 5,
+    "url": "https://go.vansh.nyc/1O8?s=y",
+    "status": "unverified",
+    "company": "Centene",
+    "title": "Undergraduate AI Security & Security Architecture Intern",
+    "reason": "Title and list entry only (vanshb03, open, Dec 1); remote; undergraduate enrollment"
+  },
+  "centene-firewall-security-engineer-intern-su27": {
+    "first_seen": "2026-12-29",
+    "score": 5,
+    "url": "https://freehire.me/jobs/2027-firewall-security-engineer-intern-undergraduate-centene-corporation-voo36asb",
+    "status": "unverified",
+    "company": "Centene",
+    "title": "2027 Firewall Security Engineer Intern (Undergraduate)",
+    "reason": "Search summaries only: $18-26/hr; firewall workflow documentation and automation; undergraduate enrollment; one listing places it in Missouri"
+  },
+  "centene-cloud-security-ir-intern-su27": {
+    "first_seen": "2026-12-29",
+    "score": 4,
+    "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Cloud-Security-Incident-Response-Analyst-Intern--Undergraduate---Summer-2027-_1667738-1",
+    "status": "unverified",
+    "company": "Centene",
+    "title": "Cloud Security Incident Response Analyst Intern (Undergraduate, Summer 2027)",
+    "reason": "List entry only: remote; incident response gap; undergraduate enrollment"
+  },
+  "centene-cybersecurity-intern-su27": {
+    "first_seen": "2026-12-29",
+    "score": null,
+    "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Cybersecurity-Summer-2027-Intern--Undergraduate-_1660514",
+    "status": "closed",
+    "company": "Centene",
+    "title": "Cybersecurity Summer 2027 Intern (Undergraduate)",
+    "reason": "Marked closed on the vanshb03 list"
+  },
+  "ahead-security-analyst-vulnerability-management-remote": {
+    "first_seen": "2026-12-29",
+    "score": 5,
+    "url": "https://jobs.lever.co/thinkahead/423034b4-f106-45f0-a823-27a10c70e646",
+    "status": "unverified",
+    "company": "AHEAD",
+    "title": "Security Analyst - Vulnerability Management",
+    "reason": "Search summaries only: remote US, $75-105K, posted about Dec 22. 1-3 years in security, vulnerability management or IT ops; Security+ preferred. Asks for hands-on EDR, SIEM, vulnerability management and CSPM, which he lacks"
+  },
+  "west-monroe-cyber-cloud-consultant-la-2027": {
+    "first_seen": "2026-12-29",
+    "score": 5,
+    "url": "https://westmonroe.com/careers/job-details-students?gh_jid=6167299004",
+    "status": "unverified",
+    "company": "West Monroe",
+    "title": "2027 Cybersecurity & Cloud and Infrastructure Consultant",
+    "reason": "Search summaries only: entry-level, Los Angeles, about $99K. Graduation window not shown; 2027 cohort may exclude a June 2026 graduate. 3.0 GPA listed"
+  },
+  "west-monroe-cyber-cloud-consulting-intern-la-su27": {
+    "first_seen": "2026-12-29",
+    "score": 4,
+    "url": "https://www.speedyapply.com/jobs/at/west-monroe/2027-cybersecurity-cloud-and-infrastructure-consulting-intern--2mx5",
+    "status": "unverified",
+    "company": "West Monroe",
+    "title": "2027 Cybersecurity & Cloud and Infrastructure Consulting Intern",
+    "reason": "Search summaries only: Los Angeles, about $40/hr. A sister 2027 LA internship requires graduating Dec 2027-Aug 2028; 3.0 GPA"
+  },
+  "proofpoint-swe-intern-agentic-security-sunnyvale-su27": {
+    "first_seen": "2026-12-29",
+    "score": 4,
+    "url": "https://www.interndock.com/internships/proofpoint/software-engineering-intern-agentic-security-6893bbb0-8960-4dc1-8ac6-e6c012467a15",
+    "status": "unverified",
+    "company": "Proofpoint",
+    "title": "Software Engineering Intern, Agentic Security",
+    "reason": "Search summary only: Sunnyvale; asks for a bachelor's in progress; software-heavy; term unconfirmed"
+  },
+  "idemia-cybersecurity-internship-su27": {
+    "first_seen": "2026-12-29",
+    "score": 4,
+    "url": "https://www.interndock.com/internships/idemia/cybersecurity-internship-62ac5f00-7d37-449f-855a-121cd1b7cb2a",
+    "status": "unverified",
+    "company": "IDEMIA",
+    "title": "Cybersecurity Internship",
+    "reason": "Search summary only: $25/hr, recent graduates accepted, 3.0 GPA, but hybrid with office travel at an unstated site"
+  },
+  "bytedance-swe-project-intern-ai-agent-security-sj": {
+    "first_seen": "2026-12-29",
+    "score": null,
+    "url": "https://go.vansh.nyc/28L?s=y",
+    "status": "unverified",
+    "company": "ByteDance",
+    "title": "Software Engineer Project Intern, AI Agent Security",
+    "reason": "List entry only: San Jose, Dec 23; requirements unknown"
+  },
+  "pwc-cybersecurity-consulting-intern-la-su27": {
+    "first_seen": "2026-12-29",
+    "score": null,
+    "url": "https://www.wayup.com/i-Accounting-j-Cybersecurity-Consulting-Intern-Summer-2027-PwC-392787623140/",
+    "status": "unverified",
+    "company": "PwC",
+    "title": "Cybersecurity Consulting Intern - Summer 2027",
+    "reason": "Los Angeles listed by an aggregator, $29.25-48/hr; graduation window likely after summer 2027; open status unknown"
+  },
+  "calcareers-dgs-security-operation-specialist-541264": {
+    "first_seen": "2026-12-29",
+    "score": null,
+    "url": "https://calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=541264",
+    "status": "unverified",
+    "company": "CA Dept of General Services",
+    "title": "Security Operation Specialist (IT Specialist I)",
+    "reason": "Closes 2027-01-11; hybrid; work location not shown; needs state list eligibility"
+  },
+  "guidepoint-gpsu-application-security-interns": {
+    "first_seen": "2026-12-29",
+    "score": null,
+    "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/6212490004",
+    "status": "excluded",
+    "company": "GuidePoint Security",
+    "title": "GPSU Application Security Interns (6218639004, 6212490004)",
+    "reason": "GPSU spring postings exclude California residents; one of the two is marked closed"
+  },
+  "insmed-cloud-application-security-intern-su27": {
+    "first_seen": "2026-12-29",
+    "score": null,
+    "url": "https://careers.insmed.com/posting/summer-intern-cloud-application-security/R3879/",
+    "status": "excluded",
+    "company": "Insmed",
+    "title": "Summer Intern - Cloud/Application Security",
+    "reason": "Onsite in Bridgewater, NJ"
+  },
+  "alvaka-tier-3-sr-cybersecurity-engineer-irvine": {
+    "first_seen": "2026-12-29",
+    "score": null,
+    "url": "https://to.indeed.com/aaj2xzszqmmq",
+    "status": "excluded",
+    "company": "Alvaka Networks",
+    "title": "TIER 3 Sr Cybersecurity Engineer",
+    "reason": "7+ years required (read in full)"
+  },
+  "dnanexus-identity-devops-engineer-mountain-view": {
+    "first_seen": "2026-12-29",
+    "score": 3,
+    "url": "https://to.indeed.com/aalgcdnpncv8",
+    "status": "excluded",
+    "company": "DNAnexus",
+    "title": "Identity & DevOps Engineer",
+    "reason": "Full-time Bay Area role; also needs 2+ years of hands-on Okta (read in full)"
+  },
+  "esri-sr-application-security-engineer-redlands": {
+    "first_seen": "2026-12-29",
+    "score": null,
+    "url": "https://to.indeed.com/aawd2d7r8knf",
+    "status": "excluded",
+    "company": "Esri",
+    "title": "Sr. Application Security Engineer",
+    "reason": "Senior (title only)"
+  },
+  "unitytec-senior-devsecops-remote": {
+    "first_seen": "2026-12-29",
+    "score": null,
+    "url": "https://to.indeed.com/aarytllb98db",
+    "status": "excluded",
+    "company": "UnityTec",
+    "title": "Senior DevSecOps & Cloud Security Engineer",
+    "reason": "Senior (title only)"
+  },
+  "brightwheel-staff-corporate-security-engineer": {
+    "first_seen": "2026-12-29",
+    "score": null,
+    "url": "https://builtin.com/job/staff-corporate-security-engineer/13998203",
+    "status": "excluded",
+    "company": "brightwheel",
+    "title": "Staff Corporate Security Engineer",
+    "reason": "Staff level (title only)"
+  },
+  "veracity-principal-security-engineer": {
+    "first_seen": "2026-12-29",
+    "score": null,
+    "url": "https://builtin.com/job/principal-security-engineer/13990438",
+    "status": "excluded",
+    "company": "Veracity Insurance Solutions",
+    "title": "Principal Security Engineer",
+    "reason": "Principal level (title only)"
+  },
+  "simonmed-senior-security-engineer": {
+    "first_seen": "2026-12-29",
+    "score": null,
+    "url": "https://builtin.com/job/senior-security-engineer/14002357",
+    "status": "excluded",
+    "company": "SimonMed Imaging",
+    "title": "Senior Security Engineer",
+    "reason": "Senior (title only)"
+  },
+  "rise8-senior-security-engineer": {
+    "first_seen": "2026-12-29",
+    "score": null,
+    "url": "https://builtin.com/job/senior-security-engineer/13990274",
+    "status": "excluded",
+    "company": "Rise8",
+    "title": "Senior Security Engineer",
+    "reason": "Senior (title only)"
+  },
+  "caresource-application-security-developer-iii": {
+    "first_seen": "2026-12-29",
+    "score": null,
+    "url": "https://builtin.com/job/application-security-developer-iii/13977906",
+    "status": "excluded",
+    "company": "CareSource",
+    "title": "Application Security Developer III",
+    "reason": "Level III (title only)"
+  },
+  "agile-defense-security-analyst-china-lake": {
+    "first_seen": "2026-12-29",
+    "score": null,
+    "url": "https://github.com/HackedRico/2027-cyber-jobs",
+    "status": "excluded",
+    "company": "Agile Defense",
+    "title": "Security Analyst",
+    "reason": "China Lake, over 1 hr away (title/location only)"
+  },
+  "royal-electric-cybersecurity-intern-sacramento": {
+    "first_seen": "2026-12-29",
+    "score": null,
+    "url": "https://go.vansh.nyc/1OK?s=y",
+    "status": "excluded",
+    "company": "Royal Electric Company",
+    "title": "Cybersecurity Intern",
+    "reason": "Sacramento, over 1 hr from Dublin (title/location only)"
+  },
+  "roblox-new-grad-security-software-engineer-san-mateo": {
+    "first_seen": "2026-12-29",
+    "score": null,
+    "url": "https://go.vansh.nyc/21N?s=A",
+    "status": "excluded",
+    "company": "Roblox",
+    "title": "Security Software Engineer, New Grad 2027",
+    "reason": "Full-time Bay Area role (title/location only)"
   }
 }
