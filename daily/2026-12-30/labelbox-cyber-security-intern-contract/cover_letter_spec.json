@@ -1,0 +1,12 @@
+{
+ "date": "December 30, 2026",
+ "company": "Labelbox",
+ "role": "Cyber Security Intern (contract)",
+ "greeting": "Dear Labelbox Security Team,",
+ "paragraphs": [
+  "Much of this internship is about access: improving identity workflows, auditing who can reach core data platforms, and tightening controls on cloud resources. That's the area of security I've worked on most, and I'd like to do it for a company whose customers trust it with their training data. I finished my B.S. in Computer Science at UC Irvine in June 2026, specializing in Networked Systems, and I'm now enrolled in a UCI data science certificate program that covers SQL and data engineering.",
+  "My strongest example is CommunicAI, an AI-powered iOS app I built that's live on the App Store. It runs on Google Cloud, using Firestore and Cloud Functions. I designed role-based access rules that block IDOR, privilege escalation and message spoofing, then validated them with 36 adversarial unit tests. The backend enforces authentication, input validation and per-user rate limits on the server, and every request passes Firebase App Check. Writing tests that try to break my own rules taught me to treat access control as something you keep checking, which is how I'd approach your audits.",
+  "I haven't operated a SIEM or run a vulnerability management program, so I'd be learning both from your team. I'd bring Python and Node.js for small automations, hands-on Google Cloud experience, coursework in security and networks, and familiarity with attacks such as SQL injection, XSS and CSRF. I'm taking the CompTIA Security+ exam in January 2027. I'm also captain of UC Irvine's NCAA Division I track and field team, where I mentor teammates and coordinate with our coaches on team standards.",
+  "I'm a U.S. citizen and need no sponsorship. I'm available full time for Summer 2027 and would like to talk about how your six-month term could line up with that. I can work remotely from Irvine, and I spend summers in Dublin, CA, so Bay Area office days are possible then."
+ ]
+}
