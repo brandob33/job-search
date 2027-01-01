@@ -1,0 +1,12 @@
+{
+ "date": "January 1, 2027",
+ "company": "Guardant Health",
+ "role": "Security Intern (Summer 2027 Blue Team Internship)",
+ "greeting": "Dear Guardant Health Security Team,",
+ "paragraphs": [
+  "Your Blue Team posting asks for someone who can connect systems, handle authentication and rate limits, and wants to learn defense by doing it. That is close to the work I've been doing on my own projects, and I'd like to do it for a team that protects patient data. I finished my B.S. in Computer Science at UC Irvine in June 2026, with a specialization in Networked Systems, and I'm now in a UCI data science certificate program. My summers are spent in Dublin, CA, so your Palo Alto hybrid schedule works for me.",
+  "CommunicAI, my AI-powered iOS app on the App Store, is the best example. Its Google Cloud backend ties together Google OAuth, Sign in with Apple, email and password login, and Apple receipt verification to prevent subscription fraud. Cloud Functions enforce authentication, input validation, and both per-user and global rate limits, and Firebase App Check covers every backend request. I wrote the database access rules to block IDOR, privilege escalation and message spoofing, and checked them with 36 adversarial unit tests.",
+  "I also built TracKing, a live race-timing app for an NCAA Division I track coach, with separate coach and athlete interfaces designed around how the coach runs practice. My coursework in Security and Privacy, Computer Networks and Operating Systems gave me the background behind tools like Wireshark and Burp Suite. I haven't used workflow engines such as n8n or Airflow, so I would be learning those with you. As captain of UC Irvine's track and field team, I coordinate with coaches on team standards, and I'm used to taking feedback and acting on it.",
+  "I'm taking the CompTIA Security+ exam in January 2027 and am available full time for Summer 2027, on Pacific hours. I'd be glad to walk through how CommunicAI's access rules and tests work, and to hear what your team most wants to automate or monitor better this year."
+ ]
+}

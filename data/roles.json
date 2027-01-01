@@ -1301,7 +1301,7 @@
     "first_seen": "2026-11-21",
     "source": "Indeed connector (full posting read)",
     "verified": true,
-    "updated": "2026-12-23",
+    "updated": "2027-01-01",
     "folder": "SpaceX - Security Engineer InfoSec",
     "files": "daily/2026-12-23/spacex-security-engineer/",
     "tailored_on": "2026-12-23",
@@ -1311,7 +1311,8 @@
     "posted": "2026-06-15",
     "ats_score": 74,
     "keywords_matched": "identity, authentication, OIDC, OAuth, access control, C++, Python, REST, networks",
-    "keywords_missing": "Linux/Windows/macOS internals and hardening, PKI, SAML, TPMs, HSMs, WAF, Go/Rust, large-scale infrastructure"
+    "keywords_missing": "Linux/Windows/macOS internals and hardening, PKI, SAML, TPMs, HSMs, WAF, Go/Rust, large-scale infrastructure",
+    "open_note": "Probably closed: HackedRico tracker lists a Hawthorne \"Security Engineer\" closed 2026-12-30, and it was not in the 2027-01-01 Indeed search"
   },
   {
     "id": "mach-security-engineer",
@@ -2418,7 +2419,8 @@
     "first_seen": "2026-11-25",
     "source": "inbox/linkedin-2026-11-25.json",
     "verified": false,
-    "date_applied": "2026-11-26"
+    "date_applied": "2026-11-26",
+    "open_note": "HackedRico tracker lists the Hawthorne Blue Team posting closed 2026-12-30"
   },
   {
     "id": "shaarpro-network-security-engineer",
@@ -7204,9 +7206,10 @@
     "title": "Associate, Incident Response",
     "url": "https://hcxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21015642",
     "score": null,
-    "status": "unverified",
+    "status": "closed",
     "why": "Tracker lists it as early career, United States; posting not readable, so not scored",
-    "updated": "2026-12-25"
+    "updated": "2027-01-01",
+    "closed_note": "HackedRico tracker lists it closed 2026-12-31"
   },
   {
     "id": "everforth-ecs-soc-analyst-remote-2026-12",
@@ -7549,9 +7552,10 @@
     "title": "CrowdStrike Platform Associate Resident Consultant (Remote) (R30195)",
     "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/CrowdStrike-Platform-Associate-Resident-Consultant--Remote-_R30195",
     "score": 5,
-    "status": "unverified",
+    "status": "closed",
     "why": "$70-95K, basic OS/network/security knowledge; copies ask ~2 yrs IT deployment or security tools; remote tag may be Texas; posting blocked",
-    "updated": "2026-12-27"
+    "updated": "2027-01-01",
+    "closed_note": "HackedRico tracker lists it closed 2027-01-01"
   },
   {
     "id": "trail-of-bits-security-engineer-ii-appsec-remote",
@@ -7582,9 +7586,10 @@
     "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
     "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2",
     "score": 4,
-    "status": "unverified",
+    "status": "closed",
     "why": "SF summer, US citizen required (ok), $43-52/hr; wants prior DevOps/SRE/cloud internship or open-source contributions; sibling role requires Dec 2027+ graduation",
-    "updated": "2026-12-27"
+    "updated": "2027-01-01",
+    "closed_note": "HackedRico tracker lists it closed 2027-01-01"
   },
   {
     "id": "coinbase-cyber-defense-response-engineer-remote",
@@ -8487,5 +8492,265 @@
     "status": "excluded",
     "why": "Full-time Bay Area role (title/location only)",
     "updated": "2026-12-30"
+  },
+  {
+    "id": "guardant-health-security-intern-blue-team-su27",
+    "first_seen": "2027-01-01",
+    "company": "Guardant Health",
+    "title": "Security Intern (Summer 2027 Blue Team Internship)",
+    "url": "https://to.indeed.com/aajgzxjxxtnq",
+    "score": 7,
+    "status": "tailored",
+    "why": "Separate opening from the Red Team internship. Takes recent graduates and self-taught candidates; OAuth, rate limiting, Python, cloud and Burp Suite match; reviews start Jan 4",
+    "updated": "2027-01-01",
+    "folder": "Guardant Health - Security Intern Blue Team",
+    "files": "daily/2027-01-01/guardant-health-security-intern-blue-team-su27/",
+    "location": "Palo Alto, CA (hybrid Mon/Tue/Thu; remote possible)",
+    "pay": "$55,616-$98,680/yr annualized",
+    "posted": "2026-12-24",
+    "deadline": "none stated; review starts 2027-01-04",
+    "main_risk": "No workflow engine, CI/CD, agent framework or Linux on his resume",
+    "keywords_missing": "webhooks, GraphQL, n8n/Airflow/Temporal, LangGraph, Claude Agent SDK, MCP, Claude Code, CI/CD, Linux command line, CTF, Nmap, Metasploit, MITRE ATT&CK, OWASP Top 10",
+    "verified": true,
+    "verified_on": "2027-01-01",
+    "tailored_on": "2027-01-01",
+    "source": "Indeed connector (full posting read)",
+    "ats_score": 75,
+    "keywords_matched": "REST, APIs, AWS, Python, authentication, OAuth, SQL, rate limiting, Docker, Burp Suite, Git"
+  },
+  {
+    "id": "smud-cybersecurity-intern-sacramento-su27",
+    "first_seen": "2027-01-01",
+    "company": "Sacramento Municipal Utility District",
+    "title": "2027 Summer College Internship: Cybersecurity Intern",
+    "url": "https://to.indeed.com/aah6rgtxpfhp",
+    "score": 4,
+    "status": "need_call",
+    "why": "Read in full. SOC-style work fits, but Sacramento is over 1 hr from Dublin and it requires 12+ units of full-time enrollment this spring",
+    "updated": "2027-01-01",
+    "deadline": "2027-01-29",
+    "pay": "$24.58-$29.95/hr",
+    "location": "Sacramento, CA",
+    "posted": "2027-01-01",
+    "verified": true,
+    "verified_on": "2027-01-01"
+  },
+  {
+    "id": "northrop-software-engineer-security-verification-el-segundo",
+    "first_seen": "2027-01-01",
+    "company": "Northrop Grumman",
+    "title": "Software Engineer - Security Verification",
+    "url": "https://to.indeed.com/aa82m6kg7rj9",
+    "score": 4,
+    "status": "need_call",
+    "why": "Read in full. Security testing and fuzzing; clearance not needed to start, but it needs 2 yrs engineering plus message-parsing and test-framework work, and a Top Secret clearance later",
+    "updated": "2027-01-01",
+    "deadline": "about 2027-01-05 (20 days from Dec 16, estimated)",
+    "pay": "$94,000-$141,500/yr",
+    "location": "El Segundo, CA",
+    "posted": "2026-12-16",
+    "verified": true,
+    "verified_on": "2027-01-01"
+  },
+  {
+    "id": "semgrep-swe-intern-cloud-platform-su27",
+    "first_seen": "2027-01-01",
+    "company": "Semgrep",
+    "title": "Software Engineer Intern, Cloud Platform (Summer 2027)",
+    "url": "https://jobs.ashbyhq.com/semgrep/8e64dc7f-e925-4361-86d5-b01ee518c987",
+    "score": 4,
+    "status": "need_call",
+    "why": "Search summaries only. General software internship at an AppSec company, not security work; SF five days a week, $60/hr",
+    "updated": "2027-01-01",
+    "location": "San Francisco, CA",
+    "pay": "$60/hr",
+    "verified": false
+  },
+  {
+    "id": "cyber-husky-security-operations-analyst-remote",
+    "first_seen": "2027-01-01",
+    "company": "Cyber Husky",
+    "title": "Security Operations Analyst",
+    "url": "https://to.indeed.com/aam7rxnyd6bx",
+    "score": 3,
+    "status": "excluded",
+    "why": "Read in full: requires 1+ yr investigating incidents and hands-on Microsoft 365, Defender and Intune; 25% helpdesk",
+    "updated": "2027-01-01"
+  },
+  {
+    "id": "lrs-cloud-security-engineer-remote",
+    "first_seen": "2027-01-01",
+    "company": "Levi, Ray & Shoup",
+    "title": "Cloud Security Engineer (contract)",
+    "url": "https://to.indeed.com/aazpb9qsbrgn",
+    "score": 2,
+    "status": "excluded",
+    "why": "Read in full: suggests 7+ yrs in infrastructure and production cloud security ownership",
+    "updated": "2027-01-01"
+  },
+  {
+    "id": "collins-principal-cyber-network-engineer-anaheim",
+    "first_seen": "2027-01-01",
+    "company": "Collins Aerospace",
+    "title": "Principal Cyber Network Engineer",
+    "url": "https://to.indeed.com/aavld9ppkyvj",
+    "score": null,
+    "status": "excluded",
+    "why": "Principal title (title/location only)",
+    "updated": "2027-01-01"
+  },
+  {
+    "id": "deloitte-cyber-operate-manager-iam-costa-mesa",
+    "first_seen": "2027-01-01",
+    "company": "Deloitte",
+    "title": "Cyber Operate Manager - IAM Engineer",
+    "url": "https://to.indeed.com/aap7pvycwnxd",
+    "score": null,
+    "status": "excluded",
+    "why": "Manager title (title/location only)",
+    "updated": "2027-01-01"
+  },
+  {
+    "id": "shein-senior-third-party-security-analyst-la",
+    "first_seen": "2027-01-01",
+    "company": "SHEIN",
+    "title": "Senior Third-Party Security Analyst (3PL & OT)",
+    "url": "https://to.indeed.com/aar882j26r7g",
+    "score": null,
+    "status": "excluded",
+    "why": "Senior title (title/location only)",
+    "updated": "2027-01-01"
+  },
+  {
+    "id": "aleknagik-senior-cybersecurity-km-analyst-laafb",
+    "first_seen": "2027-01-01",
+    "company": "Aleknagik Technology",
+    "title": "Senior Cybersecurity and Knowledge Management Analyst - LAAFB",
+    "url": "https://to.indeed.com/aaccmrfbzrsj",
+    "score": null,
+    "status": "excluded",
+    "why": "Senior title (title/location only)",
+    "updated": "2027-01-01"
+  },
+  {
+    "id": "xcelerate-isso-secret-remote",
+    "first_seen": "2027-01-01",
+    "company": "Xcelerate Solutions",
+    "title": "Information Systems Security Officer (ISSO) - Secret (Remote)",
+    "url": "https://to.indeed.com/aakzg2dp7vmv",
+    "score": null,
+    "status": "excluded",
+    "why": "Secret clearance in title (title/location only)",
+    "updated": "2027-01-01"
+  },
+  {
+    "id": "nysif-information-security-office-intern-albany",
+    "first_seen": "2027-01-01",
+    "company": "New York State Insurance Fund",
+    "title": "Information Security Office Intern",
+    "url": "https://to.indeed.com/aalt844nxvfr",
+    "score": null,
+    "status": "excluded",
+    "why": "Albany, NY (title/location only)",
+    "updated": "2027-01-01"
+  },
+  {
+    "id": "cgi-advantage-security-workflow-analyst",
+    "first_seen": "2027-01-01",
+    "company": "CGI",
+    "title": "CGI Advantage Security & Workflow Analyst",
+    "url": "https://to.indeed.com/aakdcvp7lwsm",
+    "score": null,
+    "status": "excluded",
+    "why": "ERP application role, Oregon (title/location only)",
+    "updated": "2027-01-01"
+  },
+  {
+    "id": "asml-advanced-security-analyst-sirt-san-diego",
+    "first_seen": "2027-01-01",
+    "company": "ASML",
+    "title": "Advanced Security Analyst - Security Incident Response Team",
+    "url": "https://to.indeed.com/aaz8st79hp6c",
+    "score": null,
+    "status": "excluded",
+    "why": "San Diego, over 1 hr (title/location only)",
+    "updated": "2027-01-01"
+  },
+  {
+    "id": "fortinet-early-careers-applied-ai-engineer-sunnyvale",
+    "first_seen": "2027-01-01",
+    "company": "Fortinet",
+    "title": "Early Careers: Applied AI Engineer",
+    "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587",
+    "score": null,
+    "status": "excluded",
+    "why": "Full-time Bay Area role (title/location only)",
+    "updated": "2027-01-01"
+  },
+  {
+    "id": "10a-labs-misalignment-investigator",
+    "first_seen": "2027-01-01",
+    "company": "10a Labs",
+    "title": "Misalignment Investigator - Agentic AI Safety",
+    "url": "https://job-boards.greenhouse.io/10alabs/jobs/4567181009",
+    "score": null,
+    "status": "excluded",
+    "why": "AI safety, full-time SF/NY/DC (title/location only)",
+    "updated": "2027-01-01"
+  },
+  {
+    "id": "snap-principal-security-engineer-strategy-risk",
+    "first_seen": "2027-01-01",
+    "company": "Snap Inc.",
+    "title": "Principal Security Engineer, Security Strategy and Risk",
+    "url": "https://builtin.com/job/principal-security-engineer-security-strategy-and-risk/14017050",
+    "score": null,
+    "status": "excluded",
+    "why": "Principal title (title/location only)",
+    "updated": "2027-01-01"
+  },
+  {
+    "id": "highmark-senior-infosec-engineer-secure-sdlc",
+    "first_seen": "2027-01-01",
+    "company": "Highmark Health",
+    "title": "Senior Information Security Engineer - Secure SDLC",
+    "url": "https://builtin.com/job/senior-information-security-engineer-secure-sdlc/14006246",
+    "score": null,
+    "status": "excluded",
+    "why": "Senior title (title/location only)",
+    "updated": "2027-01-01"
+  },
+  {
+    "id": "chamberlain-sr-engineer-appsec",
+    "first_seen": "2027-01-01",
+    "company": "Chamberlain Group",
+    "title": "Sr. Engineer, Application Security",
+    "url": "https://builtin.com/job/sr-engineer-application-security/14023881",
+    "score": null,
+    "status": "excluded",
+    "why": "Senior title (title/location only)",
+    "updated": "2027-01-01"
+  },
+  {
+    "id": "chamberlain-staff-engineer-appsec",
+    "first_seen": "2027-01-01",
+    "company": "Chamberlain Group",
+    "title": "Staff Engineer, Application Security",
+    "url": "https://builtin.com/job/staff-engineer-application-security/14023873",
+    "score": null,
+    "status": "excluded",
+    "why": "Staff title (title/location only)",
+    "updated": "2027-01-01"
+  },
+  {
+    "id": "fingerprint-staff-security-engineer",
+    "first_seen": "2027-01-01",
+    "company": "Fingerprint",
+    "title": "Staff Security Engineer",
+    "url": "https://builtin.com/job/staff-security-engineer/14029279",
+    "score": null,
+    "status": "excluded",
+    "why": "Staff title (title/location only)",
+    "updated": "2027-01-01"
   }
 ]
